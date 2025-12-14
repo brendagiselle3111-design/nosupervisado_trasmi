@@ -1,0 +1,2001 @@
+user_id,tipo_usuario_real,viajes_por_semana,viajes_por_mes,hora_promedio_uso,distancia_promedio_km,tiempo_promedio_min,gasto_mensual_cop,frecuencia_dias_uso,variabilidad_horario,numero_transbordos,tipo_tarifa,antiguedad_meses,satisfaccion
+1,Trabajador Regular,10,40,7.27,12.18,47.39,83999.0,0.71,0.43,0,General,30,3.0
+2,Trabajador Regular,9,34,19.01,10.8,33.4,118950.0,0.71,0.99,0,General,21,3.2
+3,Trabajador Regular,8,35,8.7,8.68,37.93,97606.0,0.71,1.39,0,General,2,4.3
+4,Trabajador Regular,9,38,8.34,14.79,67.29,117580.0,0.71,0.66,2,General,47,3.7
+5,Trabajador Regular,8,30,7.17,8.99,41.38,82982.0,0.71,0.62,0,General,8,2.1
+6,Trabajador Regular,10,39,7.35,12.56,60.65,114002.0,0.71,0.71,1,General,35,3.6
+7,Trabajador Regular,8,31,6.53,9.79,30.17,108427.0,0.71,0.29,0,General,30,4.1
+8,Trabajador Regular,8,35,17.74,9.6,30.28,91590.0,0.71,0.62,0,General,44,3.1
+9,Trabajador Regular,11,44,8.83,8.85,32.87,116273.0,0.71,0.25,0,General,6,4.1
+10,Trabajador Regular,11,43,7.97,9.89,34.48,86732.0,0.71,1.46,0,General,49,3.4
+11,Trabajador Regular,8,29,19.05,11.52,35.74,91146.0,0.71,0.43,1,General,11,3.2
+12,Trabajador Regular,11,43,6.6,12.43,53.02,101431.0,0.71,1.12,0,General,26,4.6
+13,Trabajador Regular,10,43,16.64,14.58,55.35,100710.0,0.71,0.51,1,General,48,3.3
+14,Trabajador Regular,8,32,19.03,14.18,47.89,91155.0,0.71,1.36,1,General,38,3.9
+15,Trabajador Regular,11,44,9.09,12.84,55.28,88971.0,0.71,0.66,2,General,12,2.5
+16,Trabajador Regular,10,39,8.56,14.81,56.08,115682.0,0.71,0.88,1,General,19,2.8
+17,Trabajador Regular,11,43,18.46,14.58,71.57,116595.0,0.71,1.41,3,General,23,3.9
+18,Trabajador Regular,8,31,18.33,13.91,67.6,82817.0,0.71,0.7,0,General,26,2.2
+19,Trabajador Regular,8,29,6.52,10.06,46.44,112405.0,0.71,0.89,2,General,12,4.6
+20,Trabajador Regular,10,43,16.61,12.05,37.01,98624.0,0.71,0.29,0,General,54,3.3
+21,Trabajador Regular,10,40,7.78,9.51,40.38,83414.0,0.71,1.12,0,Adulto Mayor,50,3.6
+22,Trabajador Regular,11,42,8.95,11.03,49.52,90034.0,0.71,0.79,0,General,47,3.1
+23,Trabajador Regular,9,38,9.47,9.96,48.9,109516.0,0.71,0.31,0,Adulto Mayor,29,4.5
+24,Trabajador Regular,9,36,6.86,14.86,49.78,80686.0,0.71,0.68,1,General,36,3.0
+25,Trabajador Regular,9,36,18.59,12.79,54.11,117756.0,0.71,0.97,0,General,33,3.6
+26,Trabajador Regular,8,31,16.92,14.73,70.85,87832.0,0.71,0.27,0,General,17,4.0
+27,Trabajador Regular,9,37,8.44,9.82,39.22,107716.0,0.71,0.3,2,General,35,4.5
+28,Trabajador Regular,8,31,18.82,12.06,57.11,102475.0,0.71,1.17,0,General,49,3.1
+29,Trabajador Regular,9,36,18.23,8.7,27.03,118342.0,0.71,1.45,1,Adulto Mayor,5,2.8
+30,Trabajador Regular,10,40,6.28,14.62,66.72,84539.0,0.71,1.49,0,General,29,3.7
+31,Trabajador Regular,10,39,9.05,13.87,53.43,88903.0,0.71,0.43,0,General,45,3.6
+32,Trabajador Regular,8,34,19.14,12.14,44.94,108327.0,0.71,0.78,0,General,13,3.4
+33,Trabajador Regular,9,36,9.16,13.22,55.09,118487.0,0.71,0.91,2,General,16,2.8
+34,Trabajador Regular,9,37,16.92,12.87,40.54,86649.0,0.71,1.49,0,General,11,3.7
+35,Trabajador Regular,11,42,18.93,8.75,32.11,86787.0,0.71,0.98,0,General,27,3.0
+36,Trabajador Regular,9,39,6.68,12.22,43.28,85327.0,0.71,0.77,1,General,59,2.2
+37,Trabajador Regular,8,33,17.7,11.36,56.48,95070.0,0.71,1.29,0,Adulto Mayor,1,3.1
+38,Trabajador Regular,8,35,9.17,13.25,63.95,103406.0,0.71,0.72,0,General,1,5.0
+39,Trabajador Regular,10,41,7.17,13.3,41.14,90747.0,0.71,1.22,2,General,57,3.3
+40,Trabajador Regular,8,35,17.7,12.48,57.51,116126.0,0.71,0.99,0,General,34,3.2
+41,Trabajador Regular,11,41,9.43,10.09,40.82,107906.0,0.71,1.3,0,Adulto Mayor,6,3.4
+42,Trabajador Regular,8,30,7.19,10.39,42.34,98405.0,0.71,1.34,2,General,18,2.4
+43,Trabajador Regular,11,42,7.03,11.74,43.58,115769.0,0.71,0.65,0,General,22,3.1
+44,Trabajador Regular,10,42,17.43,13.24,44.6,88374.0,0.71,0.83,0,General,7,3.0
+45,Trabajador Regular,10,43,18.54,8.75,34.08,101305.0,0.71,0.28,0,General,26,4.4
+46,Trabajador Regular,9,36,7.11,12.75,58.39,99938.0,0.71,0.95,1,General,52,4.2
+47,Trabajador Regular,9,34,16.3,8.71,28.8,89838.0,0.71,0.61,0,General,55,4.0
+48,Trabajador Regular,10,39,17.14,8.78,33.34,118779.0,0.71,0.57,0,General,57,3.5
+49,Trabajador Regular,9,39,16.17,13.39,45.17,92947.0,0.71,0.55,0,General,38,3.9
+50,Trabajador Regular,8,34,16.9,12.16,45.45,98171.0,0.71,0.5,0,Adulto Mayor,9,3.9
+51,Trabajador Regular,8,29,18.19,13.56,43.57,114029.0,0.71,1.42,0,General,1,3.0
+52,Trabajador Regular,11,46,18.94,13.57,46.17,86546.0,0.71,1.08,0,General,25,3.6
+53,Trabajador Regular,9,39,18.66,10.11,45.45,100109.0,0.71,0.73,2,General,7,1.7
+54,Trabajador Regular,10,38,19.85,12.01,60.0,110096.0,0.71,0.43,0,General,5,3.5
+55,Trabajador Regular,10,38,7.04,10.65,41.69,104158.0,0.71,0.54,2,General,43,2.7
+56,Trabajador Regular,10,41,18.11,11.23,54.99,86134.0,0.71,1.01,0,General,12,4.7
+57,Trabajador Regular,11,44,19.24,12.95,42.8,103052.0,0.71,1.17,1,Adulto Mayor,21,3.7
+58,Trabajador Regular,9,38,19.03,12.14,46.1,82190.0,0.71,1.0,0,General,26,4.4
+59,Trabajador Regular,10,42,8.22,14.43,60.23,81314.0,0.71,0.97,0,Adulto Mayor,33,1.3
+60,Trabajador Regular,8,33,16.55,9.49,38.24,119022.0,0.71,0.36,1,Adulto Mayor,23,2.9
+61,Trabajador Regular,10,39,18.94,9.33,28.69,98883.0,0.71,1.14,1,General,51,3.6
+62,Trabajador Regular,10,40,6.72,13.27,47.05,115897.0,0.71,1.47,1,General,3,3.3
+63,Trabajador Regular,11,47,18.29,10.37,42.94,115498.0,0.71,0.55,2,General,21,3.6
+64,Trabajador Regular,9,39,16.17,14.25,66.04,93673.0,0.71,0.99,0,General,38,4.9
+65,Trabajador Regular,11,46,6.12,14.64,66.27,85605.0,0.71,0.84,0,General,17,3.1
+66,Trabajador Regular,9,33,18.6,9.53,40.87,96868.0,0.71,1.11,1,General,41,4.8
+67,Trabajador Regular,9,34,6.97,13.04,41.9,85601.0,0.71,1.17,0,General,53,1.4
+68,Trabajador Regular,10,38,6.84,13.4,51.5,94155.0,0.71,1.0,0,General,40,4.4
+69,Trabajador Regular,10,40,7.37,14.65,55.55,118163.0,0.71,0.29,0,General,43,4.7
+70,Trabajador Regular,8,34,16.16,13.4,43.05,83006.0,0.71,1.11,0,General,37,4.3
+71,Trabajador Regular,11,44,17.31,10.53,33.51,116693.0,0.71,0.81,0,General,24,2.2
+72,Trabajador Regular,10,43,7.4,12.46,61.82,116135.0,0.71,0.31,0,General,17,4.2
+73,Trabajador Regular,10,38,6.02,8.84,39.46,87704.0,0.71,0.84,1,General,17,3.3
+74,Trabajador Regular,9,39,18.78,8.54,37.51,93595.0,0.71,0.92,0,General,16,3.3
+75,Trabajador Regular,8,30,19.04,14.57,67.0,119917.0,0.71,0.75,3,General,39,4.4
+76,Trabajador Regular,11,45,6.79,10.48,37.47,91852.0,0.71,1.48,0,General,12,3.3
+77,Trabajador Regular,10,38,7.49,14.61,57.5,104536.0,0.71,1.43,1,General,34,3.3
+78,Trabajador Regular,8,30,7.28,10.45,32.56,118764.0,0.71,1.49,0,General,50,3.0
+79,Trabajador Regular,9,38,7.17,9.57,33.0,101479.0,0.71,0.36,0,Adulto Mayor,9,3.2
+80,Trabajador Regular,10,37,9.14,12.59,51.63,83479.0,0.71,1.12,0,General,37,3.8
+81,Trabajador Regular,11,45,17.26,12.15,56.48,93912.0,0.71,0.58,2,General,41,2.8
+82,Trabajador Regular,8,31,7.53,12.33,55.55,86344.0,0.71,0.29,0,General,30,4.4
+83,Trabajador Regular,10,43,9.21,11.55,34.8,91482.0,0.71,0.39,0,Adulto Mayor,45,3.8
+84,Trabajador Regular,10,42,17.12,14.74,54.3,105305.0,0.71,0.47,1,General,17,4.8
+85,Trabajador Regular,9,38,6.71,12.53,52.5,95344.0,0.71,0.71,0,Adulto Mayor,34,5.0
+86,Trabajador Regular,9,34,7.04,13.78,49.57,113598.0,0.71,1.34,0,General,47,4.4
+87,Trabajador Regular,11,45,16.08,10.25,45.58,109833.0,0.71,1.14,1,General,25,3.0
+88,Trabajador Regular,8,33,6.92,11.71,35.56,111872.0,0.71,0.48,0,General,44,2.6
+89,Trabajador Regular,11,44,6.98,8.45,35.18,90760.0,0.71,0.26,0,General,46,2.4
+90,Trabajador Regular,10,43,9.51,14.02,63.93,81585.0,0.71,0.38,0,General,28,2.6
+91,Trabajador Regular,11,41,9.03,14.18,44.87,112981.0,0.71,1.47,0,General,15,2.9
+92,Trabajador Regular,9,34,17.18,8.87,42.51,103791.0,0.71,0.62,3,General,11,3.6
+93,Trabajador Regular,11,44,8.9,12.51,50.68,109264.0,0.71,0.56,0,General,58,4.6
+94,Trabajador Regular,10,43,8.48,13.53,58.41,99928.0,0.71,0.54,2,General,29,3.1
+95,Trabajador Regular,9,39,16.87,14.08,62.71,109708.0,0.71,0.88,1,Adulto Mayor,34,2.2
+96,Trabajador Regular,11,44,9.66,12.59,62.73,91354.0,0.71,0.83,0,General,36,3.9
+97,Trabajador Regular,11,46,16.31,11.59,44.34,82765.0,0.71,0.76,1,Adulto Mayor,17,4.7
+98,Trabajador Regular,10,37,7.52,8.06,33.68,103949.0,0.71,0.54,0,General,29,3.3
+99,Trabajador Regular,9,36,8.92,12.12,59.33,90101.0,0.71,1.17,1,General,28,2.6
+100,Trabajador Regular,10,43,8.87,9.89,30.79,101247.0,0.71,0.4,1,General,14,3.3
+101,Trabajador Regular,11,42,19.46,11.18,45.08,99554.0,0.71,0.42,0,General,55,3.8
+102,Trabajador Regular,11,42,7.14,11.11,52.6,87086.0,0.71,1.43,1,General,40,3.0
+103,Trabajador Regular,8,32,17.1,12.74,43.7,106355.0,0.71,0.38,1,General,41,3.9
+104,Trabajador Regular,8,33,6.87,8.76,37.69,110608.0,0.71,1.38,0,General,1,3.1
+105,Trabajador Regular,11,46,8.33,12.41,52.37,102538.0,0.71,1.0,0,Adulto Mayor,11,4.4
+106,Trabajador Regular,10,42,8.66,10.66,50.38,100763.0,0.71,0.39,0,General,15,5.0
+107,Trabajador Regular,11,44,17.51,13.23,58.61,100849.0,0.71,1.37,0,General,36,1.8
+108,Trabajador Regular,10,39,16.95,9.36,31.2,104694.0,0.71,1.41,1,General,2,2.4
+109,Trabajador Regular,8,33,19.05,8.86,41.82,111991.0,0.71,1.4,0,General,44,4.6
+110,Trabajador Regular,11,45,9.12,12.15,55.76,105864.0,0.71,1.38,0,General,37,5.0
+111,Trabajador Regular,11,42,18.85,12.67,40.44,104954.0,0.71,0.46,1,Adulto Mayor,48,4.5
+112,Trabajador Regular,8,35,17.48,9.62,36.39,103779.0,0.71,1.12,0,General,49,5.0
+113,Trabajador Regular,10,43,19.28,9.92,31.33,83426.0,0.71,0.65,0,General,4,4.8
+114,Trabajador Regular,8,29,19.12,14.16,60.92,101318.0,0.71,1.09,1,General,30,2.3
+115,Trabajador Regular,11,46,19.66,9.19,35.11,96908.0,0.71,0.73,0,General,54,4.1
+116,Trabajador Regular,8,32,18.62,12.7,40.46,90282.0,0.71,1.14,0,General,50,4.1
+117,Trabajador Regular,8,30,6.08,10.78,41.98,104024.0,0.71,1.49,0,General,42,3.9
+118,Trabajador Regular,9,34,7.46,14.08,64.92,111601.0,0.71,0.75,0,General,18,3.3
+119,Trabajador Regular,9,36,9.54,8.93,42.17,116910.0,0.71,0.47,0,Adulto Mayor,53,3.9
+120,Trabajador Regular,9,37,8.21,8.56,38.98,84881.0,0.71,1.35,0,General,32,3.5
+121,Trabajador Regular,8,31,8.17,10.71,44.2,87671.0,0.71,1.19,0,General,9,4.5
+122,Trabajador Regular,10,41,6.65,9.24,40.52,104722.0,0.71,1.02,0,General,38,4.2
+123,Trabajador Regular,10,38,16.78,12.58,46.65,101020.0,0.71,0.26,1,General,10,4.6
+124,Trabajador Regular,10,38,18.26,8.08,28.15,119035.0,0.71,0.86,0,General,21,3.6
+125,Trabajador Regular,11,47,6.4,10.27,45.97,99041.0,0.71,0.74,0,Adulto Mayor,56,3.5
+126,Trabajador Regular,8,29,7.16,9.77,44.58,113005.0,0.71,1.05,0,General,19,3.4
+127,Trabajador Regular,8,32,6.7,8.27,37.13,106361.0,0.71,0.29,0,General,36,3.4
+128,Trabajador Regular,10,40,16.46,11.85,55.22,82749.0,0.71,0.89,1,General,15,2.1
+129,Trabajador Regular,9,35,6.57,8.48,41.74,99130.0,0.71,0.62,1,General,32,2.8
+130,Trabajador Regular,11,44,8.82,14.5,50.0,94887.0,0.71,0.45,0,General,44,2.8
+131,Trabajador Regular,11,43,8.39,14.15,49.78,101761.0,0.71,1.47,1,Adulto Mayor,22,4.4
+132,Trabajador Regular,9,35,6.95,13.08,60.64,88540.0,0.71,0.93,1,General,29,3.4
+133,Trabajador Regular,9,39,19.64,9.12,35.78,80373.0,0.71,1.49,0,General,42,4.0
+134,Trabajador Regular,9,35,7.83,12.31,41.57,94215.0,0.71,1.2,0,General,14,3.8
+135,Trabajador Regular,8,30,6.28,9.04,32.65,115066.0,0.71,1.05,0,Adulto Mayor,38,2.6
+136,Trabajador Regular,8,34,18.8,10.71,40.76,114970.0,0.71,0.38,0,General,56,3.2
+137,Trabajador Regular,9,34,8.69,13.78,55.05,83082.0,0.71,1.13,1,Adulto Mayor,55,4.2
+138,Trabajador Regular,8,35,6.96,12.19,54.49,119934.0,0.71,0.78,1,General,14,3.4
+139,Trabajador Regular,11,43,17.94,9.29,34.61,93380.0,0.71,1.29,0,General,45,4.7
+140,Trabajador Regular,10,41,16.77,14.11,66.09,87444.0,0.71,0.85,0,Adulto Mayor,39,2.2
+141,Trabajador Regular,10,38,17.83,13.36,44.32,104409.0,0.71,1.07,0,Adulto Mayor,30,3.1
+142,Trabajador Regular,9,36,17.18,9.75,34.54,110376.0,0.71,0.33,0,Adulto Mayor,58,3.3
+143,Trabajador Regular,10,37,5.79,10.43,50.07,80873.0,0.71,1.42,0,General,14,4.2
+144,Trabajador Regular,8,33,8.58,10.37,37.5,117881.0,0.71,0.28,0,Adulto Mayor,22,4.0
+145,Trabajador Regular,10,37,7.51,13.54,55.49,104516.0,0.71,0.43,0,Adulto Mayor,16,1.7
+146,Trabajador Regular,11,43,6.58,13.51,43.55,94239.0,0.71,0.87,0,General,26,4.3
+147,Trabajador Regular,10,40,9.18,9.13,32.06,117866.0,0.71,0.28,0,General,8,2.8
+148,Trabajador Regular,11,41,8.51,12.6,58.51,95217.0,0.71,0.5,0,General,36,3.5
+149,Trabajador Regular,8,33,18.78,14.41,58.57,86318.0,0.71,1.02,0,General,43,4.5
+150,Trabajador Regular,11,46,6.79,10.55,47.09,112815.0,0.71,1.46,0,General,55,3.6
+151,Trabajador Regular,11,41,16.47,13.08,47.68,119883.0,0.71,0.41,0,Adulto Mayor,20,3.5
+152,Trabajador Regular,9,34,9.15,10.36,37.22,116728.0,0.71,1.38,0,General,22,3.4
+153,Trabajador Regular,10,40,18.19,8.79,27.9,108763.0,0.71,1.17,0,General,23,3.6
+154,Trabajador Regular,11,46,6.95,14.85,63.4,85051.0,0.71,0.25,0,General,1,4.5
+155,Trabajador Regular,11,47,16.89,14.06,48.26,94415.0,0.71,0.76,1,General,13,3.0
+156,Trabajador Regular,10,38,17.14,11.92,38.42,97882.0,0.71,0.77,1,General,14,4.0
+157,Trabajador Regular,9,38,17.19,14.81,68.89,107973.0,0.71,1.03,1,General,52,2.9
+158,Trabajador Regular,9,38,6.54,9.69,29.32,98751.0,0.71,0.62,0,General,4,3.6
+159,Trabajador Regular,10,40,19.21,12.15,58.15,87413.0,0.71,0.29,2,Adulto Mayor,20,4.2
+160,Trabajador Regular,8,31,19.13,13.81,65.68,102871.0,0.71,0.65,2,General,40,4.0
+161,Trabajador Regular,8,31,9.82,9.66,38.89,84169.0,0.71,0.58,0,General,41,4.1
+162,Trabajador Regular,8,35,8.95,10.53,41.55,81826.0,0.71,0.81,1,General,20,3.4
+163,Trabajador Regular,11,41,7.58,8.35,38.95,113757.0,0.71,0.8,0,General,54,3.6
+164,Trabajador Regular,9,33,6.71,13.73,55.78,115195.0,0.71,1.13,0,General,1,4.2
+165,Trabajador Regular,11,44,17.42,13.0,54.8,92375.0,0.71,1.28,0,General,23,3.4
+166,Trabajador Regular,9,37,17.07,12.81,41.35,95354.0,0.71,1.0,1,General,41,3.0
+167,Trabajador Regular,10,38,17.67,14.22,59.67,100086.0,0.71,0.44,0,General,53,4.6
+168,Trabajador Regular,9,37,9.28,11.73,45.71,83376.0,0.71,0.95,0,General,57,4.2
+169,Trabajador Regular,9,36,6.68,12.71,45.13,92253.0,0.71,1.28,1,General,48,4.9
+170,Trabajador Regular,11,42,17.79,12.82,48.06,86674.0,0.71,1.2,0,General,18,4.1
+171,Trabajador Regular,11,43,17.64,12.17,38.98,113886.0,0.71,0.38,0,General,30,3.1
+172,Trabajador Regular,11,43,16.95,8.27,25.33,95519.0,0.71,1.2,0,General,37,3.8
+173,Trabajador Regular,9,36,5.69,14.96,61.21,83528.0,0.71,0.29,2,General,45,2.5
+174,Trabajador Regular,9,37,16.78,13.79,60.91,87087.0,0.71,0.54,1,General,35,4.3
+175,Trabajador Regular,8,35,7.73,14.96,71.2,104936.0,0.71,0.5,0,Adulto Mayor,17,3.3
+176,Trabajador Regular,8,32,9.13,11.73,55.62,85226.0,0.71,1.1,0,General,51,3.9
+177,Trabajador Regular,10,38,19.11,11.44,41.25,99657.0,0.71,0.8,1,General,53,3.2
+178,Trabajador Regular,9,35,10.06,12.14,56.0,99059.0,0.71,1.05,0,General,38,2.6
+179,Trabajador Regular,10,39,8.17,14.48,44.01,99074.0,0.71,1.12,0,General,16,3.7
+180,Trabajador Regular,11,42,6.55,14.7,44.37,119913.0,0.71,0.27,2,General,5,3.0
+181,Trabajador Regular,11,41,17.17,8.73,33.16,108926.0,0.71,0.63,1,General,45,4.0
+182,Trabajador Regular,8,31,17.2,8.79,41.18,89689.0,0.71,0.75,0,General,39,4.1
+183,Trabajador Regular,10,43,8.77,8.15,33.97,113689.0,0.71,0.29,0,General,25,2.9
+184,Trabajador Regular,9,39,7.34,11.18,51.9,102186.0,0.71,0.83,0,General,15,3.8
+185,Trabajador Regular,9,38,16.65,9.11,43.4,112951.0,0.71,0.38,0,General,18,4.7
+186,Trabajador Regular,11,46,9.09,11.27,41.48,117618.0,0.71,0.7,0,General,44,4.2
+187,Trabajador Regular,11,44,8.92,14.37,53.95,118563.0,0.71,0.87,0,General,56,4.3
+188,Trabajador Regular,10,38,17.26,12.66,62.46,110442.0,0.71,0.62,0,General,12,2.8
+189,Trabajador Regular,8,30,7.2,11.5,44.46,98308.0,0.71,0.71,0,General,18,3.4
+190,Trabajador Regular,8,33,18.8,12.6,49.71,115206.0,0.71,1.01,0,Adulto Mayor,7,3.9
+191,Trabajador Regular,11,42,17.54,10.77,47.65,87969.0,0.71,1.08,1,Adulto Mayor,10,2.4
+192,Trabajador Regular,9,37,7.09,8.22,36.76,93210.0,0.71,1.35,0,General,1,3.6
+193,Trabajador Regular,11,47,18.57,8.92,42.05,103014.0,0.71,0.71,0,General,32,2.9
+194,Trabajador Regular,8,29,6.58,12.49,51.74,102724.0,0.71,1.35,2,General,45,4.1
+195,Trabajador Regular,9,35,19.15,14.56,61.25,98936.0,0.71,1.45,2,General,28,4.0
+196,Trabajador Regular,9,33,6.67,8.99,38.14,111253.0,0.71,1.26,0,General,43,3.0
+197,Trabajador Regular,8,29,16.88,11.29,53.97,108309.0,0.71,0.26,0,Adulto Mayor,50,3.9
+198,Trabajador Regular,9,35,9.0,12.76,40.22,90988.0,0.71,0.79,0,General,29,2.2
+199,Trabajador Regular,11,44,6.79,14.72,49.97,118057.0,0.71,0.52,1,General,18,4.0
+200,Trabajador Regular,9,38,19.27,10.49,46.1,95808.0,0.71,0.45,1,General,39,4.1
+201,Trabajador Regular,8,31,19.74,11.49,34.75,80362.0,0.71,1.04,0,General,2,3.8
+202,Trabajador Regular,10,39,8.78,11.37,49.16,84740.0,0.71,1.44,1,General,20,3.4
+203,Trabajador Regular,8,34,16.96,9.93,42.14,119698.0,0.71,0.77,3,General,41,3.0
+204,Trabajador Regular,8,33,8.46,11.02,48.91,102533.0,0.71,0.6,0,General,7,4.1
+205,Trabajador Regular,9,37,7.33,14.22,58.15,88178.0,0.71,1.32,0,Adulto Mayor,4,3.9
+206,Trabajador Regular,9,39,15.7,13.68,63.89,93288.0,0.71,0.44,1,General,5,3.7
+207,Trabajador Regular,10,42,7.35,8.38,41.46,89045.0,0.71,0.25,1,General,47,1.5
+208,Trabajador Regular,8,33,6.14,10.28,45.48,112671.0,0.71,1.26,1,General,49,3.0
+209,Trabajador Regular,11,43,17.9,9.17,41.83,103351.0,0.71,0.58,0,General,21,3.8
+210,Trabajador Regular,8,34,8.0,10.58,51.5,113100.0,0.71,1.12,1,General,29,5.0
+211,Trabajador Regular,8,33,9.22,13.09,53.98,117884.0,0.71,0.45,1,Adulto Mayor,52,4.1
+212,Trabajador Regular,10,42,9.54,8.68,35.75,100044.0,0.71,0.31,2,General,35,3.8
+213,Trabajador Regular,10,40,18.76,10.03,47.57,106908.0,0.71,1.03,2,General,33,2.8
+214,Trabajador Regular,8,32,8.39,10.88,52.99,97222.0,0.71,0.56,0,Adulto Mayor,41,3.2
+215,Trabajador Regular,10,42,7.08,13.49,60.28,84648.0,0.71,0.38,0,General,10,3.5
+216,Trabajador Regular,8,29,19.02,9.26,45.73,84532.0,0.71,0.98,0,General,7,2.9
+217,Trabajador Regular,10,39,9.85,12.41,50.89,107591.0,0.71,0.47,0,General,20,3.6
+218,Trabajador Regular,11,43,19.06,12.49,55.06,94930.0,0.71,1.09,1,Adulto Mayor,4,2.8
+219,Trabajador Regular,8,31,10.08,9.49,46.3,80267.0,0.71,0.31,0,General,9,2.7
+220,Trabajador Regular,11,43,7.36,12.32,55.18,88587.0,0.71,0.79,0,General,25,2.8
+221,Trabajador Regular,11,47,17.03,11.07,55.26,89167.0,0.71,1.13,0,General,53,4.6
+222,Trabajador Regular,10,43,18.51,9.51,39.88,103792.0,0.71,1.28,1,General,1,2.0
+223,Trabajador Regular,10,39,9.49,10.99,37.51,111989.0,0.71,1.32,0,General,2,2.9
+224,Trabajador Regular,8,30,17.53,11.5,46.79,85776.0,0.71,0.62,0,General,7,3.8
+225,Trabajador Regular,8,31,9.49,8.08,30.85,116961.0,0.71,1.23,2,General,4,2.7
+226,Trabajador Regular,8,29,18.95,11.87,41.67,109701.0,0.71,0.63,1,General,42,4.1
+227,Trabajador Regular,9,39,19.53,11.52,39.03,114353.0,0.71,1.32,0,General,29,1.8
+228,Trabajador Regular,10,41,17.28,9.61,31.08,86611.0,0.71,1.24,0,General,30,2.8
+229,Trabajador Regular,8,34,17.29,8.85,37.79,103286.0,0.71,0.64,0,General,19,3.8
+230,Trabajador Regular,9,39,9.06,11.9,45.59,97158.0,0.71,1.13,0,General,51,3.9
+231,Trabajador Regular,8,34,7.27,8.81,37.09,84688.0,0.71,0.51,0,General,7,5.0
+232,Trabajador Regular,9,33,16.85,13.55,42.52,98970.0,0.71,1.14,2,General,22,3.5
+233,Trabajador Regular,11,41,16.81,11.72,47.13,112824.0,0.71,0.27,1,General,2,3.0
+234,Trabajador Regular,11,46,9.42,14.78,46.3,105933.0,0.71,1.25,2,General,54,1.7
+235,Trabajador Regular,9,35,16.7,13.06,56.33,108351.0,0.71,1.08,0,General,56,1.7
+236,Trabajador Regular,10,37,19.23,13.47,60.68,112120.0,0.71,1.09,1,General,28,4.7
+237,Trabajador Regular,9,37,9.1,12.18,52.48,115565.0,0.71,0.45,1,General,59,3.7
+238,Trabajador Regular,8,33,17.47,11.91,49.64,85346.0,0.71,1.45,1,General,3,4.2
+239,Trabajador Regular,9,37,7.65,11.24,39.99,106188.0,0.71,1.28,3,General,8,3.6
+240,Trabajador Regular,8,33,16.72,14.22,66.1,105202.0,0.71,1.37,0,General,40,2.2
+241,Trabajador Regular,8,34,8.77,12.04,37.73,83797.0,0.71,1.19,2,Adulto Mayor,13,4.0
+242,Trabajador Regular,8,31,18.9,8.56,31.03,80630.0,0.71,0.89,0,General,5,3.5
+243,Trabajador Regular,8,33,8.67,12.47,55.68,107045.0,0.71,0.96,0,General,28,3.4
+244,Trabajador Regular,8,35,15.74,11.46,54.11,98447.0,0.71,0.82,1,General,21,2.4
+245,Trabajador Regular,11,45,17.56,12.54,44.53,86248.0,0.71,1.13,2,Adulto Mayor,48,4.4
+246,Trabajador Regular,8,35,17.42,13.62,67.03,101437.0,0.71,0.98,1,General,44,3.9
+247,Trabajador Regular,11,43,8.81,9.62,46.46,104653.0,0.71,1.36,0,General,24,3.6
+248,Trabajador Regular,11,47,7.13,14.81,58.22,113896.0,0.71,1.47,2,General,50,4.2
+249,Trabajador Regular,10,40,8.91,9.88,31.64,86700.0,0.71,1.2,0,General,40,2.3
+250,Trabajador Regular,10,42,18.49,8.91,31.29,94213.0,0.71,1.26,0,General,24,2.9
+251,Trabajador Regular,10,43,8.04,11.94,55.03,85486.0,0.71,1.03,0,General,17,3.4
+252,Trabajador Regular,8,35,17.46,8.4,32.23,98337.0,0.71,1.49,0,Adulto Mayor,55,3.1
+253,Trabajador Regular,10,41,7.01,11.3,48.71,102383.0,0.71,1.32,0,General,25,3.2
+254,Trabajador Regular,11,46,19.13,12.06,47.97,105790.0,0.71,0.72,0,General,28,2.5
+255,Trabajador Regular,8,34,16.7,13.78,49.21,117085.0,0.71,1.25,0,Adulto Mayor,49,3.1
+256,Trabajador Regular,10,43,6.73,12.71,43.73,88728.0,0.71,0.58,0,General,50,3.9
+257,Trabajador Regular,8,32,18.68,11.21,41.5,83751.0,0.71,0.3,0,General,26,3.9
+258,Trabajador Regular,10,39,5.88,13.32,44.09,99491.0,0.71,1.5,0,General,13,1.8
+259,Trabajador Regular,10,41,8.7,11.57,48.96,116424.0,0.71,0.31,0,General,52,2.6
+260,Trabajador Regular,8,34,16.22,8.35,37.14,84464.0,0.71,1.12,0,Adulto Mayor,39,3.3
+261,Trabajador Regular,10,43,7.14,14.0,65.36,117094.0,0.71,1.28,1,General,49,2.4
+262,Trabajador Regular,8,31,9.25,9.86,41.63,107140.0,0.71,1.0,0,General,36,3.7
+263,Trabajador Regular,9,37,19.24,10.43,40.37,111779.0,0.71,0.64,0,General,33,5.0
+264,Trabajador Regular,10,40,18.96,9.39,31.26,89600.0,0.71,0.81,0,Adulto Mayor,54,4.1
+265,Trabajador Regular,9,33,8.34,9.24,33.16,84592.0,0.71,0.83,0,General,23,4.2
+266,Trabajador Regular,10,38,18.6,10.09,32.44,97602.0,0.71,1.0,1,General,52,4.3
+267,Trabajador Regular,9,37,17.39,12.09,45.69,94205.0,0.71,1.07,2,General,50,4.6
+268,Trabajador Regular,9,33,18.94,12.04,47.28,84748.0,0.71,0.33,1,General,28,3.6
+269,Trabajador Regular,11,44,17.13,10.07,49.13,112750.0,0.71,1.46,0,Adulto Mayor,52,2.5
+270,Trabajador Regular,8,32,6.24,12.3,43.11,103105.0,0.71,0.35,1,Adulto Mayor,54,3.3
+271,Trabajador Regular,9,37,6.78,14.39,59.45,87307.0,0.71,0.73,0,General,6,4.3
+272,Trabajador Regular,8,34,9.17,8.23,32.51,96310.0,0.71,0.67,1,General,15,5.0
+273,Trabajador Regular,10,43,17.04,12.54,43.42,107254.0,0.71,0.72,0,Adulto Mayor,32,3.4
+274,Trabajador Regular,11,45,9.58,8.49,32.18,87271.0,0.71,0.77,0,General,31,4.5
+275,Trabajador Regular,10,42,19.88,14.71,50.6,115447.0,0.71,0.65,0,Adulto Mayor,38,3.5
+276,Trabajador Regular,9,34,6.76,11.11,53.17,106322.0,0.71,0.72,0,General,40,4.6
+277,Trabajador Regular,9,33,6.93,14.19,58.45,113140.0,0.71,0.54,0,General,56,3.7
+278,Trabajador Regular,9,35,8.84,12.34,48.22,111208.0,0.71,1.11,0,General,23,2.7
+279,Trabajador Regular,9,35,6.64,11.83,45.34,86409.0,0.71,1.25,1,General,25,2.7
+280,Trabajador Regular,9,35,18.71,9.64,44.95,117930.0,0.71,0.6,0,General,59,3.3
+281,Trabajador Regular,10,37,16.82,12.08,36.52,111495.0,0.71,1.47,0,General,8,3.4
+282,Trabajador Regular,10,43,16.3,8.65,33.06,86533.0,0.71,1.41,0,General,29,3.5
+283,Trabajador Regular,10,40,5.55,10.34,39.18,101198.0,0.71,1.26,0,Adulto Mayor,6,3.2
+284,Trabajador Regular,10,40,9.85,8.4,25.77,95676.0,0.71,1.47,0,General,47,2.8
+285,Trabajador Regular,11,41,17.15,14.13,64.71,85644.0,0.71,0.45,0,General,29,2.9
+286,Trabajador Regular,11,42,7.3,12.04,57.0,91578.0,0.71,0.76,0,General,16,4.4
+287,Trabajador Regular,11,46,17.09,13.76,56.6,111181.0,0.71,0.3,1,General,42,3.8
+288,Trabajador Regular,10,38,9.45,10.27,44.71,103770.0,0.71,0.25,0,Adulto Mayor,32,3.9
+289,Trabajador Regular,8,30,18.92,12.63,54.36,90043.0,0.71,1.13,0,General,32,3.8
+290,Trabajador Regular,9,33,8.5,8.19,34.79,112270.0,0.71,1.09,1,General,2,3.3
+291,Trabajador Regular,8,35,18.42,8.17,30.45,101868.0,0.71,1.4,0,General,36,3.8
+292,Trabajador Regular,9,38,17.3,13.55,58.96,107185.0,0.71,0.25,0,General,4,3.7
+293,Trabajador Regular,8,31,8.72,12.79,61.47,113491.0,0.71,1.27,1,General,27,3.4
+294,Trabajador Regular,11,47,18.49,14.24,43.1,92909.0,0.71,0.37,3,General,31,2.6
+295,Trabajador Regular,9,34,6.78,8.97,28.35,113189.0,0.71,0.33,1,General,1,1.6
+296,Trabajador Regular,8,30,7.14,12.86,47.97,109540.0,0.71,1.19,1,General,13,4.3
+297,Trabajador Regular,8,32,6.77,12.32,57.9,87850.0,0.71,0.39,1,Adulto Mayor,19,2.1
+298,Trabajador Regular,11,47,17.59,9.64,41.2,112803.0,0.71,0.75,1,General,8,5.0
+299,Trabajador Regular,10,40,9.51,10.36,50.59,101189.0,0.71,1.21,0,General,11,4.1
+300,Trabajador Regular,11,41,15.87,14.54,50.93,84818.0,0.71,0.72,0,General,36,2.6
+301,Trabajador Regular,9,38,15.97,10.8,34.9,115331.0,0.71,1.07,1,General,42,3.0
+302,Trabajador Regular,10,42,8.22,12.07,45.91,93523.0,0.71,0.45,0,Adulto Mayor,1,3.1
+303,Trabajador Regular,10,42,9.11,10.42,47.99,101611.0,0.71,1.39,0,General,16,4.3
+304,Trabajador Regular,10,43,17.99,8.56,41.79,110205.0,0.71,0.64,1,General,7,2.4
+305,Trabajador Regular,8,29,17.28,8.28,31.56,100651.0,0.71,0.85,1,General,21,2.8
+306,Trabajador Regular,11,47,6.66,11.08,47.51,95238.0,0.71,0.82,2,General,59,3.2
+307,Trabajador Regular,9,36,6.62,9.53,46.4,98645.0,0.71,1.45,1,General,9,3.5
+308,Trabajador Regular,9,37,9.07,13.35,54.01,89071.0,0.71,0.27,0,General,29,3.0
+309,Trabajador Regular,10,39,9.52,14.67,69.92,90825.0,0.71,0.26,0,General,16,3.2
+310,Trabajador Regular,8,31,18.68,8.79,42.52,111112.0,0.71,0.91,0,General,8,2.9
+311,Trabajador Regular,11,41,7.32,12.76,42.53,82364.0,0.71,1.41,0,General,59,4.1
+312,Trabajador Regular,11,47,6.92,13.36,51.14,106119.0,0.71,0.37,1,General,30,3.2
+313,Trabajador Regular,8,33,7.31,11.83,46.72,116897.0,0.71,1.06,0,General,14,4.3
+314,Trabajador Regular,9,37,20.15,13.18,55.67,80667.0,0.71,0.78,3,General,34,3.4
+315,Trabajador Regular,10,39,17.89,11.64,58.11,85409.0,0.71,0.26,1,Adulto Mayor,41,4.4
+316,Trabajador Regular,8,34,17.54,12.91,53.92,117547.0,0.71,1.07,0,General,44,2.8
+317,Trabajador Regular,9,35,16.98,13.46,55.57,90446.0,0.71,1.25,1,Adulto Mayor,37,3.4
+318,Trabajador Regular,9,37,19.17,10.02,30.18,99850.0,0.71,0.28,1,General,24,5.0
+319,Trabajador Regular,10,38,17.91,11.65,55.84,87852.0,0.71,0.99,0,General,23,4.5
+320,Trabajador Regular,10,37,18.48,10.29,34.26,87247.0,0.71,0.99,0,General,43,2.8
+321,Trabajador Regular,10,43,9.37,12.05,36.51,94415.0,0.71,1.25,0,General,52,4.3
+322,Trabajador Regular,8,35,7.95,12.75,62.03,119878.0,0.71,1.35,0,General,9,4.1
+323,Trabajador Regular,9,37,16.76,14.01,56.06,106996.0,0.71,0.89,3,General,26,3.2
+324,Trabajador Regular,10,41,16.91,10.3,32.02,87298.0,0.71,1.04,0,Adulto Mayor,11,3.4
+325,Trabajador Regular,9,36,18.38,8.05,32.57,116861.0,0.71,0.65,0,General,36,4.8
+326,Trabajador Regular,10,42,17.08,9.87,45.66,83296.0,0.71,0.63,2,General,23,3.6
+327,Trabajador Regular,9,37,9.0,12.52,50.34,84798.0,0.71,1.33,0,General,21,1.8
+328,Trabajador Regular,9,39,9.47,13.62,67.75,103914.0,0.71,0.46,0,General,27,2.9
+329,Trabajador Regular,11,46,16.44,13.86,56.78,87568.0,0.71,1.01,3,General,48,3.2
+330,Trabajador Regular,8,33,16.78,8.97,37.91,92252.0,0.71,0.69,0,General,47,2.9
+331,Trabajador Regular,8,29,8.74,8.97,27.12,101770.0,0.71,0.7,0,General,54,4.6
+332,Trabajador Regular,10,41,18.62,8.97,44.53,89999.0,0.71,0.99,0,General,35,5.0
+333,Trabajador Regular,8,30,8.58,9.94,30.73,117233.0,0.71,1.49,1,Adulto Mayor,40,3.8
+334,Trabajador Regular,8,33,8.64,8.84,27.72,108961.0,0.71,0.4,0,General,32,3.9
+335,Trabajador Regular,8,32,8.95,13.62,50.14,97767.0,0.71,1.22,0,General,4,3.1
+336,Trabajador Regular,10,43,19.32,9.96,45.45,115460.0,0.71,0.58,1,General,56,2.0
+337,Trabajador Regular,10,42,19.06,9.29,35.84,82457.0,0.71,0.8,2,General,30,2.6
+338,Trabajador Regular,11,42,17.45,14.41,63.92,91344.0,0.71,1.2,0,General,6,3.9
+339,Trabajador Regular,8,29,17.85,8.97,34.82,99314.0,0.71,1.42,2,General,15,3.4
+340,Trabajador Regular,9,38,7.47,9.12,39.96,86703.0,0.71,1.25,1,General,6,1.7
+341,Trabajador Regular,10,38,8.75,9.92,48.71,118145.0,0.71,0.47,0,General,2,3.4
+342,Trabajador Regular,10,38,8.19,11.34,44.88,110719.0,0.71,0.81,2,General,41,3.6
+343,Trabajador Regular,8,33,9.27,12.33,57.35,107552.0,0.71,0.5,0,General,12,3.7
+344,Trabajador Regular,11,41,19.55,9.43,37.13,112038.0,0.71,0.77,0,General,26,3.1
+345,Trabajador Regular,8,31,8.58,8.61,29.31,101820.0,0.71,0.26,0,General,17,4.6
+346,Trabajador Regular,8,33,9.16,14.19,58.3,101382.0,0.71,0.66,0,General,31,4.8
+347,Trabajador Regular,11,42,17.31,14.17,43.9,90283.0,0.71,0.36,1,General,32,4.7
+348,Trabajador Regular,8,31,9.05,10.09,38.98,92488.0,0.71,1.29,2,General,24,4.2
+349,Trabajador Regular,8,34,8.82,8.44,31.85,103337.0,0.71,0.52,0,General,33,3.5
+350,Trabajador Regular,9,33,6.58,11.72,44.44,104526.0,0.71,1.45,1,General,21,3.3
+351,Trabajador Regular,11,44,19.38,13.87,56.9,86126.0,0.71,1.16,2,General,6,2.6
+352,Trabajador Regular,8,32,8.22,9.34,38.41,103357.0,0.71,0.36,0,General,15,4.3
+353,Trabajador Regular,11,43,9.41,8.83,28.98,91459.0,0.71,0.95,1,General,14,4.0
+354,Trabajador Regular,9,36,8.16,8.37,37.26,84852.0,0.71,0.47,2,Adulto Mayor,12,3.7
+355,Trabajador Regular,8,30,8.73,11.41,34.8,89953.0,0.71,0.42,1,General,42,2.7
+356,Trabajador Regular,11,45,9.21,13.64,44.64,82789.0,0.71,0.61,2,General,58,4.0
+357,Trabajador Regular,9,33,16.95,8.6,42.52,100720.0,0.71,0.85,0,Adulto Mayor,32,4.9
+358,Trabajador Regular,11,42,17.36,10.65,52.83,98650.0,0.71,0.4,0,General,21,3.1
+359,Trabajador Regular,9,34,16.74,11.14,46.3,102836.0,0.71,0.76,2,General,25,3.4
+360,Trabajador Regular,11,42,16.43,9.41,33.22,86790.0,0.71,0.39,0,General,26,4.3
+361,Trabajador Regular,9,38,6.47,11.61,37.2,110071.0,0.71,1.33,0,General,26,2.9
+362,Trabajador Regular,11,44,18.77,11.76,39.8,108769.0,0.71,1.31,1,General,15,3.8
+363,Trabajador Regular,11,44,6.38,12.87,62.92,119820.0,0.71,0.8,0,General,30,3.1
+364,Trabajador Regular,8,35,19.2,10.23,30.86,95285.0,0.71,0.75,1,General,34,3.8
+365,Trabajador Regular,8,35,9.68,8.69,33.54,105140.0,0.71,1.5,0,General,15,3.5
+366,Trabajador Regular,8,33,16.63,14.68,71.02,81880.0,0.71,0.55,2,General,57,3.0
+367,Trabajador Regular,10,38,6.85,8.93,31.13,91668.0,0.71,0.84,0,General,48,5.0
+368,Trabajador Regular,10,39,19.48,9.06,38.02,106590.0,0.71,0.98,0,General,40,3.7
+369,Trabajador Regular,10,42,17.83,10.18,40.99,114273.0,0.71,0.92,0,General,30,3.5
+370,Trabajador Regular,11,46,19.4,14.05,70.14,97074.0,0.71,1.16,0,General,20,4.4
+371,Trabajador Regular,10,43,18.57,11.52,53.9,106033.0,0.71,0.89,1,Adulto Mayor,53,2.2
+372,Trabajador Regular,11,43,8.01,8.37,32.64,90190.0,0.71,0.37,0,General,21,3.1
+373,Trabajador Regular,8,29,6.76,11.27,47.48,97134.0,0.71,0.39,2,General,31,3.8
+374,Trabajador Regular,9,33,6.97,14.62,45.53,117240.0,0.71,1.36,0,General,47,4.7
+375,Trabajador Regular,9,33,7.28,12.11,56.22,95691.0,0.71,0.89,0,General,45,4.2
+376,Trabajador Regular,9,37,19.4,14.37,43.28,112427.0,0.71,0.45,1,General,36,2.0
+377,Trabajador Regular,10,37,7.99,10.84,36.19,119098.0,0.71,0.59,0,General,42,5.0
+378,Trabajador Regular,8,31,19.09,13.58,49.91,108220.0,0.71,0.54,0,General,39,1.8
+379,Trabajador Regular,11,46,9.49,14.11,49.21,98004.0,0.71,0.82,0,General,46,4.5
+380,Trabajador Regular,11,47,17.38,14.77,57.4,92840.0,0.71,0.59,0,Adulto Mayor,24,3.3
+381,Trabajador Regular,8,29,16.95,10.25,34.67,92379.0,0.71,0.81,1,General,31,1.9
+382,Trabajador Regular,10,40,17.13,8.45,35.42,109583.0,0.71,1.27,0,General,22,3.0
+383,Trabajador Regular,9,35,16.99,9.54,33.47,115108.0,0.71,0.52,1,General,24,2.9
+384,Trabajador Regular,9,36,18.43,11.54,52.58,114333.0,0.71,0.48,0,General,2,2.8
+385,Trabajador Regular,8,33,18.69,14.06,54.68,85482.0,0.71,1.16,1,General,12,3.1
+386,Trabajador Regular,8,30,6.35,11.99,36.01,90428.0,0.71,0.47,1,Adulto Mayor,45,1.9
+387,Trabajador Regular,10,41,8.78,11.12,45.69,91918.0,0.71,0.63,0,General,20,3.6
+388,Trabajador Regular,8,35,19.0,13.35,47.15,112271.0,0.71,0.36,1,General,59,3.0
+389,Trabajador Regular,11,44,8.86,12.1,48.1,100968.0,0.71,1.06,2,Adulto Mayor,27,3.3
+390,Trabajador Regular,9,39,9.58,14.79,57.78,100280.0,0.71,1.05,0,General,3,3.2
+391,Trabajador Regular,11,45,18.13,8.15,25.95,107238.0,0.71,0.92,0,General,43,2.7
+392,Trabajador Regular,9,36,16.92,8.45,35.37,113001.0,0.71,1.23,0,General,21,3.4
+393,Trabajador Regular,8,35,9.52,13.25,58.27,92277.0,0.71,1.08,0,Adulto Mayor,3,3.9
+394,Trabajador Regular,11,47,17.55,13.16,52.66,102910.0,0.71,1.09,0,General,54,3.5
+395,Trabajador Regular,10,41,19.06,12.24,52.19,101082.0,0.71,1.19,1,General,7,4.9
+396,Trabajador Regular,10,37,19.04,8.77,29.86,119933.0,0.71,1.49,0,General,28,2.6
+397,Trabajador Regular,11,47,6.47,10.47,34.04,85194.0,0.71,1.45,0,Adulto Mayor,3,4.0
+398,Trabajador Regular,9,37,9.65,12.92,60.34,82249.0,0.71,0.61,0,General,52,3.9
+399,Trabajador Regular,8,34,7.26,9.23,32.04,99775.0,0.71,0.43,2,General,54,2.8
+400,Trabajador Regular,10,43,7.51,11.45,55.24,117121.0,0.71,1.48,0,General,39,3.1
+401,Trabajador Regular,10,40,16.89,14.63,49.91,104547.0,0.71,1.43,0,General,48,3.7
+402,Trabajador Regular,9,38,19.68,8.99,29.31,105737.0,0.71,0.46,1,General,22,3.2
+403,Trabajador Regular,9,37,19.52,9.86,30.36,98223.0,0.71,0.78,0,General,48,4.7
+404,Trabajador Regular,9,38,16.47,8.92,42.6,91001.0,0.71,1.27,1,Adulto Mayor,5,4.1
+405,Trabajador Regular,8,30,9.34,14.67,51.03,104965.0,0.71,0.59,0,General,25,3.4
+406,Trabajador Regular,10,42,19.32,10.1,39.53,83822.0,0.71,1.34,0,Adulto Mayor,42,4.3
+407,Trabajador Regular,9,34,17.87,9.66,30.59,110801.0,0.71,0.68,0,General,3,2.8
+408,Trabajador Regular,9,34,18.67,9.82,31.29,95977.0,0.71,0.46,1,Adulto Mayor,41,4.0
+409,Trabajador Regular,11,47,18.66,10.14,40.22,82527.0,0.71,0.7,0,General,55,4.1
+410,Trabajador Regular,10,41,17.67,11.02,50.63,103817.0,0.71,1.01,0,Adulto Mayor,40,3.4
+411,Trabajador Regular,11,46,18.83,9.48,42.4,92801.0,0.71,0.49,1,Adulto Mayor,19,3.9
+412,Trabajador Regular,10,39,18.51,11.68,39.69,110022.0,0.71,1.35,0,General,7,5.0
+413,Trabajador Regular,9,36,19.32,13.81,52.91,90332.0,0.71,0.81,0,General,16,2.4
+414,Trabajador Regular,8,35,5.99,11.96,57.81,112033.0,0.71,1.15,0,General,58,1.2
+415,Trabajador Regular,9,38,8.46,14.54,62.16,115947.0,0.71,0.81,0,General,2,1.1
+416,Trabajador Regular,8,33,8.68,11.62,36.82,119383.0,0.71,1.46,0,General,11,4.8
+417,Trabajador Regular,8,34,19.35,12.3,58.86,83145.0,0.71,1.49,0,General,55,4.4
+418,Trabajador Regular,9,38,6.6,10.88,37.73,80786.0,0.71,0.59,1,General,58,2.7
+419,Trabajador Regular,9,33,19.06,10.16,37.98,110789.0,0.71,1.43,1,General,59,3.1
+420,Trabajador Regular,11,42,19.3,9.52,38.88,118728.0,0.71,0.48,0,General,39,3.1
+421,Trabajador Regular,9,38,7.01,11.52,40.49,108055.0,0.71,1.0,0,General,21,3.8
+422,Trabajador Regular,8,32,17.27,8.88,40.23,88408.0,0.71,0.92,0,General,57,4.3
+423,Trabajador Regular,10,39,19.24,9.86,30.21,84778.0,0.71,0.82,0,General,16,4.7
+424,Trabajador Regular,9,36,18.94,11.13,35.67,80637.0,0.71,1.24,0,General,22,3.6
+425,Trabajador Regular,11,41,9.13,8.89,34.27,86434.0,0.71,0.38,2,General,14,4.3
+426,Trabajador Regular,8,32,8.99,11.3,44.99,113871.0,0.71,0.86,0,General,37,4.5
+427,Trabajador Regular,9,36,6.87,14.64,52.87,86754.0,0.71,0.29,0,General,40,3.2
+428,Trabajador Regular,9,36,17.25,10.64,37.42,89739.0,0.71,0.35,0,General,39,3.5
+429,Trabajador Regular,8,35,6.47,13.73,59.95,87343.0,0.71,0.6,0,General,36,5.0
+430,Trabajador Regular,11,42,19.11,13.14,47.88,81386.0,0.71,1.07,0,General,19,2.7
+431,Trabajador Regular,9,37,19.29,11.57,41.65,86051.0,0.71,1.35,0,General,20,4.0
+432,Trabajador Regular,10,40,18.67,13.95,56.7,98853.0,0.71,1.23,0,General,54,3.8
+433,Trabajador Regular,9,35,7.06,11.78,36.53,82516.0,0.71,1.18,0,General,52,4.0
+434,Trabajador Regular,11,42,16.32,11.42,43.58,119463.0,0.71,0.32,0,General,34,2.9
+435,Trabajador Regular,9,38,8.38,9.38,34.13,103740.0,0.71,1.46,0,General,46,3.7
+436,Trabajador Regular,9,35,19.5,13.48,65.71,107677.0,0.71,0.34,0,General,22,4.6
+437,Trabajador Regular,9,35,18.49,8.36,33.38,84933.0,0.71,1.25,0,General,47,2.2
+438,Trabajador Regular,9,33,7.32,9.33,34.84,84232.0,0.71,0.34,0,General,38,4.2
+439,Trabajador Regular,11,45,15.79,14.8,49.13,94166.0,0.71,1.4,0,General,58,3.5
+440,Trabajador Regular,8,31,8.79,8.07,25.7,102274.0,0.71,0.74,0,General,59,3.1
+441,Trabajador Regular,10,42,6.96,11.64,39.35,98482.0,0.71,0.37,0,General,30,4.3
+442,Trabajador Regular,9,33,17.04,12.14,52.25,90227.0,0.71,0.49,1,General,33,2.9
+443,Trabajador Regular,9,37,7.24,11.17,36.69,95577.0,0.71,0.62,1,Adulto Mayor,48,3.4
+444,Trabajador Regular,11,47,16.47,11.96,47.93,80541.0,0.71,1.31,1,General,33,3.8
+445,Trabajador Regular,11,41,6.08,8.59,37.54,108310.0,0.71,0.35,0,General,3,4.0
+446,Trabajador Regular,10,40,9.16,11.56,40.3,109790.0,0.71,1.38,0,General,38,4.9
+447,Trabajador Regular,10,43,19.1,10.9,47.91,90730.0,0.71,0.44,0,General,9,3.6
+448,Trabajador Regular,8,30,6.49,13.94,67.08,101664.0,0.71,0.46,2,General,48,3.0
+449,Trabajador Regular,9,35,7.12,11.71,35.78,89866.0,0.71,0.6,0,General,27,4.2
+450,Trabajador Regular,8,34,5.96,11.08,52.25,107368.0,0.71,1.34,0,General,56,3.5
+451,Trabajador Regular,11,46,9.35,8.33,30.87,114263.0,0.71,0.78,0,General,18,3.5
+452,Trabajador Regular,10,42,9.47,8.72,38.89,95490.0,0.71,0.48,0,General,53,2.1
+453,Trabajador Regular,11,46,16.44,14.68,69.71,108318.0,0.71,0.99,2,General,34,4.7
+454,Trabajador Regular,9,39,8.09,14.35,48.53,104617.0,0.71,0.68,0,General,17,2.9
+455,Trabajador Regular,10,38,16.62,14.54,65.9,106318.0,0.71,1.46,2,General,21,3.6
+456,Trabajador Regular,11,43,18.17,8.07,27.36,99653.0,0.71,0.45,0,Adulto Mayor,7,3.2
+457,Trabajador Regular,9,39,6.47,14.24,54.43,85809.0,0.71,1.01,1,General,4,1.8
+458,Trabajador Regular,11,44,6.55,14.46,49.36,114964.0,0.71,1.32,1,General,34,2.5
+459,Trabajador Regular,10,40,17.29,12.73,61.32,109191.0,0.71,0.7,0,Adulto Mayor,6,3.5
+460,Trabajador Regular,8,30,16.64,13.0,55.22,118822.0,0.71,0.9,2,General,11,3.5
+461,Trabajador Regular,8,29,6.06,9.81,29.94,91408.0,0.71,0.6,1,General,22,3.4
+462,Trabajador Regular,8,32,18.96,12.59,46.37,109901.0,0.71,1.35,0,General,16,3.6
+463,Trabajador Regular,11,44,7.52,14.17,69.21,109583.0,0.71,0.76,0,General,27,1.9
+464,Trabajador Regular,8,34,19.45,11.38,43.02,116363.0,0.71,0.98,1,General,57,4.7
+465,Trabajador Regular,9,34,9.05,14.56,52.64,114782.0,0.71,0.3,0,General,24,2.6
+466,Trabajador Regular,8,33,17.89,8.79,33.52,99403.0,0.71,0.61,0,General,50,3.5
+467,Trabajador Regular,10,43,17.1,14.51,71.03,82772.0,0.71,0.57,1,General,6,4.6
+468,Trabajador Regular,10,43,17.44,14.27,62.4,114359.0,0.71,0.79,1,Adulto Mayor,5,3.3
+469,Trabajador Regular,10,37,9.57,10.72,49.21,92230.0,0.71,0.44,0,General,14,3.1
+470,Trabajador Regular,11,45,17.18,9.77,40.17,101103.0,0.71,0.27,1,General,29,4.3
+471,Trabajador Regular,10,39,19.29,10.91,38.91,91355.0,0.71,0.7,0,General,56,4.0
+472,Trabajador Regular,10,43,18.76,13.96,64.17,90687.0,0.71,0.87,0,Adulto Mayor,39,2.4
+473,Trabajador Regular,8,34,16.49,11.28,47.18,115474.0,0.71,1.0,0,General,33,4.1
+474,Trabajador Regular,9,38,16.24,14.53,53.62,86439.0,0.71,0.25,0,General,33,3.3
+475,Trabajador Regular,9,35,7.54,11.34,56.58,107167.0,0.71,0.76,0,General,41,3.7
+476,Trabajador Regular,10,43,19.13,14.99,53.59,91218.0,0.71,0.61,2,General,26,4.5
+477,Trabajador Regular,11,45,19.62,9.1,27.57,92509.0,0.71,0.78,1,General,23,3.8
+478,Trabajador Regular,8,30,19.1,10.87,39.86,84998.0,0.71,0.57,0,General,45,4.4
+479,Trabajador Regular,10,37,7.09,12.4,46.24,101417.0,0.71,1.28,0,Adulto Mayor,31,2.8
+480,Trabajador Regular,8,31,19.02,8.38,34.13,117430.0,0.71,1.25,2,Adulto Mayor,32,4.6
+481,Trabajador Regular,9,36,7.34,8.62,34.69,116741.0,0.71,0.38,0,General,18,3.4
+482,Trabajador Regular,8,30,9.05,10.32,48.23,92395.0,0.71,1.32,0,General,51,4.8
+483,Trabajador Regular,8,34,17.87,14.94,63.64,94812.0,0.71,0.54,0,General,25,3.5
+484,Trabajador Regular,9,34,18.77,10.99,49.09,93452.0,0.71,0.85,0,General,58,2.9
+485,Trabajador Regular,11,45,7.58,8.03,39.15,84251.0,0.71,1.07,1,General,49,3.6
+486,Trabajador Regular,9,39,9.09,11.71,46.39,107223.0,0.71,0.58,0,General,17,3.3
+487,Trabajador Regular,9,35,5.7,14.84,50.49,88614.0,0.71,1.02,1,General,20,3.1
+488,Trabajador Regular,11,44,16.95,12.54,55.15,105526.0,0.71,0.45,0,General,13,3.1
+489,Trabajador Regular,9,36,7.69,10.14,42.44,101507.0,0.71,1.35,0,General,47,3.0
+490,Trabajador Regular,11,42,5.69,8.05,37.34,94393.0,0.71,0.72,0,General,12,2.5
+491,Trabajador Regular,10,38,17.87,14.32,67.32,96573.0,0.71,0.33,1,General,25,2.9
+492,Trabajador Regular,11,46,19.37,13.84,64.86,92128.0,0.71,1.32,0,General,54,3.5
+493,Trabajador Regular,9,36,8.47,12.94,60.06,89454.0,0.71,0.71,0,General,47,1.7
+494,Trabajador Regular,8,35,18.43,8.11,27.03,104266.0,0.71,0.35,0,General,38,4.1
+495,Trabajador Regular,11,41,8.92,8.28,41.14,95339.0,0.71,0.57,1,General,30,5.0
+496,Trabajador Regular,11,45,17.56,10.76,46.2,86024.0,0.71,0.51,2,General,54,4.0
+497,Trabajador Regular,9,34,18.69,14.3,68.94,117732.0,0.71,0.41,0,General,27,4.1
+498,Trabajador Regular,9,35,16.51,12.36,38.93,100148.0,0.71,1.34,0,General,52,1.9
+499,Trabajador Regular,10,41,19.34,9.98,30.7,119784.0,0.71,0.3,0,General,29,5.0
+500,Trabajador Regular,9,39,8.93,12.65,51.3,118778.0,0.71,0.38,0,General,12,1.9
+501,Trabajador Regular,11,47,7.14,11.44,52.28,103357.0,0.71,0.34,0,General,50,3.2
+502,Trabajador Regular,9,38,8.97,13.17,62.34,105050.0,0.71,1.07,1,General,15,2.5
+503,Trabajador Regular,11,46,10.04,13.39,42.95,118495.0,0.71,0.89,0,General,9,2.7
+504,Trabajador Regular,8,32,7.55,12.28,52.16,85281.0,0.71,1.27,0,General,58,3.5
+505,Trabajador Regular,10,38,7.0,9.64,36.8,111203.0,0.71,1.4,0,General,26,2.3
+506,Trabajador Regular,11,43,17.64,9.23,42.72,101670.0,0.71,1.42,0,Adulto Mayor,10,1.0
+507,Trabajador Regular,9,38,6.72,10.68,49.02,98253.0,0.71,1.32,0,Adulto Mayor,17,2.3
+508,Trabajador Regular,11,47,17.22,11.07,45.19,118719.0,0.71,0.93,0,General,33,3.5
+509,Trabajador Regular,8,35,19.3,10.57,34.75,107835.0,0.71,1.27,0,General,27,3.2
+510,Trabajador Regular,8,34,9.43,9.14,42.27,114136.0,0.71,1.38,0,General,36,3.8
+511,Trabajador Regular,11,47,8.78,9.79,33.11,106798.0,0.71,0.35,0,General,47,4.9
+512,Trabajador Regular,9,37,9.05,8.16,31.52,115000.0,0.71,1.49,0,Adulto Mayor,28,3.8
+513,Trabajador Regular,8,33,17.14,14.49,71.01,102193.0,0.71,0.33,2,General,50,3.7
+514,Trabajador Regular,9,33,18.28,10.61,46.07,82879.0,0.71,0.85,0,General,33,4.2
+515,Trabajador Regular,11,43,17.04,8.84,32.19,114706.0,0.71,0.75,0,General,22,3.8
+516,Trabajador Regular,9,37,8.83,12.03,49.42,87535.0,0.71,1.49,1,General,11,3.3
+517,Trabajador Regular,11,44,18.76,10.97,35.73,84917.0,0.71,0.66,0,General,16,4.3
+518,Trabajador Regular,8,30,7.19,11.18,45.62,113984.0,0.71,0.87,0,General,2,4.1
+519,Trabajador Regular,9,36,19.11,8.85,27.93,101092.0,0.71,0.36,0,General,23,2.8
+520,Trabajador Regular,9,34,8.68,14.83,52.98,96952.0,0.71,0.92,0,Adulto Mayor,19,3.3
+521,Trabajador Regular,8,31,8.45,8.46,37.06,102896.0,0.71,0.87,0,Adulto Mayor,39,4.2
+522,Trabajador Regular,9,36,17.12,10.13,44.34,114558.0,0.71,0.4,0,General,28,1.7
+523,Trabajador Regular,8,32,17.65,13.14,40.87,115515.0,0.71,0.49,0,Adulto Mayor,3,5.0
+524,Trabajador Regular,10,41,16.63,8.89,38.04,83006.0,0.71,1.22,1,General,31,2.8
+525,Trabajador Regular,8,30,7.98,11.48,36.6,91629.0,0.71,0.57,0,General,14,3.1
+526,Trabajador Regular,11,41,7.05,13.83,60.81,91657.0,0.71,0.28,2,General,13,3.6
+527,Trabajador Regular,10,39,9.01,8.57,37.98,89985.0,0.71,1.0,0,General,23,3.5
+528,Trabajador Regular,9,36,9.24,11.53,54.56,118107.0,0.71,0.41,0,General,26,2.4
+529,Trabajador Regular,8,32,17.5,14.51,67.83,119819.0,0.71,0.67,2,General,42,2.2
+530,Trabajador Regular,10,38,9.34,9.92,46.54,97100.0,0.71,0.44,1,General,8,4.2
+531,Trabajador Regular,9,37,7.34,13.4,51.41,109936.0,0.71,0.55,1,General,56,3.2
+532,Trabajador Regular,11,41,17.41,11.8,40.89,102945.0,0.71,0.62,0,General,8,2.6
+533,Trabajador Regular,11,41,8.78,14.66,62.23,108269.0,0.71,1.4,1,Adulto Mayor,9,3.7
+534,Trabajador Regular,10,37,18.58,13.11,53.03,82967.0,0.71,1.31,2,General,58,4.9
+535,Trabajador Regular,8,35,19.25,10.19,49.2,113625.0,0.71,0.62,1,Adulto Mayor,29,3.0
+536,Trabajador Regular,11,44,7.29,8.65,38.55,93892.0,0.71,0.76,0,General,45,2.7
+537,Trabajador Regular,8,30,8.94,12.36,38.48,80955.0,0.71,0.69,0,General,17,3.3
+538,Trabajador Regular,10,42,19.99,13.45,40.9,115619.0,0.71,1.19,1,General,7,3.4
+539,Trabajador Regular,10,43,6.47,12.7,38.89,109060.0,0.71,1.21,0,General,8,2.6
+540,Trabajador Regular,10,38,19.37,11.66,41.78,90676.0,0.71,1.02,0,General,11,3.5
+541,Trabajador Regular,10,37,19.43,8.51,40.51,90266.0,0.71,1.1,1,General,33,3.1
+542,Trabajador Regular,8,33,8.33,8.34,25.55,102167.0,0.71,1.3,0,General,46,4.6
+543,Trabajador Regular,9,34,18.6,12.48,38.8,96295.0,0.71,1.38,0,Adulto Mayor,11,3.8
+544,Trabajador Regular,8,35,17.82,8.99,26.98,112406.0,0.71,1.16,0,General,56,5.0
+545,Trabajador Regular,9,39,18.7,8.1,39.21,85145.0,0.71,0.78,0,General,22,3.4
+546,Trabajador Regular,8,33,8.94,12.3,39.05,95661.0,0.71,1.03,0,General,57,3.6
+547,Trabajador Regular,8,35,17.93,9.74,35.55,93369.0,0.71,1.19,2,General,47,3.5
+548,Trabajador Regular,11,47,9.54,11.5,50.12,95679.0,0.71,1.0,0,Adulto Mayor,6,3.3
+549,Trabajador Regular,10,37,18.7,13.6,53.16,106822.0,0.71,1.15,0,Adulto Mayor,57,2.9
+550,Trabajador Regular,10,37,16.92,9.61,38.74,90140.0,0.71,0.96,0,General,39,2.8
+551,Trabajador Regular,10,38,9.57,14.61,53.64,102428.0,0.71,0.51,0,General,37,3.4
+552,Trabajador Regular,9,38,19.48,11.98,46.46,82690.0,0.71,1.02,1,Adulto Mayor,30,3.3
+553,Trabajador Regular,9,33,16.66,11.47,44.07,96421.0,0.71,0.5,0,General,56,4.3
+554,Trabajador Regular,11,41,8.42,11.01,54.71,91910.0,0.71,1.43,1,General,52,3.1
+555,Trabajador Regular,9,36,8.08,14.21,45.62,112906.0,0.71,0.75,0,General,55,2.0
+556,Trabajador Regular,10,40,7.6,12.94,51.52,90308.0,0.71,0.53,0,General,44,3.5
+557,Trabajador Regular,8,31,7.15,10.76,42.89,115226.0,0.71,1.1,1,General,29,3.2
+558,Trabajador Regular,11,46,7.22,8.26,30.01,92564.0,0.71,1.04,0,Adulto Mayor,36,3.5
+559,Trabajador Regular,8,35,6.51,10.46,52.26,115554.0,0.71,0.45,0,Adulto Mayor,30,3.4
+560,Trabajador Regular,11,46,8.92,14.65,45.81,104121.0,0.71,1.09,0,Adulto Mayor,7,3.7
+561,Trabajador Regular,11,45,18.95,12.19,37.32,90996.0,0.71,0.54,0,General,3,2.6
+562,Trabajador Regular,10,38,16.88,10.88,33.03,90821.0,0.71,0.81,0,General,13,4.0
+563,Trabajador Regular,10,41,17.5,8.96,39.18,116532.0,0.71,1.45,0,General,50,2.5
+564,Trabajador Regular,11,41,8.49,14.94,47.86,96186.0,0.71,1.12,0,General,4,2.5
+565,Trabajador Regular,8,33,19.35,13.41,52.9,104709.0,0.71,0.87,1,General,46,2.6
+566,Trabajador Regular,9,37,19.07,13.64,50.57,105688.0,0.71,1.24,0,General,47,2.3
+567,Trabajador Regular,9,34,16.78,8.71,38.43,81247.0,0.71,0.39,3,General,5,4.9
+568,Trabajador Regular,8,34,18.0,14.57,48.16,80394.0,0.71,0.96,0,General,23,2.5
+569,Trabajador Regular,8,34,9.7,10.59,42.06,92551.0,0.71,0.38,3,General,22,4.9
+570,Trabajador Regular,8,32,8.46,10.24,49.43,96369.0,0.71,0.56,1,General,28,3.6
+571,Trabajador Regular,10,38,16.33,12.39,54.12,85018.0,0.71,0.76,0,General,19,3.2
+572,Trabajador Regular,11,46,6.98,8.75,30.86,113556.0,0.71,0.96,1,Adulto Mayor,59,3.4
+573,Trabajador Regular,11,45,6.59,14.13,54.12,96111.0,0.71,1.14,0,General,59,4.8
+574,Trabajador Regular,10,43,7.38,9.38,44.93,84224.0,0.71,1.34,0,General,59,2.6
+575,Trabajador Regular,8,31,9.9,14.56,46.35,80780.0,0.71,0.49,1,General,57,3.4
+576,Trabajador Regular,9,33,18.82,8.39,39.76,91789.0,0.71,0.68,1,General,10,3.3
+577,Trabajador Regular,10,40,8.18,9.45,35.49,92667.0,0.71,0.49,1,General,46,2.7
+578,Trabajador Regular,8,29,17.53,13.68,67.86,117062.0,0.71,0.88,0,General,42,3.4
+579,Trabajador Regular,8,30,6.86,11.86,44.11,85032.0,0.71,0.81,1,General,59,4.1
+580,Trabajador Regular,9,37,8.49,12.97,56.49,80977.0,0.71,1.09,0,General,35,3.8
+581,Trabajador Regular,11,47,19.32,9.43,32.95,119844.0,0.71,0.66,0,General,59,4.2
+582,Trabajador Regular,9,36,18.98,12.18,51.26,99205.0,0.71,0.38,0,General,9,3.4
+583,Trabajador Regular,11,42,16.41,9.58,29.22,108917.0,0.71,0.8,0,Adulto Mayor,21,3.8
+584,Trabajador Regular,9,36,8.93,11.65,54.42,113208.0,0.71,0.51,0,General,22,3.6
+585,Trabajador Regular,10,41,19.73,14.95,67.53,111745.0,0.71,0.29,0,General,55,3.9
+586,Trabajador Regular,8,31,8.99,8.92,39.17,88243.0,0.71,1.09,2,General,5,4.4
+587,Trabajador Regular,9,37,6.0,9.99,33.37,93414.0,0.71,0.45,0,Adulto Mayor,26,4.5
+588,Trabajador Regular,8,29,17.26,13.84,55.07,110503.0,0.71,0.84,2,Adulto Mayor,37,3.4
+589,Trabajador Regular,8,32,9.12,14.04,54.73,82514.0,0.71,1.01,1,General,24,3.6
+590,Trabajador Regular,10,43,18.36,12.11,37.94,113187.0,0.71,0.84,3,Adulto Mayor,36,2.6
+591,Trabajador Regular,9,35,7.38,12.08,49.26,98179.0,0.71,0.55,0,General,51,3.5
+592,Trabajador Regular,11,47,16.45,8.34,37.93,102827.0,0.71,0.57,0,Adulto Mayor,59,3.4
+593,Trabajador Regular,9,36,18.62,9.39,39.22,82562.0,0.71,0.67,1,General,45,3.2
+594,Trabajador Regular,8,32,7.28,9.83,48.85,92389.0,0.71,1.37,4,General,16,2.3
+595,Trabajador Regular,11,45,17.55,11.73,50.17,118133.0,0.71,1.01,0,Adulto Mayor,16,4.1
+596,Trabajador Regular,11,44,7.13,12.74,51.53,111278.0,0.71,0.39,0,Adulto Mayor,37,3.9
+597,Trabajador Regular,10,41,6.67,13.67,44.71,98746.0,0.71,1.47,1,General,44,3.1
+598,Trabajador Regular,10,43,17.24,8.0,33.55,116638.0,0.71,1.06,1,General,57,2.9
+599,Trabajador Regular,8,30,17.6,11.17,42.98,86271.0,0.71,1.23,2,General,41,3.4
+600,Trabajador Regular,8,29,8.58,14.21,56.02,115125.0,0.71,1.32,0,General,15,3.2
+601,Trabajador Regular,9,39,18.94,8.46,28.21,119713.0,0.71,1.29,0,General,53,3.8
+602,Trabajador Regular,8,32,16.77,11.41,41.43,88083.0,0.71,0.47,0,General,50,3.3
+603,Trabajador Regular,8,34,17.59,10.06,34.51,86345.0,0.71,1.26,0,General,41,2.5
+604,Trabajador Regular,8,35,16.59,13.16,55.3,106218.0,0.71,0.33,0,General,47,3.1
+605,Trabajador Regular,9,37,17.35,14.16,56.28,105225.0,0.71,1.35,2,General,8,3.9
+606,Trabajador Regular,9,36,9.01,13.94,42.39,104180.0,0.71,0.79,0,General,38,2.4
+607,Trabajador Regular,11,45,9.12,14.63,58.66,115484.0,0.71,0.59,0,General,34,4.6
+608,Trabajador Regular,11,45,19.13,9.5,32.23,96510.0,0.71,0.71,1,General,45,3.1
+609,Trabajador Regular,9,35,16.77,11.49,47.19,102354.0,0.71,0.28,0,General,47,3.4
+610,Trabajador Regular,11,47,10.29,9.04,34.33,116176.0,0.71,1.35,0,General,19,3.5
+611,Trabajador Regular,11,46,9.44,11.67,35.57,111628.0,0.71,1.01,1,General,28,2.2
+612,Trabajador Regular,8,30,8.44,9.84,39.44,109762.0,0.71,0.88,3,Adulto Mayor,28,2.9
+613,Trabajador Regular,8,29,19.55,9.54,36.03,114629.0,0.71,0.52,0,General,13,2.9
+614,Trabajador Regular,10,38,19.21,9.97,39.5,97920.0,0.71,0.61,0,General,15,3.5
+615,Trabajador Regular,9,37,17.04,13.32,52.78,117263.0,0.71,0.56,0,General,10,3.2
+616,Trabajador Regular,10,40,8.46,11.44,34.78,106855.0,0.71,0.46,1,General,17,3.0
+617,Trabajador Regular,10,41,17.2,10.88,53.26,85055.0,0.71,1.22,0,Adulto Mayor,52,2.2
+618,Trabajador Regular,11,42,7.4,11.3,45.11,109290.0,0.71,1.46,1,General,56,5.0
+619,Trabajador Regular,9,36,16.39,13.35,53.21,93560.0,0.71,1.3,1,Adulto Mayor,45,3.5
+620,Trabajador Regular,10,43,17.05,10.06,31.92,110377.0,0.71,1.49,0,Adulto Mayor,54,3.2
+621,Trabajador Regular,9,34,18.33,10.74,37.85,93722.0,0.71,0.89,0,General,53,4.4
+622,Trabajador Regular,11,46,7.05,13.98,48.69,115052.0,0.71,0.89,1,General,13,3.0
+623,Trabajador Regular,10,37,6.94,14.96,57.46,104318.0,0.71,1.27,1,General,8,4.1
+624,Trabajador Regular,10,40,7.5,13.01,44.88,83937.0,0.71,0.37,0,General,13,4.6
+625,Trabajador Regular,9,33,6.75,10.24,47.31,107588.0,0.71,0.37,0,General,31,3.5
+626,Trabajador Regular,11,44,17.04,8.36,40.85,101089.0,0.71,0.67,0,General,48,5.0
+627,Trabajador Regular,10,42,8.65,9.03,34.84,87828.0,0.71,0.43,1,Adulto Mayor,25,3.8
+628,Trabajador Regular,10,39,7.02,13.05,39.31,103698.0,0.71,0.39,1,General,50,5.0
+629,Trabajador Regular,9,36,19.09,10.57,47.67,118575.0,0.71,1.26,0,General,5,3.2
+630,Trabajador Regular,10,41,18.14,10.79,36.04,110475.0,0.71,0.95,0,General,54,3.9
+631,Trabajador Regular,11,47,17.7,14.68,66.79,112145.0,0.71,0.33,0,General,1,4.5
+632,Trabajador Regular,9,38,7.8,10.3,45.75,105751.0,0.71,1.06,1,General,14,1.8
+633,Trabajador Regular,10,40,19.17,9.77,33.27,93615.0,0.71,1.44,0,General,32,4.5
+634,Trabajador Regular,8,30,17.41,13.97,57.51,101285.0,0.71,0.4,1,General,1,2.6
+635,Trabajador Regular,8,34,17.29,12.19,43.7,107356.0,0.71,0.63,0,General,38,4.6
+636,Trabajador Regular,9,39,18.07,12.97,48.36,113331.0,0.71,0.38,1,Adulto Mayor,8,2.8
+637,Trabajador Regular,8,34,8.85,8.21,31.15,102853.0,0.71,1.27,0,General,55,2.2
+638,Trabajador Regular,10,37,6.8,9.54,32.46,116900.0,0.71,1.17,0,General,54,3.9
+639,Trabajador Regular,8,32,17.48,9.86,39.74,84275.0,0.71,1.23,1,General,32,3.2
+640,Trabajador Regular,8,30,16.61,8.97,34.06,119197.0,0.71,0.86,1,General,59,4.4
+641,Trabajador Regular,11,47,9.59,13.54,49.42,108647.0,0.71,1.26,0,General,55,2.0
+642,Trabajador Regular,9,37,17.97,10.28,40.62,104112.0,0.71,0.56,0,General,39,5.0
+643,Trabajador Regular,8,29,8.95,12.21,53.95,118024.0,0.71,0.9,0,General,33,3.9
+644,Trabajador Regular,10,38,16.89,12.32,46.94,87935.0,0.71,1.17,0,General,2,1.9
+645,Trabajador Regular,9,39,7.24,13.73,58.78,92416.0,0.71,0.65,0,General,6,2.6
+646,Trabajador Regular,9,38,16.44,11.48,40.79,101396.0,0.71,0.59,0,Adulto Mayor,37,3.0
+647,Trabajador Regular,11,43,7.35,11.94,35.96,97173.0,0.71,1.09,1,General,1,3.0
+648,Trabajador Regular,8,35,19.22,8.65,38.74,118397.0,0.71,1.43,1,General,53,3.8
+649,Trabajador Regular,9,34,17.51,12.08,58.2,117680.0,0.71,0.28,0,General,19,4.0
+650,Trabajador Regular,9,38,7.27,10.75,38.51,112909.0,0.71,0.9,0,Adulto Mayor,3,5.0
+651,Trabajador Regular,10,40,18.77,12.38,45.51,85059.0,0.71,1.3,0,General,31,3.8
+652,Trabajador Regular,11,45,9.13,13.83,52.6,108679.0,0.71,0.66,0,General,25,2.1
+653,Trabajador Regular,11,46,19.23,12.81,54.66,112429.0,0.71,0.43,0,General,5,1.1
+654,Trabajador Regular,10,43,19.73,10.35,37.07,101648.0,0.71,1.43,0,General,36,2.9
+655,Trabajador Regular,8,34,18.82,9.55,38.43,101954.0,0.71,1.44,3,General,31,4.5
+656,Trabajador Regular,8,31,17.84,8.97,31.45,109271.0,0.71,0.58,0,General,25,3.5
+657,Trabajador Regular,9,36,19.73,13.08,44.72,115387.0,0.71,0.48,1,General,40,2.5
+658,Trabajador Regular,10,43,16.83,13.02,49.11,88451.0,0.71,1.12,0,General,59,4.7
+659,Trabajador Regular,8,29,18.3,12.23,58.21,92986.0,0.71,0.54,0,General,9,3.0
+660,Trabajador Regular,11,43,19.28,9.32,30.08,101867.0,0.71,0.91,2,General,47,2.9
+661,Trabajador Regular,11,45,18.95,12.87,49.14,115053.0,0.71,0.63,0,General,52,3.4
+662,Trabajador Regular,10,39,8.14,14.64,73.18,89416.0,0.71,0.26,0,General,24,2.1
+663,Trabajador Regular,10,39,9.19,8.08,29.27,80504.0,0.71,0.89,0,General,49,3.2
+664,Trabajador Regular,8,30,16.61,12.19,43.01,101105.0,0.71,0.94,0,General,21,3.5
+665,Trabajador Regular,11,43,6.89,13.8,64.11,87555.0,0.71,0.62,0,General,48,4.4
+666,Trabajador Regular,11,46,8.59,8.73,30.34,95196.0,0.71,1.46,0,General,36,3.9
+667,Trabajador Regular,11,46,8.01,8.51,36.98,113008.0,0.71,0.34,0,General,26,2.8
+668,Trabajador Regular,11,41,7.5,9.98,46.6,92674.0,0.71,0.51,3,Adulto Mayor,47,4.3
+669,Trabajador Regular,10,40,10.14,10.07,44.53,86773.0,0.71,0.98,0,Adulto Mayor,54,3.5
+670,Trabajador Regular,8,33,17.2,14.5,54.47,98547.0,0.71,0.45,1,General,17,4.8
+671,Trabajador Regular,8,31,19.89,11.71,44.38,92894.0,0.71,1.09,0,General,12,3.3
+672,Trabajador Regular,11,44,9.51,10.93,42.42,105370.0,0.71,0.48,0,General,44,3.2
+673,Trabajador Regular,9,34,18.98,14.68,47.44,117851.0,0.71,1.06,0,General,5,3.1
+674,Trabajador Regular,9,37,9.17,10.65,39.21,104833.0,0.71,0.64,0,General,44,5.0
+675,Trabajador Regular,11,46,8.61,9.77,32.36,118116.0,0.71,0.44,0,General,4,3.9
+676,Trabajador Regular,9,37,8.25,13.09,57.79,86132.0,0.71,0.55,0,Adulto Mayor,39,3.3
+677,Trabajador Regular,11,45,9.06,13.42,62.09,99740.0,0.71,1.12,0,General,43,3.2
+678,Trabajador Regular,10,37,9.21,14.57,64.76,87618.0,0.71,0.74,0,General,14,4.1
+679,Trabajador Regular,11,46,6.94,9.11,39.99,84229.0,0.71,0.5,0,General,50,3.1
+680,Trabajador Regular,10,37,18.6,10.63,46.2,111296.0,0.71,0.5,0,General,46,3.2
+681,Trabajador Regular,11,42,18.36,14.61,49.56,105667.0,0.71,0.57,0,Adulto Mayor,22,4.2
+682,Trabajador Regular,8,34,9.48,11.19,49.18,95518.0,0.71,0.97,0,General,50,4.1
+683,Trabajador Regular,10,43,7.11,11.15,39.83,91922.0,0.71,1.46,0,General,21,4.5
+684,Trabajador Regular,9,35,17.38,11.72,54.14,111229.0,0.71,0.68,0,Adulto Mayor,49,2.8
+685,Trabajador Regular,9,34,18.33,14.02,49.28,89057.0,0.71,0.52,0,General,11,3.7
+686,Trabajador Regular,11,46,7.9,13.15,43.09,118647.0,0.71,0.41,0,General,44,3.2
+687,Trabajador Regular,11,46,7.31,12.8,38.88,92471.0,0.71,1.29,0,General,13,4.7
+688,Trabajador Regular,8,35,18.62,11.44,51.92,88866.0,0.71,1.49,0,General,9,3.3
+689,Trabajador Regular,10,43,6.88,12.44,56.24,119441.0,0.71,0.67,0,General,19,3.8
+690,Trabajador Regular,10,43,9.08,10.79,45.67,94610.0,0.71,1.42,1,General,32,3.5
+691,Trabajador Regular,8,29,7.06,8.1,28.6,100561.0,0.71,0.77,1,Adulto Mayor,14,2.2
+692,Trabajador Regular,8,32,7.34,12.38,61.55,101344.0,0.71,0.56,2,General,4,4.2
+693,Trabajador Regular,9,36,17.66,12.75,43.31,99759.0,0.71,0.92,1,General,1,4.1
+694,Trabajador Regular,8,30,8.85,13.11,60.59,114359.0,0.71,1.1,1,General,57,3.9
+695,Trabajador Regular,9,36,17.03,13.15,61.51,117983.0,0.71,0.67,0,General,57,4.2
+696,Trabajador Regular,8,29,9.3,8.04,30.98,87899.0,0.71,0.51,1,General,23,4.3
+697,Trabajador Regular,8,32,9.36,12.02,55.84,102507.0,0.71,0.71,0,General,48,4.2
+698,Trabajador Regular,10,41,19.49,8.7,38.6,107193.0,0.71,0.28,0,Adulto Mayor,53,4.2
+699,Trabajador Regular,9,33,19.54,8.0,26.7,81217.0,0.71,1.01,1,General,59,3.2
+700,Trabajador Regular,10,38,19.33,12.23,51.73,101276.0,0.71,1.11,0,General,39,3.2
+701,Trabajador Regular,11,42,16.94,13.51,57.27,83309.0,0.71,0.32,0,General,56,3.9
+702,Trabajador Regular,11,47,18.4,11.58,44.93,100497.0,0.71,0.56,0,General,58,2.8
+703,Trabajador Regular,9,37,16.42,12.12,50.18,99371.0,0.71,0.96,0,General,5,4.1
+704,Trabajador Regular,9,35,8.96,9.3,36.94,113207.0,0.71,0.8,1,General,47,2.9
+705,Trabajador Regular,11,46,16.03,11.3,52.39,84985.0,0.71,0.79,0,General,32,3.1
+706,Trabajador Regular,11,42,7.09,14.53,52.82,117573.0,0.71,1.13,1,General,56,3.7
+707,Trabajador Regular,9,38,6.86,9.24,28.24,116372.0,0.71,1.39,1,Adulto Mayor,49,3.1
+708,Trabajador Regular,10,38,6.67,13.39,63.38,100769.0,0.71,0.62,1,General,39,2.7
+709,Trabajador Regular,11,43,18.84,11.58,37.92,93641.0,0.71,0.57,0,General,8,5.0
+710,Trabajador Regular,10,43,7.66,13.27,53.16,115762.0,0.71,1.04,0,General,55,4.4
+711,Trabajador Regular,10,40,8.67,14.85,62.02,102278.0,0.71,0.53,0,General,44,3.4
+712,Trabajador Regular,8,31,8.96,9.86,35.54,90751.0,0.71,0.86,0,General,47,3.9
+713,Trabajador Regular,11,47,7.55,11.24,46.21,91394.0,0.71,0.46,0,General,32,4.7
+714,Trabajador Regular,8,32,16.56,9.41,30.24,97605.0,0.71,1.28,0,General,13,5.0
+715,Trabajador Regular,9,39,7.82,13.46,61.48,100771.0,0.71,0.47,1,General,16,2.4
+716,Trabajador Regular,11,46,18.47,11.19,51.7,113122.0,0.71,0.29,0,General,8,3.3
+717,Trabajador Regular,9,33,7.71,14.02,57.27,107585.0,0.71,0.81,1,General,39,2.8
+718,Trabajador Regular,11,43,16.36,8.15,32.93,107199.0,0.71,1.18,1,General,43,3.2
+719,Trabajador Regular,10,40,16.55,9.44,43.19,86688.0,0.71,0.66,0,General,13,3.1
+720,Trabajador Regular,9,39,6.25,11.79,37.53,107158.0,0.71,1.33,1,General,1,4.3
+721,Trabajador Regular,11,44,19.67,12.53,48.93,118748.0,0.71,0.77,0,General,42,2.1
+722,Trabajador Regular,8,35,19.62,11.57,37.71,110002.0,0.71,1.41,0,General,44,2.8
+723,Trabajador Regular,9,34,18.42,14.26,48.04,88522.0,0.71,0.89,1,General,37,4.1
+724,Trabajador Regular,8,30,9.56,12.28,55.98,108761.0,0.71,1.03,0,General,58,3.1
+725,Trabajador Regular,9,39,16.56,12.33,40.55,100895.0,0.71,0.69,1,General,38,3.4
+726,Trabajador Regular,10,43,18.69,10.58,33.37,108538.0,0.71,0.26,0,General,49,4.2
+727,Trabajador Regular,8,29,7.14,11.35,39.11,108224.0,0.71,0.57,2,General,57,5.0
+728,Trabajador Regular,10,40,7.41,10.48,38.42,81518.0,0.71,1.5,0,General,58,2.3
+729,Trabajador Regular,9,33,9.63,14.83,70.38,89086.0,0.71,0.61,1,General,54,3.4
+730,Trabajador Regular,9,38,9.44,14.21,69.87,114708.0,0.71,1.27,0,General,21,3.7
+731,Trabajador Regular,11,47,6.35,8.92,37.31,105320.0,0.71,1.22,1,General,21,3.7
+732,Trabajador Regular,10,39,19.05,12.52,51.24,82048.0,0.71,1.06,1,General,56,4.3
+733,Trabajador Regular,10,39,7.31,12.27,40.59,111749.0,0.71,0.61,2,General,27,2.3
+734,Trabajador Regular,9,35,18.08,10.29,46.95,113618.0,0.71,0.38,0,Adulto Mayor,25,2.6
+735,Trabajador Regular,9,35,6.88,10.01,40.05,98238.0,0.71,1.03,0,General,30,4.1
+736,Trabajador Regular,10,43,17.28,8.34,25.03,104007.0,0.71,0.66,0,General,54,3.6
+737,Trabajador Regular,8,34,6.86,11.23,34.14,80672.0,0.71,0.7,1,General,56,2.5
+738,Trabajador Regular,8,31,8.74,10.06,31.19,99490.0,0.71,1.12,0,Adulto Mayor,43,4.9
+739,Trabajador Regular,11,42,19.09,10.25,35.81,80360.0,0.71,1.02,0,General,45,4.0
+740,Trabajador Regular,9,39,16.68,8.46,34.38,82485.0,0.71,1.35,0,General,25,4.0
+741,Trabajador Regular,9,33,17.5,10.31,37.58,102312.0,0.71,0.92,1,General,18,4.1
+742,Trabajador Regular,10,39,9.06,10.99,40.26,83613.0,0.71,0.38,3,General,23,3.0
+743,Trabajador Regular,8,34,16.89,10.81,44.89,103335.0,0.71,1.14,0,General,50,2.5
+744,Trabajador Regular,11,43,16.92,8.33,36.72,114012.0,0.71,0.56,0,General,34,3.3
+745,Trabajador Regular,11,44,6.81,12.57,59.23,91485.0,0.71,0.84,1,Adulto Mayor,38,2.1
+746,Trabajador Regular,10,40,17.19,12.38,47.27,90161.0,0.71,0.48,0,General,42,3.1
+747,Trabajador Regular,9,33,8.38,14.46,55.46,118514.0,0.71,0.43,0,General,52,2.6
+748,Trabajador Regular,8,32,18.89,8.77,36.35,80951.0,0.71,0.32,1,General,16,3.5
+749,Trabajador Regular,8,30,19.23,14.52,64.41,110585.0,0.71,0.86,0,General,22,4.2
+750,Trabajador Regular,9,38,5.77,14.89,56.34,94492.0,0.71,0.87,0,General,24,2.1
+751,Trabajador Regular,9,37,9.26,13.11,52.77,108485.0,0.71,0.57,0,General,7,4.1
+752,Trabajador Regular,11,41,16.84,9.56,42.99,97485.0,0.71,0.61,1,General,17,3.6
+753,Trabajador Regular,11,46,8.62,13.59,47.39,109016.0,0.71,0.49,2,General,25,3.4
+754,Trabajador Regular,11,42,18.39,14.87,47.49,103568.0,0.71,0.4,0,General,50,3.3
+755,Trabajador Regular,8,30,19.39,9.62,38.64,115513.0,0.71,0.72,0,General,9,2.6
+756,Trabajador Regular,11,45,9.3,10.55,36.08,111046.0,0.71,0.49,0,General,42,4.6
+757,Trabajador Regular,11,45,19.5,14.07,54.92,80615.0,0.71,1.16,0,General,26,3.7
+758,Trabajador Regular,8,33,8.69,9.3,45.29,119073.0,0.71,1.04,0,General,59,3.5
+759,Trabajador Regular,11,41,18.7,9.42,32.28,80232.0,0.71,0.5,2,General,42,4.9
+760,Trabajador Regular,9,38,7.57,10.37,48.11,85228.0,0.71,0.76,0,General,49,3.0
+761,Trabajador Regular,9,34,6.87,10.61,48.29,103837.0,0.71,0.4,1,General,45,3.1
+762,Trabajador Regular,8,32,8.66,14.68,47.82,107898.0,0.71,0.48,0,General,21,3.5
+763,Trabajador Regular,10,39,7.02,14.76,61.27,115597.0,0.71,0.84,0,Adulto Mayor,20,2.1
+764,Trabajador Regular,11,47,17.0,10.62,45.17,111744.0,0.71,1.2,1,General,12,3.0
+765,Trabajador Regular,8,29,7.87,8.46,35.91,103409.0,0.71,0.63,1,General,51,3.8
+766,Trabajador Regular,9,37,17.73,11.6,50.89,82219.0,0.71,0.35,0,General,54,2.2
+767,Trabajador Regular,11,44,6.97,8.92,43.83,112014.0,0.71,1.07,0,General,40,2.0
+768,Trabajador Regular,8,33,6.43,14.23,67.14,83069.0,0.71,1.01,0,General,30,4.0
+769,Trabajador Regular,9,34,17.27,10.94,45.45,114918.0,0.71,0.51,0,General,21,3.1
+770,Trabajador Regular,9,36,19.76,10.18,37.05,93580.0,0.71,1.41,0,General,28,4.4
+771,Trabajador Regular,9,36,19.81,11.9,56.0,92602.0,0.71,1.41,0,General,50,2.9
+772,Trabajador Regular,9,38,16.65,10.73,41.01,86350.0,0.71,1.37,0,General,36,3.8
+773,Trabajador Regular,9,38,6.11,10.8,47.31,116244.0,0.71,1.1,2,General,32,3.9
+774,Trabajador Regular,11,47,16.47,11.95,48.58,85516.0,0.71,0.32,2,General,20,4.2
+775,Trabajador Regular,9,37,9.26,10.79,52.91,108111.0,0.71,1.13,0,General,15,3.7
+776,Trabajador Regular,8,29,8.95,9.34,28.3,96720.0,0.71,0.58,1,General,42,5.0
+777,Trabajador Regular,11,47,6.56,12.99,40.02,95457.0,0.71,0.92,0,General,36,4.6
+778,Trabajador Regular,8,35,19.26,13.28,42.22,114450.0,0.71,0.31,0,General,27,2.9
+779,Trabajador Regular,8,33,19.7,8.09,33.15,109732.0,0.71,0.44,1,General,53,3.3
+780,Trabajador Regular,11,43,9.12,12.82,57.48,109379.0,0.71,1.13,2,General,6,3.2
+781,Trabajador Regular,10,37,16.75,13.53,54.98,91692.0,0.71,1.33,0,General,24,3.7
+782,Trabajador Regular,11,41,19.72,8.24,39.38,105664.0,0.71,1.31,0,General,6,2.5
+783,Trabajador Regular,9,39,18.19,12.62,47.08,111444.0,0.71,0.36,0,General,51,3.2
+784,Trabajador Regular,9,39,16.79,13.18,50.96,89584.0,0.71,0.31,0,General,46,3.8
+785,Trabajador Regular,11,43,17.9,12.06,41.63,82596.0,0.71,0.51,0,General,42,3.5
+786,Trabajador Regular,11,45,16.51,9.22,33.67,87978.0,0.71,0.73,0,General,48,2.7
+787,Trabajador Regular,9,34,9.56,13.84,51.26,82515.0,0.71,1.29,0,General,47,4.2
+788,Trabajador Regular,9,36,19.75,13.29,63.82,116619.0,0.71,0.28,0,Adulto Mayor,20,2.2
+789,Trabajador Regular,9,34,16.79,12.68,48.91,97652.0,0.71,1.21,0,General,45,2.3
+790,Trabajador Regular,11,43,8.79,13.57,57.26,84423.0,0.71,0.89,1,General,3,2.2
+791,Trabajador Regular,9,37,6.86,9.31,42.33,98975.0,0.71,1.32,3,General,1,2.5
+792,Trabajador Regular,8,31,6.79,13.75,56.25,93526.0,0.71,0.51,0,Adulto Mayor,58,3.4
+793,Trabajador Regular,11,44,16.47,12.23,56.67,110454.0,0.71,1.37,0,Adulto Mayor,20,2.7
+794,Trabajador Regular,9,34,16.33,14.33,56.62,88958.0,0.71,0.63,0,General,2,3.9
+795,Trabajador Regular,11,46,18.33,10.07,49.24,119507.0,0.71,0.83,2,General,53,4.2
+796,Trabajador Regular,10,37,19.71,9.62,29.77,117808.0,0.71,0.39,0,General,48,5.0
+797,Trabajador Regular,8,32,7.02,11.24,37.27,103612.0,0.71,0.46,0,General,20,1.8
+798,Trabajador Regular,10,37,17.13,10.75,32.34,90955.0,0.71,1.23,0,Adulto Mayor,42,3.3
+799,Trabajador Regular,9,36,17.3,14.56,46.23,102316.0,0.71,0.52,0,General,28,2.9
+800,Trabajador Regular,11,44,7.1,12.96,61.37,95339.0,0.71,0.27,0,General,25,3.4
+801,Estudiante,9,38,13.22,11.93,46.43,59024.0,0.57,1.86,0,Estudiante,56,4.2
+802,Estudiante,9,34,6.59,9.13,30.9,57433.0,0.57,1.54,0,Estudiante,41,3.3
+803,Estudiante,6,21,6.23,7.63,34.45,55907.0,0.57,1.83,0,Estudiante,33,3.3
+804,Estudiante,6,24,13.99,6.35,27.02,69383.0,0.71,2.75,0,Estudiante,22,3.3
+805,Estudiante,8,33,8.06,8.88,39.16,52524.0,0.71,2.05,0,Estudiante,37,3.8
+806,Estudiante,9,38,15.37,8.29,34.17,44278.0,0.57,2.18,0,Estudiante,23,3.0
+807,Estudiante,6,27,8.23,5.41,18.56,69957.0,0.57,1.52,2,Estudiante,36,3.2
+808,Estudiante,9,39,8.04,11.22,48.84,47490.0,0.71,2.22,1,Estudiante,41,2.9
+809,Estudiante,9,38,5.5,8.21,36.08,69926.0,0.71,1.35,0,Estudiante,43,3.5
+810,Estudiante,8,30,7.83,10.18,43.32,51269.0,0.71,2.27,2,Estudiante,40,4.3
+811,Estudiante,8,35,15.86,10.96,52.75,55191.0,0.71,1.7,0,Estudiante,16,2.7
+812,Estudiante,6,23,16.3,6.26,27.86,64367.0,0.71,0.81,0,Estudiante,19,3.6
+813,Estudiante,6,22,14.66,6.84,20.59,54864.0,0.57,1.22,0,Estudiante,57,3.3
+814,Estudiante,6,22,8.5,5.76,20.18,66836.0,0.57,1.34,1,Estudiante,53,4.0
+815,Estudiante,6,26,16.68,10.31,36.42,44533.0,0.71,2.26,2,Estudiante,30,3.4
+816,Estudiante,6,23,8.12,10.59,39.45,46524.0,0.57,2.48,1,Estudiante,18,3.7
+817,Estudiante,9,33,17.1,6.97,21.99,44353.0,0.71,2.06,0,Estudiante,32,2.5
+818,Estudiante,9,38,16.83,6.89,22.04,50573.0,0.71,1.4,0,Estudiante,2,3.1
+819,Estudiante,6,24,6.27,11.99,44.89,48964.0,0.71,1.04,0,Estudiante,38,3.6
+820,Estudiante,8,32,15.27,6.21,20.06,57362.0,0.71,1.0,0,Estudiante,59,2.1
+821,Estudiante,6,26,7.82,8.13,36.32,45197.0,0.57,0.61,0,Estudiante,19,3.7
+822,Estudiante,9,39,14.03,8.28,41.13,56709.0,0.57,2.99,0,Estudiante,34,3.9
+823,Estudiante,7,28,14.18,7.86,26.83,52083.0,0.57,2.42,0,Estudiante,58,2.9
+824,Estudiante,6,24,14.12,6.85,22.33,54900.0,0.57,1.62,1,Estudiante,56,4.5
+825,Estudiante,6,26,13.67,7.15,35.55,64422.0,0.57,0.59,1,Estudiante,9,2.0
+826,Estudiante,6,22,8.97,5.78,23.89,47461.0,0.57,0.63,0,Estudiante,17,3.6
+827,Estudiante,8,33,15.86,6.55,32.57,49180.0,0.57,1.05,0,Estudiante,49,3.2
+828,Estudiante,9,36,16.42,11.09,46.11,52896.0,0.71,2.98,0,Estudiante,3,3.8
+829,Estudiante,6,24,15.94,5.93,22.47,45314.0,0.71,0.63,0,Estudiante,52,2.3
+830,Estudiante,7,27,13.76,8.61,35.64,46648.0,0.71,2.77,0,Estudiante,13,3.0
+831,Estudiante,6,27,7.6,11.14,37.86,63609.0,0.71,2.45,0,Estudiante,25,2.9
+832,Estudiante,9,34,15.05,8.69,32.34,58782.0,0.57,2.76,0,Estudiante,14,2.1
+833,Estudiante,9,35,8.39,10.8,47.66,54384.0,0.57,2.25,1,Estudiante,58,2.4
+834,Estudiante,9,36,5.69,11.21,39.78,44153.0,0.71,1.68,0,Estudiante,9,3.1
+835,Estudiante,8,29,5.96,9.51,39.94,50501.0,0.57,1.24,0,Estudiante,4,3.9
+836,Estudiante,8,32,14.84,10.29,46.94,54336.0,0.57,1.01,4,Estudiante,34,2.9
+837,Estudiante,7,29,7.85,11.86,42.59,66127.0,0.57,2.54,0,Estudiante,27,3.3
+838,Estudiante,9,37,16.94,11.23,54.27,48331.0,0.57,1.43,0,Estudiante,59,3.6
+839,Estudiante,6,26,15.77,5.62,24.76,50804.0,0.71,0.99,1,Estudiante,48,4.2
+840,Estudiante,9,33,5.82,7.25,27.35,58678.0,0.57,2.79,0,Estudiante,55,3.7
+841,Estudiante,9,39,15.05,8.0,39.5,61718.0,0.57,0.89,0,Estudiante,48,4.6
+842,Estudiante,8,34,16.02,5.49,22.43,66770.0,0.57,0.77,0,Estudiante,42,3.7
+843,Estudiante,7,28,5.85,11.49,53.36,46743.0,0.71,2.77,0,Estudiante,18,3.7
+844,Estudiante,9,39,5.97,5.42,24.39,56955.0,0.57,2.9,0,Estudiante,38,3.8
+845,Estudiante,9,35,16.34,6.46,21.93,59277.0,0.57,1.49,1,Estudiante,47,4.1
+846,Estudiante,9,34,14.62,10.25,41.19,64325.0,0.57,1.03,0,Estudiante,35,4.1
+847,Estudiante,6,23,14.01,7.81,32.2,59109.0,0.71,1.51,0,Estudiante,50,3.5
+848,Estudiante,9,33,6.23,9.38,29.11,46331.0,0.71,1.92,1,Estudiante,6,4.7
+849,Estudiante,8,33,8.18,6.31,21.15,66191.0,0.71,2.95,0,Estudiante,34,4.3
+850,Estudiante,9,38,6.24,11.68,53.1,67972.0,0.71,1.56,1,Estudiante,21,3.4
+851,Estudiante,7,25,14.11,6.59,27.38,57361.0,0.71,0.78,0,Estudiante,43,1.8
+852,Estudiante,8,34,15.57,10.97,46.09,68826.0,0.71,2.12,0,Estudiante,49,3.7
+853,Estudiante,9,33,5.78,8.41,27.56,60202.0,0.57,2.6,0,Estudiante,7,2.2
+854,Estudiante,8,34,16.23,7.64,22.94,53398.0,0.71,1.56,0,Estudiante,55,4.5
+855,Estudiante,8,29,16.59,8.63,36.31,53121.0,0.57,2.55,0,Estudiante,5,3.6
+856,Estudiante,8,29,8.4,11.79,47.21,45269.0,0.57,2.83,2,Estudiante,58,3.5
+857,Estudiante,8,31,13.99,5.89,17.74,60336.0,0.71,1.45,1,Estudiante,25,4.4
+858,Estudiante,7,25,15.68,7.26,22.75,40987.0,0.71,2.84,0,Estudiante,16,3.1
+859,Estudiante,6,21,16.01,5.58,23.61,40273.0,0.57,2.44,2,Estudiante,46,4.3
+860,Estudiante,9,39,14.73,5.7,25.95,51143.0,0.57,0.8,0,Estudiante,21,3.1
+861,Estudiante,8,32,13.49,10.19,42.81,60149.0,0.57,2.11,0,Estudiante,10,2.2
+862,Estudiante,7,25,7.06,11.92,46.96,47693.0,0.71,2.89,0,Estudiante,27,2.3
+863,Estudiante,9,38,13.86,11.92,56.97,49838.0,0.71,2.7,0,Estudiante,16,2.0
+864,Estudiante,8,33,13.55,11.35,54.34,68983.0,0.57,2.14,0,Estudiante,33,1.7
+865,Estudiante,9,39,8.45,7.86,34.48,46000.0,0.57,2.15,1,Estudiante,28,3.9
+866,Estudiante,6,21,16.28,10.98,38.5,49816.0,0.57,0.86,1,Estudiante,20,2.6
+867,Estudiante,8,29,15.41,10.68,41.03,62950.0,0.57,1.43,0,Estudiante,16,3.5
+868,Estudiante,6,27,8.07,8.69,41.73,49388.0,0.71,2.39,1,Estudiante,26,3.3
+869,Estudiante,8,31,6.42,10.79,40.15,58004.0,0.57,1.82,0,Estudiante,36,3.8
+870,Estudiante,8,32,14.41,6.5,32.13,44284.0,0.57,2.23,2,Estudiante,59,3.8
+871,Estudiante,7,25,9.15,6.87,29.49,69579.0,0.71,1.13,1,Estudiante,50,2.7
+872,Estudiante,7,30,6.19,11.39,39.46,43634.0,0.71,1.65,1,Estudiante,50,4.4
+873,Estudiante,9,35,15.65,10.11,47.94,69102.0,0.57,1.04,0,Estudiante,36,3.3
+874,Estudiante,9,36,14.51,7.05,25.79,60445.0,0.71,1.05,0,Estudiante,16,4.4
+875,Estudiante,8,34,14.62,9.07,33.09,55487.0,0.71,2.14,3,Estudiante,48,3.5
+876,Estudiante,6,27,8.06,9.66,47.45,46043.0,0.57,1.24,0,Estudiante,11,3.5
+877,Estudiante,7,31,6.41,7.39,29.04,66887.0,0.71,0.98,0,Estudiante,16,3.7
+878,Estudiante,7,29,16.9,10.05,35.27,42677.0,0.57,0.75,1,Estudiante,20,4.2
+879,Estudiante,8,32,5.49,11.94,43.05,59050.0,0.57,1.97,0,Estudiante,53,3.6
+880,Estudiante,6,23,14.66,10.07,31.42,57445.0,0.71,1.36,0,Estudiante,27,3.1
+881,Estudiante,9,35,8.08,10.76,36.93,47907.0,0.71,2.1,0,Estudiante,26,3.7
+882,Estudiante,7,26,8.87,8.9,31.65,54277.0,0.71,1.63,3,Estudiante,24,1.9
+883,Estudiante,7,30,6.65,9.04,42.9,61631.0,0.71,1.27,0,Estudiante,9,3.6
+884,Estudiante,7,25,6.79,8.43,25.78,41926.0,0.71,2.53,1,Estudiante,2,3.9
+885,Estudiante,9,37,7.49,6.16,20.99,60802.0,0.71,2.85,2,Estudiante,47,2.1
+886,Estudiante,9,34,14.32,8.05,32.75,67953.0,0.71,1.71,0,Estudiante,34,3.8
+887,Estudiante,9,39,8.49,9.62,42.73,44520.0,0.71,2.37,0,Estudiante,45,3.2
+888,Estudiante,7,31,6.11,6.21,27.11,52816.0,0.57,2.24,0,Estudiante,15,4.0
+889,Estudiante,7,29,15.24,10.13,32.59,62562.0,0.57,0.95,1,Estudiante,6,2.9
+890,Estudiante,8,34,14.31,5.85,18.88,42169.0,0.57,2.03,0,Estudiante,44,5.0
+891,Estudiante,9,33,6.87,5.85,20.12,49818.0,0.71,2.83,2,Estudiante,27,3.5
+892,Estudiante,9,39,8.76,7.57,30.96,55491.0,0.71,2.5,2,Estudiante,29,3.8
+893,Estudiante,9,34,16.68,7.09,28.97,53001.0,0.71,0.9,1,Estudiante,22,2.9
+894,Estudiante,7,30,13.73,10.13,42.82,46190.0,0.71,1.86,0,Estudiante,14,3.1
+895,Estudiante,8,31,7.31,6.22,28.51,68662.0,0.57,1.7,0,Estudiante,25,2.8
+896,Estudiante,6,21,6.42,6.11,25.57,66886.0,0.57,0.75,0,Estudiante,37,4.1
+897,Estudiante,8,32,14.24,6.03,24.73,44340.0,0.71,2.48,0,Estudiante,44,1.3
+898,Estudiante,6,23,7.43,8.9,30.48,60643.0,0.57,1.1,2,Estudiante,53,5.0
+899,Estudiante,6,27,7.36,8.44,38.88,60112.0,0.57,2.13,3,Estudiante,24,2.3
+900,Estudiante,9,37,6.16,9.66,42.73,66460.0,0.57,1.82,2,Estudiante,16,2.5
+901,Estudiante,9,34,7.69,5.8,18.37,50187.0,0.57,1.9,1,Estudiante,59,5.0
+902,Estudiante,7,28,7.86,7.33,26.97,45898.0,0.71,1.94,2,Estudiante,12,4.3
+903,Estudiante,6,22,14.78,9.29,28.91,55194.0,0.57,1.12,0,Estudiante,24,3.5
+904,Estudiante,9,39,14.35,11.17,51.18,56600.0,0.57,0.92,0,Estudiante,28,2.0
+905,Estudiante,6,27,15.55,8.7,29.84,66534.0,0.57,1.23,3,Estudiante,41,2.6
+906,Estudiante,8,33,15.54,9.13,37.74,69130.0,0.57,2.54,0,Estudiante,45,3.8
+907,Estudiante,9,38,8.26,6.29,25.29,42798.0,0.71,1.66,0,Estudiante,10,2.9
+908,Estudiante,7,27,8.3,9.85,46.64,50994.0,0.71,1.42,0,Estudiante,58,3.4
+909,Estudiante,7,27,13.58,10.93,41.84,41085.0,0.57,1.96,2,Estudiante,22,4.1
+910,Estudiante,8,32,7.73,6.78,24.49,50802.0,0.71,1.61,1,Estudiante,52,3.1
+911,Estudiante,6,26,16.19,6.05,26.13,44516.0,0.57,1.97,0,Estudiante,39,3.2
+912,Estudiante,8,32,6.43,7.02,23.78,69218.0,0.71,1.17,2,Estudiante,31,3.0
+913,Estudiante,8,30,8.49,11.61,41.17,45090.0,0.71,2.4,0,Estudiante,14,3.9
+914,Estudiante,7,28,6.14,5.9,26.59,46436.0,0.71,1.25,0,Estudiante,15,3.8
+915,Estudiante,6,25,7.67,8.35,37.24,57007.0,0.71,0.67,0,Estudiante,39,3.3
+916,Estudiante,9,34,14.88,6.42,27.83,45474.0,0.71,2.84,0,Estudiante,43,3.9
+917,Estudiante,6,27,5.6,5.64,18.19,61802.0,0.71,1.25,0,Estudiante,54,2.3
+918,Estudiante,7,27,7.15,9.5,41.86,48973.0,0.71,1.84,0,Estudiante,42,3.7
+919,Estudiante,6,22,8.49,10.08,46.18,48665.0,0.71,1.68,0,Estudiante,22,3.9
+920,Estudiante,6,21,16.01,10.94,37.99,68055.0,0.71,1.9,2,Estudiante,37,2.4
+921,Estudiante,6,27,7.46,10.77,43.2,67494.0,0.71,0.93,0,Estudiante,12,3.9
+922,Estudiante,7,30,7.04,9.66,45.18,50811.0,0.71,0.51,0,Estudiante,33,3.2
+923,Estudiante,9,35,7.84,5.33,20.59,64823.0,0.57,1.18,0,Estudiante,12,3.1
+924,Estudiante,8,29,5.86,7.37,27.98,50175.0,0.57,1.29,0,Estudiante,18,3.5
+925,Estudiante,7,30,15.96,6.36,21.43,48635.0,0.71,1.86,0,Estudiante,18,3.1
+926,Estudiante,9,33,14.78,7.22,29.45,60728.0,0.57,1.44,3,Estudiante,15,4.1
+927,Estudiante,8,29,8.33,10.77,46.04,41873.0,0.57,1.93,2,Estudiante,54,3.4
+928,Estudiante,7,28,15.93,5.14,16.87,60365.0,0.57,0.76,0,Estudiante,55,2.5
+929,Estudiante,6,25,8.92,7.37,30.55,53421.0,0.71,2.13,1,Estudiante,19,4.0
+930,Estudiante,9,34,5.89,6.73,25.38,41660.0,0.57,1.85,0,Estudiante,16,3.9
+931,Estudiante,9,34,7.87,11.07,47.49,40610.0,0.57,1.24,0,Estudiante,37,3.9
+932,Estudiante,6,24,7.26,9.35,31.11,65379.0,0.71,0.54,1,Estudiante,17,2.7
+933,Estudiante,8,30,8.64,5.59,18.56,61996.0,0.71,2.02,0,Estudiante,27,4.0
+934,Estudiante,9,37,7.91,6.62,31.62,41649.0,0.57,1.43,0,Estudiante,31,3.1
+935,Estudiante,8,32,15.79,8.96,39.31,63031.0,0.71,2.09,1,Estudiante,37,5.0
+936,Estudiante,7,25,6.95,8.34,30.22,48551.0,0.57,2.67,0,Estudiante,2,3.6
+937,Estudiante,7,31,7.64,11.55,41.36,55619.0,0.71,1.48,0,Estudiante,57,3.2
+938,Estudiante,7,30,16.33,10.72,41.95,63992.0,0.71,2.58,0,Estudiante,32,4.6
+939,Estudiante,9,36,5.76,10.27,44.32,57434.0,0.71,1.82,1,Estudiante,10,2.6
+940,Estudiante,9,33,6.12,9.01,30.48,63803.0,0.57,2.98,1,Estudiante,19,3.3
+941,Estudiante,6,27,7.74,8.12,35.92,51277.0,0.71,0.91,0,Estudiante,2,2.9
+942,Estudiante,7,29,8.7,7.33,30.67,54849.0,0.57,1.02,0,Estudiante,8,3.7
+943,Estudiante,8,29,8.08,9.91,32.15,66229.0,0.71,1.51,0,Estudiante,42,3.8
+944,Estudiante,6,27,7.66,10.6,49.48,49125.0,0.57,2.15,1,Estudiante,1,2.4
+945,Estudiante,8,34,13.6,9.93,44.25,66905.0,0.57,0.73,0,Estudiante,21,3.3
+946,Estudiante,7,30,4.94,8.0,27.64,53676.0,0.71,1.21,1,Estudiante,40,4.5
+947,Estudiante,8,30,16.84,11.2,43.08,63218.0,0.71,2.76,0,Estudiante,27,2.5
+948,Estudiante,8,34,16.16,9.24,34.37,41723.0,0.57,0.55,0,Estudiante,31,3.0
+949,Estudiante,6,23,7.79,8.9,42.52,49782.0,0.57,2.57,0,Estudiante,52,2.3
+950,Estudiante,7,31,6.5,10.53,45.76,58279.0,0.71,2.62,1,Estudiante,5,3.7
+951,Estudiante,8,33,7.09,8.9,38.17,58386.0,0.71,0.86,0,Estudiante,48,3.2
+952,Estudiante,6,24,15.38,6.41,20.14,63184.0,0.57,1.8,0,Estudiante,9,2.2
+953,Estudiante,6,25,16.24,5.9,25.04,41679.0,0.57,2.62,1,Estudiante,23,4.5
+954,Estudiante,7,29,16.47,8.43,25.97,62891.0,0.71,1.07,0,Estudiante,52,3.0
+955,Estudiante,8,33,16.0,8.32,26.8,56795.0,0.57,1.28,0,Estudiante,8,4.9
+956,Estudiante,8,31,15.72,8.25,37.1,46650.0,0.71,1.35,0,Estudiante,51,3.3
+957,Estudiante,7,27,5.59,11.37,52.92,44909.0,0.71,2.13,0,Estudiante,42,4.0
+958,Estudiante,7,28,16.58,6.49,20.49,48307.0,0.57,1.94,0,Estudiante,1,4.2
+959,Estudiante,8,30,14.27,11.56,37.97,51272.0,0.71,1.83,0,Estudiante,1,4.0
+960,Estudiante,8,31,7.63,9.88,33.74,67784.0,0.71,2.27,0,Estudiante,1,3.3
+961,Estudiante,6,23,5.58,9.4,42.54,66295.0,0.71,2.52,0,Estudiante,54,2.8
+962,Estudiante,8,35,15.83,7.77,27.53,48750.0,0.71,1.97,0,Estudiante,28,3.7
+963,Estudiante,9,34,13.58,6.23,21.76,69212.0,0.71,0.59,0,Estudiante,33,3.8
+964,Estudiante,8,32,6.2,10.82,42.49,62125.0,0.71,2.32,0,Estudiante,48,3.6
+965,Estudiante,9,35,5.81,9.21,30.57,46318.0,0.71,1.27,0,Estudiante,56,2.4
+966,Estudiante,7,27,14.0,5.1,24.52,41330.0,0.57,0.67,0,Estudiante,40,1.8
+967,Estudiante,7,27,16.01,9.66,44.14,61344.0,0.71,2.21,1,Estudiante,16,2.6
+968,Estudiante,9,34,16.4,5.86,28.86,43686.0,0.71,2.25,1,Estudiante,19,4.8
+969,Estudiante,9,34,14.33,6.39,19.79,43256.0,0.57,2.81,0,Estudiante,11,4.8
+970,Estudiante,7,25,14.09,6.29,19.37,41080.0,0.71,0.96,1,Estudiante,18,2.6
+971,Estudiante,6,23,5.76,6.48,22.52,67529.0,0.71,0.72,0,Estudiante,29,3.3
+972,Estudiante,9,33,7.91,9.53,35.26,48202.0,0.57,2.42,3,Estudiante,28,2.9
+973,Estudiante,8,31,8.18,10.53,35.7,57991.0,0.57,2.61,0,Estudiante,32,3.7
+974,Estudiante,8,30,13.68,5.72,18.05,57798.0,0.57,2.79,0,Estudiante,12,3.2
+975,Estudiante,9,38,8.13,8.41,38.52,67488.0,0.71,2.58,0,Estudiante,38,3.0
+976,Estudiante,6,22,14.15,6.93,25.66,46503.0,0.71,2.01,1,Estudiante,58,3.2
+977,Estudiante,6,21,8.52,6.11,18.53,53477.0,0.71,0.97,0,Estudiante,45,3.7
+978,Estudiante,7,28,5.41,9.71,40.56,46705.0,0.57,2.6,0,Estudiante,19,4.7
+979,Estudiante,9,39,15.85,6.27,24.41,47331.0,0.71,2.51,0,Estudiante,9,4.0
+980,Estudiante,8,32,13.54,9.4,30.96,69105.0,0.71,1.2,0,Estudiante,33,5.0
+981,Estudiante,6,24,15.32,11.78,51.72,61575.0,0.71,2.25,0,Estudiante,48,2.0
+982,Estudiante,7,27,16.27,6.75,31.26,43315.0,0.71,0.61,0,Estudiante,11,2.1
+983,Estudiante,6,26,8.47,5.93,29.42,47733.0,0.57,2.39,0,Estudiante,17,1.2
+984,Estudiante,9,34,7.85,6.06,21.31,44580.0,0.57,1.67,1,Estudiante,53,2.8
+985,Estudiante,8,30,16.21,11.11,42.43,45086.0,0.71,2.65,0,Estudiante,52,2.7
+986,Estudiante,9,37,8.33,7.33,35.83,40407.0,0.57,2.94,0,Estudiante,16,3.7
+987,Estudiante,6,21,7.98,8.21,36.97,63781.0,0.71,0.82,1,Estudiante,43,3.6
+988,Estudiante,8,32,5.33,8.8,30.3,44408.0,0.71,2.66,0,Estudiante,55,4.0
+989,Estudiante,7,27,16.32,7.72,25.0,42413.0,0.57,1.88,4,Estudiante,34,3.2
+990,Estudiante,7,25,5.49,9.03,37.82,49452.0,0.71,2.59,1,Estudiante,12,4.4
+991,Estudiante,9,38,15.82,8.08,35.19,45262.0,0.71,1.7,2,Estudiante,10,3.3
+992,Estudiante,7,29,6.62,8.31,38.73,61891.0,0.57,2.75,0,Estudiante,57,3.3
+993,Estudiante,9,38,5.77,6.35,21.64,45612.0,0.71,2.87,0,Estudiante,41,2.6
+994,Estudiante,6,22,7.77,11.02,50.2,47357.0,0.57,1.83,1,Estudiante,51,3.7
+995,Estudiante,7,25,7.11,8.49,40.62,64153.0,0.71,1.91,1,Estudiante,20,2.0
+996,Estudiante,8,32,16.59,11.91,56.85,52325.0,0.71,0.79,0,Estudiante,15,5.0
+997,Estudiante,8,34,8.11,7.61,29.78,49737.0,0.71,0.88,0,Estudiante,36,3.5
+998,Estudiante,9,39,7.14,7.46,23.8,52844.0,0.57,0.56,0,Estudiante,9,3.2
+999,Estudiante,8,29,16.34,6.21,21.84,62702.0,0.57,2.4,3,Estudiante,20,3.5
+1000,Estudiante,6,21,8.07,7.09,23.37,64886.0,0.57,2.34,2,Estudiante,20,4.0
+1001,Estudiante,6,25,14.13,11.88,41.42,59374.0,0.57,1.82,0,Estudiante,18,2.8
+1002,Estudiante,9,33,13.86,8.88,40.85,58315.0,0.57,0.71,1,Estudiante,25,4.6
+1003,Estudiante,7,31,7.15,6.28,18.96,50343.0,0.71,2.07,0,Estudiante,43,3.4
+1004,Estudiante,9,35,13.39,10.63,50.72,47460.0,0.71,1.74,2,Estudiante,6,2.2
+1005,Estudiante,8,35,13.29,6.37,20.55,62209.0,0.57,2.96,0,Estudiante,55,2.4
+1006,Estudiante,6,27,5.31,11.22,55.97,42600.0,0.71,2.79,0,Estudiante,32,3.8
+1007,Estudiante,6,21,7.75,9.71,48.27,67354.0,0.57,2.68,0,Estudiante,19,3.4
+1008,Estudiante,8,29,6.69,8.12,29.97,53536.0,0.57,1.21,2,Estudiante,17,3.0
+1009,Estudiante,8,35,5.83,5.44,20.44,65768.0,0.71,0.53,0,Estudiante,44,3.8
+1010,Estudiante,7,25,6.28,9.08,35.68,61047.0,0.57,2.1,0,Estudiante,37,1.3
+1011,Estudiante,7,25,6.48,6.28,22.44,52499.0,0.71,1.27,0,Estudiante,45,2.2
+1012,Estudiante,6,27,15.71,8.49,34.53,59785.0,0.57,1.37,0,Estudiante,18,2.3
+1013,Estudiante,9,35,13.75,7.71,34.92,66514.0,0.57,1.05,0,Estudiante,11,2.2
+1014,Estudiante,8,30,5.69,11.88,39.93,57730.0,0.71,2.69,1,Estudiante,59,4.5
+1015,Estudiante,6,21,6.39,5.12,18.36,52722.0,0.71,1.05,0,Estudiante,47,3.2
+1016,Estudiante,8,30,16.4,9.76,32.01,53313.0,0.71,0.8,1,Estudiante,13,2.1
+1017,Estudiante,6,26,15.71,7.86,34.58,59162.0,0.71,2.88,1,Estudiante,30,2.8
+1018,Estudiante,8,33,16.37,10.06,30.77,40693.0,0.57,2.47,0,Estudiante,45,3.3
+1019,Estudiante,8,34,7.42,8.87,38.12,51706.0,0.71,2.48,0,Estudiante,16,3.6
+1020,Estudiante,6,22,13.74,11.11,44.98,40668.0,0.57,2.19,1,Estudiante,7,4.6
+1021,Estudiante,9,35,13.7,5.92,22.3,46109.0,0.71,2.17,0,Estudiante,20,2.7
+1022,Estudiante,6,23,8.62,8.73,37.1,69643.0,0.57,2.03,0,Estudiante,58,4.0
+1023,Estudiante,7,25,6.47,6.07,19.52,56046.0,0.71,2.19,0,Estudiante,8,2.6
+1024,Estudiante,9,39,7.83,11.24,47.05,64177.0,0.71,0.76,0,Estudiante,30,4.2
+1025,Estudiante,9,33,14.81,10.4,41.96,58291.0,0.57,0.6,0,Estudiante,19,4.7
+1026,Estudiante,8,31,6.88,8.39,28.94,56118.0,0.57,1.16,0,Estudiante,59,3.8
+1027,Estudiante,9,36,6.1,8.11,36.91,62195.0,0.71,1.64,0,Estudiante,30,4.3
+1028,Estudiante,8,35,16.39,6.58,22.23,58507.0,0.57,1.23,2,Estudiante,14,3.3
+1029,Estudiante,8,31,14.25,8.1,31.55,50882.0,0.57,0.5,0,Estudiante,54,2.3
+1030,Estudiante,6,24,8.01,9.85,41.95,64113.0,0.57,2.25,0,Estudiante,58,2.6
+1031,Estudiante,8,31,7.42,7.51,26.0,57382.0,0.71,1.98,0,Estudiante,43,3.0
+1032,Estudiante,6,23,15.62,8.28,39.1,55121.0,0.71,0.81,1,Estudiante,50,4.0
+1033,Estudiante,6,27,7.89,6.36,24.36,51530.0,0.57,1.53,0,Estudiante,12,2.7
+1034,Estudiante,9,33,15.36,5.52,26.93,54820.0,0.71,1.91,0,Estudiante,44,2.8
+1035,Estudiante,6,23,8.03,6.12,18.46,52693.0,0.71,2.13,0,Estudiante,34,2.9
+1036,Estudiante,9,33,16.2,5.8,28.35,48727.0,0.71,2.17,0,Estudiante,57,2.1
+1037,Estudiante,6,24,16.78,5.46,19.1,57155.0,0.57,1.76,0,Estudiante,13,5.0
+1038,Estudiante,8,34,8.29,7.57,34.22,54561.0,0.57,1.78,0,Estudiante,44,3.9
+1039,Estudiante,9,38,6.93,7.95,37.74,49977.0,0.57,1.84,2,Estudiante,6,2.9
+1040,Estudiante,8,31,6.46,6.75,32.26,62668.0,0.71,2.63,0,Estudiante,25,3.9
+1041,Estudiante,8,34,14.89,8.58,35.09,65251.0,0.57,2.85,0,Estudiante,46,1.6
+1042,Estudiante,6,26,5.47,5.36,23.4,47532.0,0.71,2.36,0,Estudiante,22,3.9
+1043,Estudiante,6,21,6.27,11.93,42.14,41870.0,0.71,0.98,0,Estudiante,29,4.6
+1044,Estudiante,8,29,7.85,11.17,40.3,59632.0,0.71,2.87,0,Estudiante,4,3.7
+1045,Estudiante,7,31,5.77,8.3,39.34,52445.0,0.71,0.97,0,Estudiante,2,4.5
+1046,Estudiante,6,27,15.87,9.41,38.39,41569.0,0.57,1.63,0,Estudiante,58,4.7
+1047,Estudiante,6,26,14.54,6.35,29.24,62599.0,0.57,2.86,0,Estudiante,32,2.0
+1048,Estudiante,9,38,13.63,6.26,30.08,45071.0,0.57,1.89,0,Estudiante,3,2.8
+1049,Estudiante,7,31,15.19,5.53,23.86,54653.0,0.71,0.97,2,Estudiante,28,4.5
+1050,Estudiante,8,32,6.21,10.21,49.07,40255.0,0.71,0.77,0,Estudiante,21,3.0
+1051,Estudiante,6,22,7.93,7.48,25.77,59265.0,0.71,2.43,0,Estudiante,21,2.7
+1052,Estudiante,8,31,7.47,5.25,16.36,51206.0,0.57,1.03,1,Estudiante,33,4.1
+1053,Estudiante,8,33,5.66,8.7,33.94,54796.0,0.71,0.99,1,Estudiante,36,2.0
+1054,Estudiante,9,39,13.89,10.37,42.8,56788.0,0.57,1.19,0,Estudiante,16,3.2
+1055,Estudiante,8,35,6.38,5.32,18.13,56814.0,0.57,2.55,0,Estudiante,54,4.3
+1056,Estudiante,9,38,15.98,6.6,21.87,58460.0,0.57,0.72,2,Estudiante,53,3.3
+1057,Estudiante,7,26,13.69,10.84,46.39,52176.0,0.57,0.87,0,Estudiante,29,2.9
+1058,Estudiante,9,35,14.23,11.42,44.86,43106.0,0.71,2.73,3,Estudiante,5,2.6
+1059,Estudiante,9,33,7.93,6.06,22.15,57479.0,0.57,2.18,0,Estudiante,50,3.9
+1060,Estudiante,6,22,14.0,9.58,44.78,68094.0,0.57,2.49,0,Estudiante,22,2.6
+1061,Estudiante,8,31,8.37,9.36,30.96,50703.0,0.57,2.62,0,Estudiante,58,2.9
+1062,Estudiante,7,29,8.33,10.01,50.03,50455.0,0.71,2.23,0,Estudiante,5,3.8
+1063,Estudiante,6,27,13.75,9.43,46.84,66302.0,0.71,2.63,0,Estudiante,29,4.2
+1064,Estudiante,6,23,13.12,7.02,31.44,40888.0,0.71,1.42,0,Estudiante,19,3.7
+1065,Estudiante,7,25,8.02,7.39,26.27,50071.0,0.57,1.67,0,Estudiante,9,3.2
+1066,Estudiante,8,29,15.6,9.94,37.65,48180.0,0.57,2.07,0,Estudiante,54,3.5
+1067,Estudiante,6,22,15.26,9.38,37.75,55994.0,0.57,0.53,1,Estudiante,41,3.6
+1068,Estudiante,9,37,14.75,8.41,25.92,59684.0,0.71,1.0,0,Estudiante,57,4.3
+1069,Estudiante,8,29,14.72,8.66,31.5,44333.0,0.71,1.82,1,Estudiante,11,2.4
+1070,Estudiante,7,26,13.98,10.14,36.18,49534.0,0.57,1.37,0,Estudiante,6,3.6
+1071,Estudiante,6,22,8.58,9.38,36.51,42755.0,0.71,2.66,0,Estudiante,17,3.0
+1072,Estudiante,6,23,8.78,8.12,25.33,63928.0,0.71,2.57,0,Estudiante,34,4.0
+1073,Estudiante,7,27,7.38,6.16,29.52,46938.0,0.71,0.92,0,Estudiante,23,3.3
+1074,Estudiante,6,27,6.39,9.41,42.17,65093.0,0.71,1.77,0,Estudiante,52,3.7
+1075,Estudiante,7,28,15.35,9.3,41.33,61669.0,0.71,1.75,0,Estudiante,25,3.9
+1076,Estudiante,9,36,8.61,7.85,23.98,41742.0,0.57,2.85,2,Estudiante,11,3.2
+1077,Estudiante,6,26,15.86,9.48,29.09,60718.0,0.71,2.98,1,Estudiante,46,2.9
+1078,Estudiante,8,29,15.73,6.88,34.19,65626.0,0.57,1.01,0,Estudiante,48,2.4
+1079,Estudiante,9,37,16.5,9.18,36.52,59973.0,0.57,1.11,0,Estudiante,55,2.6
+1080,Estudiante,6,21,13.94,10.42,41.06,48857.0,0.57,1.05,0,Estudiante,54,4.0
+1081,Estudiante,9,38,6.99,6.08,23.75,66217.0,0.57,0.92,1,Estudiante,14,3.6
+1082,Estudiante,9,35,7.93,6.44,26.44,43322.0,0.71,0.53,0,Estudiante,14,4.0
+1083,Estudiante,6,27,5.38,5.89,21.16,57090.0,0.57,0.78,0,Estudiante,48,5.0
+1084,Estudiante,9,34,15.64,9.47,37.45,69620.0,0.57,2.68,0,Estudiante,35,3.8
+1085,Estudiante,8,33,14.58,10.64,47.47,53897.0,0.71,2.71,0,Estudiante,4,3.3
+1086,Estudiante,6,26,5.3,11.03,38.67,59003.0,0.57,2.74,0,Estudiante,49,3.5
+1087,Estudiante,8,31,14.83,6.9,26.25,41120.0,0.57,1.49,0,Estudiante,30,4.5
+1088,Estudiante,9,37,5.99,7.65,33.59,64528.0,0.71,2.04,0,Estudiante,17,2.7
+1089,Estudiante,6,21,5.71,9.11,43.98,49620.0,0.71,0.9,0,Estudiante,56,4.2
+1090,Estudiante,8,34,5.65,9.57,34.3,57603.0,0.71,2.24,0,Estudiante,58,4.2
+1091,Estudiante,8,34,7.04,5.31,22.19,56491.0,0.57,2.64,0,Estudiante,8,2.2
+1092,Estudiante,9,37,5.65,10.17,38.67,42127.0,0.57,2.31,0,Estudiante,40,4.5
+1093,Estudiante,9,34,8.06,7.54,26.5,62531.0,0.57,2.26,1,Estudiante,9,1.6
+1094,Estudiante,9,35,7.96,7.92,33.54,59961.0,0.57,2.14,2,Estudiante,42,3.5
+1095,Estudiante,9,33,16.31,8.14,35.11,62341.0,0.71,2.74,2,Estudiante,22,3.7
+1096,Estudiante,7,29,8.14,10.13,38.36,61645.0,0.57,2.7,0,Estudiante,58,2.8
+1097,Estudiante,8,29,16.27,11.09,48.72,47343.0,0.71,1.59,0,Estudiante,12,2.4
+1098,Estudiante,9,39,15.85,5.79,18.0,58249.0,0.71,0.66,0,Estudiante,14,3.8
+1099,Estudiante,6,22,16.18,5.59,19.81,48932.0,0.71,1.25,0,Estudiante,37,4.6
+1100,Estudiante,8,35,13.99,11.59,55.44,57294.0,0.57,1.97,1,Estudiante,58,4.2
+1101,Estudiante,6,26,5.52,11.33,39.21,48742.0,0.57,2.84,0,Estudiante,44,3.9
+1102,Estudiante,7,25,15.7,5.33,25.67,66201.0,0.71,0.92,0,Estudiante,41,3.5
+1103,Estudiante,6,25,16.0,7.2,24.19,62503.0,0.57,0.83,0,Estudiante,37,3.1
+1104,Estudiante,8,31,7.81,10.17,45.51,52829.0,0.57,2.95,0,Estudiante,8,5.0
+1105,Estudiante,7,28,7.32,6.71,32.95,53853.0,0.57,1.52,0,Estudiante,7,4.0
+1106,Estudiante,9,37,16.17,11.5,39.97,52716.0,0.57,2.65,0,Estudiante,27,3.7
+1107,Estudiante,6,23,15.42,5.94,20.88,69205.0,0.57,2.69,0,Estudiante,13,3.5
+1108,Estudiante,8,30,8.16,6.66,29.04,54745.0,0.71,1.3,0,Estudiante,18,2.2
+1109,Estudiante,7,30,17.46,5.42,22.27,63740.0,0.71,2.42,0,Estudiante,2,2.5
+1110,Estudiante,8,31,8.01,9.91,46.67,54013.0,0.71,2.11,0,Estudiante,7,4.1
+1111,Estudiante,7,29,9.15,5.52,22.2,64682.0,0.71,2.73,2,Estudiante,2,5.0
+1112,Estudiante,7,29,15.69,5.57,25.56,49735.0,0.71,1.64,0,Estudiante,41,3.0
+1113,Estudiante,6,26,5.89,9.0,27.13,59587.0,0.71,2.38,0,Estudiante,7,2.8
+1114,Estudiante,7,30,7.56,11.27,34.6,65896.0,0.57,1.92,1,Estudiante,16,3.3
+1115,Estudiante,7,25,16.24,7.48,37.34,53035.0,0.71,1.2,0,Estudiante,57,4.0
+1116,Estudiante,7,27,7.95,9.0,44.38,66267.0,0.71,2.76,0,Estudiante,12,3.4
+1117,Estudiante,7,27,7.63,8.38,37.01,58372.0,0.71,2.95,0,Estudiante,20,3.1
+1118,Estudiante,8,35,15.51,8.99,30.0,59911.0,0.71,1.9,0,Estudiante,48,3.6
+1119,Estudiante,9,36,4.86,11.5,40.25,49498.0,0.71,1.77,1,Estudiante,45,3.0
+1120,Estudiante,7,26,14.08,11.35,35.35,46171.0,0.57,0.78,0,Estudiante,32,3.6
+1121,Estudiante,8,30,13.52,10.5,46.13,50640.0,0.71,2.82,0,Estudiante,27,3.5
+1122,Estudiante,8,33,8.73,8.88,38.13,49805.0,0.71,1.69,0,Estudiante,8,3.2
+1123,Estudiante,9,37,6.47,11.6,57.92,48465.0,0.57,0.89,1,Estudiante,6,3.8
+1124,Estudiante,9,33,15.43,11.37,49.35,59371.0,0.57,2.07,1,Estudiante,44,4.4
+1125,Estudiante,8,29,8.37,10.39,35.87,69262.0,0.57,1.08,0,Estudiante,41,4.1
+1126,Estudiante,6,24,6.22,5.77,17.76,58081.0,0.71,1.31,0,Estudiante,17,3.3
+1127,Estudiante,7,26,7.83,5.27,23.38,48408.0,0.71,1.63,1,Estudiante,33,3.7
+1128,Estudiante,6,25,15.98,6.19,29.13,49524.0,0.71,1.09,0,Estudiante,54,3.6
+1129,Estudiante,8,29,5.76,10.51,50.93,57979.0,0.57,2.2,0,Estudiante,6,4.9
+1130,Estudiante,7,25,14.62,6.2,21.23,55961.0,0.71,1.97,3,Estudiante,6,3.9
+1131,Estudiante,9,34,8.43,6.62,31.81,42918.0,0.57,1.28,0,Estudiante,39,4.1
+1132,Estudiante,8,29,15.86,5.79,25.27,53221.0,0.57,1.3,0,Estudiante,57,3.8
+1133,Estudiante,7,31,13.69,11.88,44.52,63512.0,0.57,1.24,1,Estudiante,22,2.8
+1134,Estudiante,9,34,15.68,6.17,18.65,58634.0,0.71,0.54,0,Estudiante,2,4.5
+1135,Estudiante,6,26,16.18,5.41,22.53,50480.0,0.71,0.54,0,Estudiante,33,3.5
+1136,Estudiante,8,30,15.67,9.12,41.14,52399.0,0.71,1.7,1,Estudiante,25,3.4
+1137,Estudiante,9,38,6.54,6.44,19.84,60168.0,0.57,1.69,0,Estudiante,54,3.5
+1138,Estudiante,9,36,8.05,10.57,40.81,53615.0,0.57,2.75,0,Estudiante,13,4.0
+1139,Estudiante,7,26,8.17,7.82,38.57,58340.0,0.71,0.7,0,Estudiante,33,4.7
+1140,Estudiante,8,33,13.85,10.48,48.98,53632.0,0.57,2.31,0,Estudiante,37,4.4
+1141,Estudiante,9,39,16.54,7.29,23.73,42053.0,0.71,0.9,0,Estudiante,36,3.5
+1142,Estudiante,6,27,13.59,9.72,29.99,65135.0,0.57,1.95,2,Estudiante,7,4.2
+1143,Estudiante,7,26,16.13,11.24,44.62,67794.0,0.71,1.46,3,Estudiante,21,4.4
+1144,Estudiante,9,39,7.19,5.68,21.95,50143.0,0.57,1.65,0,Estudiante,4,2.8
+1145,Estudiante,9,39,16.06,5.49,22.53,57272.0,0.71,0.94,2,Estudiante,13,4.1
+1146,Estudiante,7,28,15.65,11.73,52.78,58935.0,0.71,0.54,1,Estudiante,44,3.8
+1147,Estudiante,7,29,13.62,11.9,44.45,55802.0,0.71,0.83,2,Estudiante,56,2.6
+1148,Estudiante,6,23,7.3,11.08,35.54,40043.0,0.57,1.49,2,Estudiante,41,3.5
+1149,Estudiante,8,29,8.54,6.15,24.92,48076.0,0.71,2.62,0,Estudiante,9,2.7
+1150,Estudiante,8,34,13.33,10.64,45.81,53102.0,0.71,2.26,0,Estudiante,33,2.3
+1151,Estudiante,8,35,13.68,7.91,27.11,58927.0,0.57,1.81,0,Estudiante,33,2.9
+1152,Estudiante,6,21,16.05,7.35,24.73,49718.0,0.71,1.14,0,Estudiante,51,3.0
+1153,Estudiante,9,38,8.19,11.04,39.6,53506.0,0.71,1.79,0,Estudiante,55,2.8
+1154,Estudiante,7,31,13.33,10.92,43.52,54951.0,0.57,1.13,2,Estudiante,21,4.3
+1155,Estudiante,7,26,13.94,6.51,19.85,62636.0,0.71,2.07,1,Estudiante,43,3.5
+1156,Estudiante,6,22,8.03,10.69,42.71,68699.0,0.71,2.3,0,Estudiante,11,4.7
+1157,Estudiante,8,32,13.71,10.02,36.41,63462.0,0.71,1.23,0,Estudiante,36,5.0
+1158,Estudiante,6,23,6.24,10.06,37.71,57564.0,0.71,1.31,1,Estudiante,51,2.5
+1159,Estudiante,6,23,7.38,9.39,45.45,45499.0,0.71,1.95,0,Estudiante,29,3.0
+1160,Estudiante,6,23,9.55,10.83,44.14,55506.0,0.57,1.81,0,Estudiante,9,3.5
+1161,Estudiante,8,33,6.22,6.35,25.07,60457.0,0.57,1.76,0,Estudiante,40,4.5
+1162,Estudiante,9,38,6.7,6.51,26.39,47221.0,0.57,1.01,0,Estudiante,28,3.6
+1163,Estudiante,7,31,14.24,7.8,29.08,61108.0,0.71,1.87,1,Estudiante,48,3.4
+1164,Estudiante,6,22,7.55,6.0,20.03,41367.0,0.57,2.57,2,Estudiante,33,3.2
+1165,Estudiante,8,31,16.1,9.81,47.19,51188.0,0.57,1.83,1,Estudiante,16,3.1
+1166,Estudiante,6,24,16.15,8.0,25.25,43649.0,0.71,2.6,0,Estudiante,55,3.6
+1167,Estudiante,9,37,14.27,9.43,41.11,64192.0,0.71,1.64,1,Estudiante,39,4.1
+1168,Estudiante,6,23,5.52,5.71,21.54,66406.0,0.71,1.24,0,Estudiante,19,4.6
+1169,Estudiante,8,35,14.03,9.35,29.76,52978.0,0.71,1.98,0,Estudiante,2,4.4
+1170,Estudiante,8,34,7.59,9.28,37.54,40231.0,0.71,1.41,1,Estudiante,8,2.9
+1171,Estudiante,8,35,6.69,11.77,43.84,41867.0,0.57,0.6,0,Estudiante,46,2.6
+1172,Estudiante,7,31,5.51,10.14,45.16,52752.0,0.71,0.92,0,Estudiante,35,3.9
+1173,Estudiante,6,21,15.92,7.63,28.5,45836.0,0.71,1.61,0,Estudiante,1,4.8
+1174,Estudiante,8,35,16.19,11.74,49.94,63538.0,0.71,0.91,0,Estudiante,14,4.5
+1175,Estudiante,8,31,6.69,10.18,44.01,64818.0,0.71,1.24,2,Estudiante,27,3.9
+1176,Estudiante,6,25,14.57,7.48,36.74,65522.0,0.71,2.72,0,Estudiante,35,4.0
+1177,Estudiante,9,34,13.88,7.22,29.4,59836.0,0.71,2.66,0,Estudiante,41,2.9
+1178,Estudiante,7,28,13.54,7.04,34.76,49583.0,0.71,1.67,0,Estudiante,54,3.7
+1179,Estudiante,6,22,6.23,6.26,25.61,65048.0,0.71,2.58,0,Estudiante,8,4.5
+1180,Estudiante,7,27,6.15,8.66,29.72,61561.0,0.71,1.21,0,Estudiante,30,5.0
+1181,Estudiante,7,28,4.59,8.97,27.3,69703.0,0.57,0.56,0,Estudiante,44,3.2
+1182,Estudiante,8,29,5.61,5.0,15.67,41347.0,0.71,1.38,1,Estudiante,1,2.8
+1183,Estudiante,9,38,6.07,10.12,44.05,60032.0,0.71,0.72,1,Estudiante,18,3.9
+1184,Estudiante,6,27,15.59,7.34,22.54,64944.0,0.71,1.64,0,Estudiante,20,4.1
+1185,Estudiante,9,34,6.87,8.89,39.48,47529.0,0.71,0.92,1,Estudiante,7,3.4
+1186,Estudiante,8,31,16.57,7.7,24.05,51233.0,0.71,2.5,2,Estudiante,6,3.7
+1187,Estudiante,9,36,15.49,5.21,16.01,68584.0,0.57,1.34,1,Estudiante,7,2.6
+1188,Estudiante,6,22,6.59,11.41,54.71,69130.0,0.71,1.1,0,Estudiante,6,4.9
+1189,Estudiante,7,29,15.72,7.19,32.51,64975.0,0.71,1.27,0,Estudiante,50,4.8
+1190,Estudiante,6,23,13.62,5.37,19.25,48873.0,0.57,2.71,0,Estudiante,18,3.5
+1191,Estudiante,6,25,16.21,7.64,32.37,66345.0,0.71,0.54,0,Estudiante,50,3.6
+1192,Estudiante,7,31,15.23,6.84,23.81,45837.0,0.71,2.01,0,Estudiante,40,3.2
+1193,Estudiante,9,37,13.72,5.11,17.06,43543.0,0.71,1.13,0,Estudiante,46,3.7
+1194,Estudiante,7,31,7.56,9.89,39.39,66563.0,0.57,0.56,3,Estudiante,28,4.2
+1195,Estudiante,7,27,8.22,7.23,27.84,54773.0,0.57,1.12,1,Estudiante,45,2.1
+1196,Estudiante,6,22,5.24,7.74,35.51,49725.0,0.71,1.1,0,Estudiante,52,2.5
+1197,Estudiante,8,33,15.84,8.34,32.23,61770.0,0.71,0.5,0,Estudiante,37,2.8
+1198,Estudiante,8,34,15.49,8.97,36.67,57545.0,0.57,0.54,0,Estudiante,34,4.9
+1199,Estudiante,9,38,16.08,8.37,31.02,54728.0,0.71,1.11,0,Estudiante,46,3.8
+1200,Estudiante,6,25,13.5,9.81,41.14,50984.0,0.71,1.85,1,Estudiante,6,4.0
+1201,Estudiante,7,29,16.71,5.3,23.78,54585.0,0.57,2.92,2,Estudiante,26,4.2
+1202,Estudiante,6,23,7.3,5.82,18.54,50065.0,0.71,2.43,1,Estudiante,19,4.5
+1203,Estudiante,9,33,13.78,11.87,44.63,59159.0,0.71,2.22,1,Estudiante,3,4.6
+1204,Estudiante,6,24,15.19,7.44,24.75,46902.0,0.57,1.38,0,Estudiante,32,3.4
+1205,Estudiante,7,28,13.55,8.53,27.91,61215.0,0.57,2.0,0,Estudiante,43,4.4
+1206,Estudiante,9,36,8.84,8.07,39.3,56042.0,0.71,1.63,0,Estudiante,55,2.3
+1207,Estudiante,6,24,6.67,8.8,42.88,45884.0,0.57,1.07,0,Estudiante,20,3.2
+1208,Estudiante,8,35,13.96,11.88,40.54,43084.0,0.71,1.4,1,Estudiante,47,3.7
+1209,Estudiante,8,29,13.6,11.07,39.9,53622.0,0.71,0.52,0,Estudiante,3,3.9
+1210,Estudiante,8,34,15.22,8.36,40.68,47216.0,0.71,1.7,0,Estudiante,34,3.1
+1211,Estudiante,7,29,15.55,9.27,35.36,53240.0,0.57,2.25,0,Estudiante,20,2.7
+1212,Estudiante,7,31,13.71,10.12,49.7,67204.0,0.57,1.67,2,Estudiante,33,3.9
+1213,Estudiante,8,29,14.15,10.45,43.11,69805.0,0.57,1.74,1,Estudiante,18,1.7
+1214,Estudiante,8,34,8.17,6.76,25.09,44619.0,0.71,1.88,0,Estudiante,4,3.6
+1215,Estudiante,9,39,16.08,10.47,50.81,69698.0,0.57,0.7,0,Estudiante,18,3.7
+1216,Estudiante,9,33,7.25,10.9,51.31,61984.0,0.57,2.1,0,Estudiante,41,3.8
+1217,Estudiante,9,37,8.22,9.96,33.5,43487.0,0.71,0.87,0,Estudiante,57,3.1
+1218,Estudiante,6,21,14.02,9.43,35.23,62036.0,0.57,2.58,0,Estudiante,27,3.7
+1219,Estudiante,7,28,15.72,11.53,55.96,46016.0,0.57,1.61,0,Estudiante,29,4.1
+1220,Estudiante,7,29,16.06,5.91,23.08,42723.0,0.71,0.87,0,Estudiante,53,1.8
+1221,Estudiante,7,26,15.69,10.06,33.12,47118.0,0.71,1.0,0,Estudiante,25,4.2
+1222,Estudiante,6,22,14.06,11.15,36.82,62861.0,0.71,0.79,1,Estudiante,3,4.4
+1223,Estudiante,7,30,14.03,10.41,45.94,43567.0,0.71,0.96,0,Estudiante,16,2.0
+1224,Estudiante,6,22,6.1,8.97,44.85,68592.0,0.57,0.89,0,Estudiante,53,3.7
+1225,Estudiante,8,31,16.13,9.22,31.22,45898.0,0.57,1.38,0,Estudiante,25,2.6
+1226,Estudiante,8,31,16.42,7.15,24.12,65157.0,0.57,1.85,1,Estudiante,3,3.7
+1227,Estudiante,7,31,5.6,9.76,38.07,50008.0,0.71,1.39,0,Estudiante,7,5.0
+1228,Estudiante,7,28,5.84,10.17,36.49,57241.0,0.71,0.8,0,Estudiante,34,2.8
+1229,Estudiante,6,25,14.54,6.19,22.44,40608.0,0.71,1.6,0,Estudiante,17,2.1
+1230,Estudiante,8,35,7.86,8.97,34.61,40528.0,0.57,1.06,1,Estudiante,36,3.6
+1231,Estudiante,7,30,13.98,9.28,33.74,63172.0,0.57,2.89,0,Estudiante,10,3.2
+1232,Estudiante,6,21,8.29,6.14,19.2,48076.0,0.57,2.13,0,Estudiante,3,3.2
+1233,Estudiante,6,24,15.15,10.57,35.39,67149.0,0.57,1.64,0,Estudiante,14,3.8
+1234,Estudiante,9,35,8.13,6.53,22.29,56372.0,0.57,2.98,0,Estudiante,12,2.4
+1235,Estudiante,9,36,6.5,10.22,50.96,58405.0,0.71,2.86,0,Estudiante,51,3.2
+1236,Estudiante,8,33,15.88,8.6,32.79,41344.0,0.57,2.33,0,Estudiante,9,3.1
+1237,Estudiante,9,37,13.16,10.65,42.22,59645.0,0.57,2.45,0,Estudiante,59,3.0
+1238,Estudiante,9,39,14.05,11.47,43.41,59001.0,0.57,2.29,0,Estudiante,21,4.0
+1239,Estudiante,8,33,7.92,6.69,20.55,48268.0,0.71,2.79,0,Estudiante,15,3.8
+1240,Estudiante,6,23,5.63,7.27,26.32,59434.0,0.57,2.55,0,Estudiante,34,4.2
+1241,Estudiante,8,34,16.08,10.37,45.82,62111.0,0.57,0.75,4,Estudiante,18,3.2
+1242,Estudiante,9,37,6.26,8.99,39.62,49608.0,0.71,1.11,0,Estudiante,44,4.4
+1243,Estudiante,6,21,16.71,10.9,41.44,52895.0,0.57,0.87,0,Estudiante,16,3.6
+1244,Estudiante,8,35,16.56,6.27,19.37,42428.0,0.57,1.7,2,Estudiante,47,4.1
+1245,Estudiante,6,23,14.51,9.88,48.13,47119.0,0.57,1.89,0,Estudiante,42,4.2
+1246,Estudiante,6,25,7.85,8.46,36.04,55146.0,0.57,1.81,0,Estudiante,44,2.7
+1247,Estudiante,6,23,16.46,11.7,51.27,66608.0,0.57,2.06,0,Estudiante,2,2.7
+1248,Estudiante,6,23,15.99,11.02,43.9,56570.0,0.71,2.61,1,Estudiante,44,3.1
+1249,Estudiante,9,38,14.17,10.76,47.54,43938.0,0.71,0.84,0,Estudiante,58,3.2
+1250,Estudiante,8,30,16.11,10.16,46.61,50697.0,0.71,2.29,0,Estudiante,4,3.8
+1251,Estudiante,6,23,5.99,7.62,27.18,54963.0,0.57,1.37,0,Estudiante,37,4.0
+1252,Estudiante,9,37,16.54,11.92,59.21,53013.0,0.57,1.73,0,Estudiante,50,3.2
+1253,Estudiante,8,32,14.03,10.25,34.72,40948.0,0.57,0.74,5,Estudiante,18,1.9
+1254,Estudiante,8,34,14.28,11.96,47.08,61710.0,0.71,2.69,0,Estudiante,38,2.7
+1255,Estudiante,8,30,8.55,7.13,22.15,51209.0,0.71,1.58,0,Estudiante,31,2.8
+1256,Estudiante,6,21,15.67,10.27,46.02,41202.0,0.71,1.92,0,Estudiante,8,4.9
+1257,Estudiante,9,33,6.9,8.97,34.63,64543.0,0.57,0.77,0,Estudiante,1,3.0
+1258,Estudiante,8,35,13.67,11.4,42.58,60118.0,0.57,1.58,0,Estudiante,54,3.9
+1259,Estudiante,8,30,15.95,9.61,35.66,45776.0,0.57,1.88,0,Estudiante,50,2.7
+1260,Estudiante,9,34,8.89,7.28,30.79,41565.0,0.71,1.46,0,Estudiante,21,4.1
+1261,Estudiante,9,35,13.46,6.03,22.3,46731.0,0.71,2.29,0,Estudiante,1,4.6
+1262,Estudiante,9,37,8.42,7.51,22.84,42907.0,0.57,0.8,0,Estudiante,9,2.2
+1263,Estudiante,9,36,13.79,10.82,34.59,44342.0,0.71,1.25,0,Estudiante,29,5.0
+1264,Estudiante,6,26,6.31,8.6,27.34,59282.0,0.57,0.65,1,Estudiante,34,4.4
+1265,Estudiante,8,30,8.02,5.4,18.42,42695.0,0.71,0.6,0,Estudiante,24,2.6
+1266,Estudiante,8,33,15.76,11.7,38.57,62367.0,0.71,1.55,1,Estudiante,22,3.6
+1267,Estudiante,9,39,8.48,8.28,28.36,68038.0,0.71,1.31,0,Estudiante,46,3.2
+1268,Estudiante,9,37,6.32,11.21,38.81,42557.0,0.71,1.41,0,Estudiante,11,2.9
+1269,Estudiante,9,39,13.88,10.26,45.17,64335.0,0.57,0.58,0,Estudiante,43,3.4
+1270,Estudiante,9,38,13.2,5.41,19.9,53801.0,0.57,0.89,0,Estudiante,40,3.2
+1271,Estudiante,6,27,16.1,5.28,17.03,62605.0,0.57,2.09,0,Estudiante,44,4.1
+1272,Estudiante,6,23,14.07,5.08,20.5,42984.0,0.57,2.41,0,Estudiante,37,4.9
+1273,Estudiante,8,31,7.88,5.8,24.41,51264.0,0.71,0.91,0,Estudiante,27,2.3
+1274,Estudiante,8,32,16.59,8.43,41.58,68499.0,0.71,2.58,2,Estudiante,40,2.3
+1275,Estudiante,9,36,13.56,10.09,37.05,63848.0,0.57,0.75,0,Estudiante,57,3.4
+1276,Estudiante,6,21,15.76,10.35,34.86,60212.0,0.71,1.29,0,Estudiante,6,4.1
+1277,Estudiante,9,36,6.32,5.56,27.23,61092.0,0.57,0.82,1,Estudiante,53,4.1
+1278,Estudiante,9,35,5.53,7.61,26.52,55524.0,0.57,0.88,0,Estudiante,27,3.6
+1279,Estudiante,7,28,6.93,11.96,51.66,63822.0,0.71,0.82,0,Estudiante,12,3.3
+1280,Estudiante,6,25,15.4,6.42,26.03,41951.0,0.71,2.33,2,Estudiante,14,4.2
+1281,Estudiante,7,29,6.58,8.23,39.54,67196.0,0.71,1.5,1,Estudiante,27,1.7
+1282,Estudiante,9,33,6.27,10.71,44.45,40139.0,0.57,2.83,0,Estudiante,54,4.4
+1283,Estudiante,9,35,16.32,6.64,27.19,61220.0,0.71,2.63,1,Estudiante,33,3.3
+1284,Estudiante,8,32,8.85,11.54,52.63,59315.0,0.57,2.54,0,Estudiante,45,4.2
+1285,Estudiante,9,34,14.55,9.39,39.31,40929.0,0.71,2.08,2,Estudiante,52,3.6
+1286,Estudiante,6,24,7.13,7.67,28.44,41813.0,0.57,2.48,1,Estudiante,44,3.4
+1287,Estudiante,7,27,15.54,8.83,28.29,59281.0,0.57,1.92,1,Estudiante,29,2.5
+1288,Estudiante,9,38,5.78,11.64,47.56,49192.0,0.71,2.33,0,Estudiante,8,3.7
+1289,Estudiante,8,34,8.21,7.13,31.96,61420.0,0.71,1.79,1,Estudiante,46,3.7
+1290,Estudiante,9,35,8.16,5.21,19.46,46713.0,0.57,2.44,2,Estudiante,15,3.7
+1291,Estudiante,8,35,16.04,5.25,16.07,58165.0,0.57,2.92,0,Estudiante,34,4.5
+1292,Estudiante,9,36,13.8,8.54,42.12,68411.0,0.71,2.05,0,Estudiante,29,3.9
+1293,Estudiante,8,31,5.65,8.27,30.73,56515.0,0.57,1.35,0,Estudiante,7,3.8
+1294,Estudiante,9,35,7.82,9.75,45.87,56073.0,0.57,2.92,4,Estudiante,19,4.8
+1295,Estudiante,9,37,13.94,8.52,40.02,65859.0,0.71,2.88,0,Estudiante,54,3.4
+1296,Estudiante,8,33,6.81,11.49,51.56,49281.0,0.57,0.92,0,Estudiante,1,3.3
+1297,Estudiante,7,27,8.18,6.52,22.48,48252.0,0.57,1.29,0,Estudiante,22,3.1
+1298,Estudiante,6,25,5.71,10.56,48.37,68578.0,0.57,2.45,1,Estudiante,51,2.6
+1299,Estudiante,6,21,14.26,9.56,31.42,68047.0,0.57,2.44,1,Estudiante,8,3.8
+1300,Estudiante,7,25,8.01,10.82,41.69,52669.0,0.71,0.59,3,Estudiante,36,3.8
+1301,Usuario Ocasional,4,18,14.12,3.71,18.29,35142.0,0.86,2.26,3,General,25,3.4
+1302,Usuario Ocasional,2,8,14.28,4.25,20.74,48617.0,0.43,2.12,3,General,11,3.4
+1303,Usuario Ocasional,4,13,12.91,6.91,22.96,49283.0,0.57,0.58,2,General,4,2.8
+1304,Usuario Ocasional,4,13,17.8,4.73,20.82,22703.0,0.86,1.24,0,Adulto Mayor,23,3.5
+1305,Usuario Ocasional,4,18,10.48,6.58,24.36,42029.0,0.43,1.27,1,General,36,3.1
+1306,Usuario Ocasional,4,16,13.52,5.38,19.99,34731.0,0.71,1.6,1,General,58,3.7
+1307,Usuario Ocasional,3,14,9.96,4.77,22.08,34848.0,0.71,2.21,0,General,7,5.0
+1308,Usuario Ocasional,4,14,9.76,6.08,23.26,47655.0,0.86,2.3,0,General,46,3.5
+1309,Usuario Ocasional,3,9,18.31,5.18,25.75,21705.0,0.86,1.66,0,General,28,3.4
+1310,Usuario Ocasional,3,10,18.03,3.25,15.47,30297.0,0.86,0.93,0,General,21,2.6
+1311,Usuario Ocasional,2,7,18.4,6.52,24.23,46435.0,0.86,2.66,0,General,4,2.6
+1312,Usuario Ocasional,2,9,9.97,3.43,10.43,47680.0,0.86,1.15,0,General,56,2.6
+1313,Usuario Ocasional,2,6,13.83,6.63,28.94,24061.0,0.86,0.69,0,General,18,4.7
+1314,Usuario Ocasional,4,17,14.67,6.69,32.31,23226.0,0.86,1.79,0,General,47,3.1
+1315,Usuario Ocasional,4,15,17.38,5.0,22.07,36974.0,0.86,0.95,1,General,45,2.5
+1316,Usuario Ocasional,2,10,9.57,3.02,14.93,48305.0,0.57,2.34,0,General,28,3.1
+1317,Usuario Ocasional,3,15,14.94,3.24,10.95,21997.0,0.57,1.41,1,General,59,4.2
+1318,Usuario Ocasional,3,15,17.96,6.61,28.47,24954.0,0.71,2.8,2,General,43,4.0
+1319,Usuario Ocasional,4,13,13.69,4.43,15.99,40042.0,0.71,0.9,0,General,52,2.7
+1320,Usuario Ocasional,3,10,10.01,4.92,20.06,31403.0,0.57,2.36,0,Adulto Mayor,14,5.0
+1321,Usuario Ocasional,3,10,10.35,5.23,25.96,28889.0,0.86,1.79,1,General,48,3.6
+1322,Usuario Ocasional,3,9,17.31,3.05,15.15,34790.0,0.71,2.28,0,General,49,4.4
+1323,Usuario Ocasional,4,15,13.55,3.99,12.99,26998.0,0.71,0.81,1,General,41,2.7
+1324,Usuario Ocasional,2,6,10.23,4.18,16.36,25535.0,0.86,1.86,0,General,34,3.7
+1325,Usuario Ocasional,2,10,15.15,3.95,17.2,41383.0,0.71,2.21,0,General,30,4.5
+1326,Usuario Ocasional,3,12,15.75,7.77,38.6,32659.0,0.71,1.12,0,General,48,3.2
+1327,Usuario Ocasional,3,9,13.75,4.82,22.66,42830.0,0.86,0.94,0,General,2,3.4
+1328,Usuario Ocasional,3,13,18.55,6.68,30.65,26621.0,0.86,2.99,0,General,23,3.2
+1329,Usuario Ocasional,2,5,17.16,5.32,17.51,30712.0,0.43,0.88,0,General,25,2.8
+1330,Usuario Ocasional,2,11,18.38,6.84,27.28,49741.0,0.71,1.61,0,General,36,4.5
+1331,Usuario Ocasional,3,11,15.14,4.72,18.13,44196.0,0.71,2.95,0,General,27,2.5
+1332,Usuario Ocasional,4,15,10.11,7.29,25.69,40794.0,0.57,2.06,0,General,20,2.9
+1333,Usuario Ocasional,3,13,15.83,7.89,36.02,37416.0,0.43,0.94,0,General,6,3.1
+1334,Usuario Ocasional,3,14,17.62,6.19,22.07,45983.0,0.43,0.66,0,General,52,3.3
+1335,Usuario Ocasional,3,14,15.67,4.9,16.01,32956.0,0.57,2.88,0,General,27,3.5
+1336,Usuario Ocasional,3,10,18.39,7.18,24.14,42976.0,0.57,2.74,0,Adulto Mayor,55,3.6
+1337,Usuario Ocasional,4,19,9.21,3.07,14.07,44399.0,0.71,1.66,0,General,50,3.0
+1338,Usuario Ocasional,3,9,9.69,6.99,28.84,44961.0,0.57,2.88,0,General,36,3.9
+1339,Usuario Ocasional,4,13,18.14,7.98,33.44,43576.0,0.71,2.31,1,General,30,2.7
+1340,Usuario Ocasional,4,13,18.03,4.71,19.49,21604.0,0.71,1.56,0,General,20,2.0
+1341,Usuario Ocasional,2,11,10.04,7.38,23.99,34814.0,0.57,1.19,2,General,31,4.1
+1342,Usuario Ocasional,4,16,14.45,3.85,13.25,30482.0,0.86,1.58,1,General,9,3.2
+1343,Usuario Ocasional,3,15,12.97,5.82,20.29,22367.0,0.43,0.73,0,General,51,2.6
+1344,Usuario Ocasional,4,19,17.77,7.43,28.2,32027.0,0.43,2.94,0,General,41,4.1
+1345,Usuario Ocasional,2,9,10.36,4.7,15.25,39371.0,0.86,0.95,0,General,25,3.2
+1346,Usuario Ocasional,3,9,17.3,4.72,19.15,24647.0,0.57,1.59,0,General,1,3.8
+1347,Usuario Ocasional,3,14,10.19,4.35,21.73,37693.0,0.71,0.97,0,Adulto Mayor,47,4.9
+1348,Usuario Ocasional,4,16,15.44,6.04,21.62,47755.0,0.86,2.69,0,General,59,4.2
+1349,Usuario Ocasional,2,10,14.54,7.63,31.62,23141.0,0.71,0.83,0,General,11,2.9
+1350,Usuario Ocasional,3,11,14.33,6.26,19.32,33220.0,0.57,1.34,0,Adulto Mayor,26,3.9
+1351,Usuario Ocasional,2,5,14.86,6.62,20.96,37733.0,0.43,2.62,1,General,10,4.2
+1352,Usuario Ocasional,3,9,17.91,7.44,27.27,25754.0,0.86,2.38,0,General,56,3.3
+1353,Usuario Ocasional,4,19,10.05,5.15,22.95,40802.0,0.71,1.4,0,General,59,3.5
+1354,Usuario Ocasional,4,15,10.31,4.5,16.23,34435.0,0.57,2.5,1,General,31,3.6
+1355,Usuario Ocasional,4,15,18.83,6.18,30.88,33689.0,0.86,0.83,0,General,13,3.9
+1356,Usuario Ocasional,2,6,15.54,7.5,28.63,44206.0,0.57,1.48,1,General,35,2.0
+1357,Usuario Ocasional,4,14,10.56,4.82,18.06,43375.0,0.86,1.92,0,General,6,3.1
+1358,Usuario Ocasional,3,12,13.79,4.66,14.0,21403.0,0.57,0.89,1,General,22,2.9
+1359,Usuario Ocasional,3,12,15.22,7.91,38.66,25098.0,0.43,1.43,0,General,55,4.4
+1360,Usuario Ocasional,3,10,13.13,6.33,25.84,31778.0,0.43,0.69,0,Adulto Mayor,18,4.1
+1361,Usuario Ocasional,4,17,17.78,5.29,21.14,39779.0,0.57,1.53,0,General,11,4.7
+1362,Usuario Ocasional,3,12,13.35,5.49,21.26,31787.0,0.71,2.28,0,General,47,3.4
+1363,Usuario Ocasional,2,11,17.31,3.46,14.42,37576.0,0.43,1.42,0,General,2,2.6
+1364,Usuario Ocasional,2,5,9.51,5.18,15.57,34762.0,0.57,2.7,0,General,56,2.4
+1365,Usuario Ocasional,4,14,14.2,4.62,19.63,22789.0,0.86,0.97,2,General,33,1.6
+1366,Usuario Ocasional,3,12,11.23,6.16,27.67,28848.0,0.71,0.68,1,General,9,4.0
+1367,Usuario Ocasional,3,15,10.11,5.19,18.14,40294.0,0.71,1.4,0,General,25,3.1
+1368,Usuario Ocasional,2,9,18.79,7.68,25.93,35954.0,0.71,2.5,0,Adulto Mayor,7,2.6
+1369,Usuario Ocasional,4,15,15.61,4.75,18.74,43564.0,0.86,2.87,0,General,58,3.9
+1370,Usuario Ocasional,4,17,14.79,5.89,24.79,37633.0,0.57,1.02,2,General,52,2.8
+1371,Usuario Ocasional,4,14,15.59,6.11,20.51,26330.0,0.86,0.66,2,General,15,3.4
+1372,Usuario Ocasional,3,9,14.24,7.25,24.01,20456.0,0.86,0.97,0,General,53,4.7
+1373,Usuario Ocasional,4,18,9.08,6.53,30.97,43543.0,0.71,0.71,0,Adulto Mayor,36,2.9
+1374,Usuario Ocasional,2,7,13.86,4.77,19.86,42003.0,0.71,1.51,1,General,3,4.1
+1375,Usuario Ocasional,3,11,13.66,5.61,23.28,28456.0,0.57,0.78,0,General,4,3.8
+1376,Usuario Ocasional,4,17,17.91,6.51,21.3,37935.0,0.71,1.54,1,General,6,2.6
+1377,Usuario Ocasional,2,6,14.16,3.66,17.73,30871.0,0.86,1.55,1,General,17,3.8
+1378,Usuario Ocasional,3,9,17.58,6.79,29.45,41847.0,0.86,2.4,0,General,21,4.3
+1379,Usuario Ocasional,2,10,9.96,5.22,17.45,41900.0,0.86,2.35,0,General,33,3.3
+1380,Usuario Ocasional,3,10,14.66,4.01,18.4,46878.0,0.71,2.87,2,Adulto Mayor,54,3.4
+1381,Usuario Ocasional,2,6,10.36,5.55,20.0,36943.0,0.43,2.28,0,General,22,2.6
+1382,Usuario Ocasional,3,12,18.01,7.25,26.1,27821.0,0.43,2.13,3,General,35,2.7
+1383,Usuario Ocasional,2,9,17.67,6.55,20.63,29539.0,0.86,1.99,0,General,19,4.0
+1384,Usuario Ocasional,2,7,18.33,4.43,18.6,48960.0,0.71,1.02,0,General,47,2.6
+1385,Usuario Ocasional,4,16,18.43,5.05,21.52,37308.0,0.71,0.98,0,General,26,4.2
+1386,Usuario Ocasional,2,10,18.24,5.29,25.75,44922.0,0.71,1.58,0,General,8,4.3
+1387,Usuario Ocasional,4,14,18.41,3.67,17.54,31764.0,0.71,2.86,1,General,54,3.4
+1388,Usuario Ocasional,2,5,10.21,7.92,33.24,46325.0,0.86,2.13,1,General,34,3.5
+1389,Usuario Ocasional,2,5,17.32,3.95,15.48,38408.0,0.57,1.2,0,General,59,4.1
+1390,Usuario Ocasional,3,13,13.28,6.04,27.28,32892.0,0.71,1.96,0,General,8,3.4
+1391,Usuario Ocasional,4,14,14.31,7.86,31.4,27030.0,0.43,2.56,1,General,5,3.7
+1392,Usuario Ocasional,4,15,13.52,6.99,34.27,21801.0,0.86,2.37,0,General,19,3.6
+1393,Usuario Ocasional,4,15,14.87,5.13,19.65,43349.0,0.71,2.94,0,General,2,3.0
+1394,Usuario Ocasional,3,14,14.53,4.14,13.0,36066.0,0.86,2.42,0,Adulto Mayor,11,5.0
+1395,Usuario Ocasional,3,13,17.48,6.96,33.95,43374.0,0.86,2.52,0,General,28,2.7
+1396,Usuario Ocasional,3,15,17.66,6.08,19.09,48446.0,0.43,2.6,2,Adulto Mayor,29,2.0
+1397,Usuario Ocasional,3,9,14.0,5.02,23.34,37804.0,0.57,1.16,0,General,15,3.2
+1398,Usuario Ocasional,3,13,10.64,6.81,30.48,42495.0,0.43,2.65,1,General,24,3.2
+1399,Usuario Ocasional,4,13,9.94,4.52,15.99,20711.0,0.71,2.02,0,General,39,4.2
+1400,Usuario Ocasional,2,8,17.43,4.39,21.53,30778.0,0.86,1.42,0,General,58,2.8
+1401,Usuario Ocasional,3,12,15.05,4.78,17.12,29843.0,0.71,2.17,0,General,3,2.4
+1402,Usuario Ocasional,4,16,14.31,7.58,36.73,24382.0,0.71,0.78,1,General,6,3.7
+1403,Usuario Ocasional,2,10,10.64,5.12,17.93,49502.0,0.71,0.83,2,General,6,3.4
+1404,Usuario Ocasional,4,13,17.85,5.16,21.22,37451.0,0.86,2.87,0,Adulto Mayor,42,4.6
+1405,Usuario Ocasional,2,11,14.25,7.23,26.23,37334.0,0.71,2.71,0,General,19,2.6
+1406,Usuario Ocasional,2,8,9.63,7.76,35.46,25924.0,0.86,1.06,1,General,11,4.0
+1407,Usuario Ocasional,3,14,13.84,5.03,23.22,37854.0,0.57,2.08,1,Adulto Mayor,13,4.1
+1408,Usuario Ocasional,3,14,15.77,4.48,20.92,24975.0,0.86,1.04,0,Adulto Mayor,11,4.7
+1409,Usuario Ocasional,3,9,18.14,7.32,33.41,33726.0,0.43,1.81,0,General,53,3.4
+1410,Usuario Ocasional,2,8,17.83,7.46,29.57,24069.0,0.43,1.0,0,General,46,3.1
+1411,Usuario Ocasional,2,7,15.46,4.57,20.92,33532.0,0.71,2.38,0,General,44,3.0
+1412,Usuario Ocasional,3,15,18.78,7.8,29.73,20759.0,0.43,1.58,0,General,48,4.0
+1413,Usuario Ocasional,3,10,14.74,4.26,14.29,39716.0,0.86,0.9,2,General,25,3.0
+1414,Usuario Ocasional,4,19,15.22,7.56,30.74,28660.0,0.57,2.27,0,Adulto Mayor,11,2.8
+1415,Usuario Ocasional,2,11,18.72,7.45,26.64,35858.0,0.43,2.54,0,Adulto Mayor,15,4.2
+1416,Usuario Ocasional,3,14,9.69,5.81,22.19,43184.0,0.71,0.83,0,Adulto Mayor,52,3.5
+1417,Usuario Ocasional,3,11,14.94,4.46,18.64,24109.0,0.86,1.8,0,General,22,4.2
+1418,Usuario Ocasional,2,11,17.58,5.56,25.15,24721.0,0.43,1.71,0,General,50,4.8
+1419,Usuario Ocasional,3,9,10.98,7.59,28.96,26989.0,0.57,2.22,0,General,48,3.2
+1420,Usuario Ocasional,2,7,14.23,4.82,19.29,47154.0,0.57,1.23,0,General,50,4.3
+1421,Usuario Ocasional,4,14,10.3,7.67,24.23,31376.0,0.71,0.75,1,General,12,3.0
+1422,Usuario Ocasional,2,6,17.4,3.26,10.55,25795.0,0.57,1.32,1,General,57,2.4
+1423,Usuario Ocasional,3,9,14.84,5.43,19.01,25043.0,0.43,0.85,0,General,7,3.7
+1424,Usuario Ocasional,4,13,11.02,3.37,15.6,39406.0,0.86,1.17,0,General,25,3.7
+1425,Usuario Ocasional,3,9,18.16,6.3,26.25,45427.0,0.57,1.33,3,General,38,3.6
+1426,Usuario Ocasional,3,13,10.44,4.65,17.72,47188.0,0.57,1.62,2,General,5,3.7
+1427,Usuario Ocasional,3,13,17.76,5.02,23.16,34027.0,0.57,2.08,0,General,22,3.7
+1428,Usuario Ocasional,3,10,10.0,7.76,31.1,34156.0,0.86,0.59,0,General,37,3.8
+1429,Usuario Ocasional,3,13,18.42,7.51,30.87,40545.0,0.71,1.9,0,General,40,3.8
+1430,Usuario Ocasional,3,12,15.41,7.21,30.1,31312.0,0.86,1.09,2,Adulto Mayor,48,3.6
+1431,Usuario Ocasional,3,14,18.89,7.69,36.8,21728.0,0.57,2.49,0,General,35,3.2
+1432,Usuario Ocasional,3,15,13.87,3.85,16.1,25251.0,0.43,0.77,1,General,6,3.9
+1433,Usuario Ocasional,4,19,13.88,5.47,21.73,30497.0,0.43,1.01,0,General,8,3.7
+1434,Usuario Ocasional,3,10,9.84,6.7,29.17,28452.0,0.86,2.05,0,General,53,3.7
+1435,Usuario Ocasional,4,13,18.13,6.51,22.24,32168.0,0.71,1.96,0,General,57,3.5
+1436,Usuario Ocasional,3,10,13.54,6.42,22.19,49939.0,0.86,1.2,0,General,14,4.9
+1437,Usuario Ocasional,2,9,14.85,6.94,30.21,26690.0,0.57,2.78,0,General,45,3.9
+1438,Usuario Ocasional,2,10,14.19,3.07,14.7,31245.0,0.57,2.8,0,General,44,3.4
+1439,Usuario Ocasional,3,10,15.06,7.73,23.28,24021.0,0.71,2.13,0,General,43,4.3
+1440,Usuario Ocasional,2,11,10.0,6.07,26.6,41592.0,0.71,2.24,0,General,43,3.2
+1441,Usuario Ocasional,3,12,14.06,6.33,30.97,47420.0,0.57,0.55,0,General,49,3.2
+1442,Usuario Ocasional,4,19,15.56,6.76,31.34,39976.0,0.71,2.98,2,Adulto Mayor,27,3.9
+1443,Usuario Ocasional,3,12,14.16,4.58,16.81,45642.0,0.86,2.93,1,General,24,3.6
+1444,Usuario Ocasional,4,13,15.18,4.47,16.73,23064.0,0.71,2.8,0,General,29,3.3
+1445,Usuario Ocasional,3,14,14.09,6.35,25.29,40934.0,0.43,0.58,0,General,11,4.5
+1446,Usuario Ocasional,2,11,18.73,7.06,24.17,47050.0,0.71,0.89,0,General,14,2.8
+1447,Usuario Ocasional,2,8,13.04,6.9,33.48,41497.0,0.86,2.74,0,General,7,3.4
+1448,Usuario Ocasional,4,13,18.45,7.91,36.34,43320.0,0.71,2.41,0,General,42,2.6
+1449,Usuario Ocasional,4,13,14.7,6.77,33.25,20701.0,0.71,2.05,1,General,45,4.6
+1450,Usuario Ocasional,4,13,14.21,4.39,19.39,38823.0,0.57,2.08,0,General,13,3.4
+1451,Usuario Ocasional,2,10,14.26,7.18,23.89,20668.0,0.86,0.86,0,Adulto Mayor,17,4.0
+1452,Usuario Ocasional,4,19,14.35,6.69,25.55,35323.0,0.57,2.9,1,General,5,3.9
+1453,Usuario Ocasional,4,18,9.71,6.09,19.94,21118.0,0.57,2.49,1,General,20,2.8
+1454,Usuario Ocasional,4,15,9.38,5.4,25.32,32064.0,0.86,0.6,0,General,30,2.5
+1455,Usuario Ocasional,4,17,9.95,5.49,20.12,38921.0,0.86,1.84,2,Adulto Mayor,55,3.5
+1456,Usuario Ocasional,4,19,10.16,4.62,18.1,26470.0,0.57,0.98,0,General,29,2.7
+1457,Usuario Ocasional,3,12,18.37,5.53,26.37,41059.0,0.86,2.77,0,General,13,3.2
+1458,Usuario Ocasional,4,19,17.79,5.81,26.82,25710.0,0.71,0.72,0,General,38,1.7
+1459,Usuario Ocasional,2,6,9.99,6.5,28.87,25176.0,0.86,2.03,0,General,3,3.5
+1460,Usuario Ocasional,3,11,17.81,6.75,31.76,40350.0,0.43,0.82,0,General,26,4.1
+1461,Usuario Ocasional,4,19,15.32,4.01,17.57,20322.0,0.57,2.5,1,General,45,4.2
+1462,Usuario Ocasional,4,18,13.34,7.42,27.28,37285.0,0.43,2.98,0,General,6,3.4
+1463,Usuario Ocasional,3,12,11.16,6.21,24.91,24261.0,0.43,0.8,1,Adulto Mayor,21,3.3
+1464,Usuario Ocasional,2,8,10.45,3.01,10.64,43996.0,0.71,1.24,1,Adulto Mayor,49,3.5
+1465,Usuario Ocasional,3,15,14.45,3.95,18.21,28269.0,0.57,1.31,0,Adulto Mayor,49,2.5
+1466,Usuario Ocasional,4,17,15.06,3.22,14.74,47381.0,0.71,1.08,0,General,41,3.2
+1467,Usuario Ocasional,3,12,14.47,7.83,34.4,35926.0,0.71,2.89,0,General,29,2.4
+1468,Usuario Ocasional,3,13,9.4,4.41,15.95,26578.0,0.71,1.63,1,Adulto Mayor,58,3.6
+1469,Usuario Ocasional,4,14,13.43,6.74,28.34,36951.0,0.71,2.69,0,General,55,2.9
+1470,Usuario Ocasional,3,10,18.29,6.87,29.87,28834.0,0.43,0.67,0,General,5,1.9
+1471,Usuario Ocasional,3,9,10.38,7.62,25.42,42541.0,0.71,1.47,0,General,22,4.5
+1472,Usuario Ocasional,4,14,10.16,3.76,16.03,20431.0,0.57,2.95,0,General,29,3.8
+1473,Usuario Ocasional,2,9,10.27,7.46,24.31,29324.0,0.71,0.55,0,Adulto Mayor,36,3.6
+1474,Usuario Ocasional,2,5,10.72,4.01,15.91,38223.0,0.57,0.98,0,General,4,3.7
+1475,Usuario Ocasional,2,7,14.13,7.59,31.65,41377.0,0.86,2.25,1,General,29,4.3
+1476,Usuario Ocasional,3,15,14.45,6.64,21.32,44946.0,0.86,1.77,0,General,55,3.3
+1477,Usuario Ocasional,2,6,13.21,7.56,22.96,30997.0,0.86,2.77,0,General,5,3.9
+1478,Usuario Ocasional,4,16,14.05,3.91,19.48,24168.0,0.57,2.84,0,General,48,3.0
+1479,Usuario Ocasional,3,12,14.36,7.76,34.73,40796.0,0.71,2.76,0,Adulto Mayor,17,4.2
+1480,Usuario Ocasional,2,6,12.38,3.71,17.08,31000.0,0.43,1.29,0,Adulto Mayor,42,3.1
+1481,Usuario Ocasional,2,11,9.62,7.86,25.89,42990.0,0.57,2.01,0,General,37,3.7
+1482,Usuario Ocasional,3,13,15.72,4.78,19.17,37553.0,0.71,1.97,3,General,39,4.1
+1483,Usuario Ocasional,2,11,10.55,6.85,33.86,49879.0,0.86,1.45,0,General,32,3.2
+1484,Usuario Ocasional,4,18,14.87,6.12,21.4,29005.0,0.57,0.63,1,General,56,3.0
+1485,Usuario Ocasional,2,5,17.92,7.35,25.31,43750.0,0.57,0.64,1,General,16,4.4
+1486,Usuario Ocasional,3,9,14.2,3.38,10.46,45128.0,0.86,2.25,0,General,13,4.0
+1487,Usuario Ocasional,4,16,14.79,3.08,12.17,22866.0,0.43,1.93,0,General,35,3.4
+1488,Usuario Ocasional,2,11,14.46,3.53,12.49,22005.0,0.57,0.97,0,General,15,4.2
+1489,Usuario Ocasional,4,13,14.97,4.96,16.39,38475.0,0.43,1.69,1,General,30,3.6
+1490,Usuario Ocasional,3,11,9.88,6.75,25.1,36551.0,0.71,2.19,0,General,35,3.6
+1491,Usuario Ocasional,3,15,15.24,4.34,15.04,23132.0,0.57,2.05,0,General,33,3.7
+1492,Usuario Ocasional,4,13,18.17,3.89,19.43,44710.0,0.86,1.79,0,General,18,3.0
+1493,Usuario Ocasional,4,15,14.63,6.76,32.47,29218.0,0.43,1.5,0,General,47,3.0
+1494,Usuario Ocasional,4,15,18.12,3.04,13.52,33780.0,0.86,2.11,1,General,13,3.6
+1495,Usuario Ocasional,4,16,10.02,5.3,19.41,39727.0,0.86,1.49,0,General,36,3.9
+1496,Usuario Ocasional,3,14,13.86,3.24,13.35,42532.0,0.43,0.54,1,General,23,3.1
+1497,Usuario Ocasional,4,14,8.91,5.98,29.64,49925.0,0.86,1.41,0,General,13,3.8
+1498,Usuario Ocasional,2,9,10.38,4.26,17.39,35855.0,0.57,2.32,1,General,22,4.0
+1499,Usuario Ocasional,4,18,9.82,7.18,34.52,36170.0,0.57,1.54,0,General,34,3.0
+1500,Usuario Ocasional,2,5,15.66,4.86,20.46,39403.0,0.86,0.53,2,General,19,2.8
+1501,Usuario Ocasional,4,19,9.73,6.41,30.44,21544.0,0.57,2.94,0,General,41,2.3
+1502,Usuario Ocasional,3,13,10.33,6.96,31.76,23120.0,0.86,0.78,0,General,8,4.3
+1503,Usuario Ocasional,2,10,18.21,5.57,17.97,39548.0,0.86,2.8,0,General,24,3.0
+1504,Usuario Ocasional,2,5,18.44,6.79,31.55,30239.0,0.71,1.56,2,General,43,2.7
+1505,Usuario Ocasional,4,13,18.11,5.13,17.31,35400.0,0.43,2.64,1,Adulto Mayor,23,3.4
+1506,Usuario Ocasional,4,13,9.27,7.3,28.41,40865.0,0.86,2.83,0,General,23,3.7
+1507,Usuario Ocasional,2,7,10.15,6.75,26.22,24529.0,0.43,2.86,1,General,39,3.6
+1508,Usuario Ocasional,2,8,14.78,7.57,29.91,47618.0,0.43,1.74,0,General,50,2.6
+1509,Usuario Ocasional,2,11,14.04,6.1,26.42,36841.0,0.43,2.77,0,General,26,4.1
+1510,Usuario Ocasional,3,13,11.01,7.81,30.02,42948.0,0.43,2.08,0,Adulto Mayor,59,4.0
+1511,Usuario Ocasional,4,17,13.89,3.49,14.83,32660.0,0.71,1.55,1,General,1,3.3
+1512,Usuario Ocasional,4,17,10.88,6.31,23.77,32427.0,0.86,2.35,0,General,26,3.0
+1513,Usuario Ocasional,2,5,18.0,7.81,30.58,35106.0,0.71,1.44,1,General,49,1.0
+1514,Usuario Ocasional,4,13,15.21,6.5,24.95,28376.0,0.71,2.6,1,General,17,4.7
+1515,Usuario Ocasional,3,10,15.32,4.95,15.56,37273.0,0.71,0.86,0,General,2,3.2
+1516,Usuario Ocasional,2,5,13.69,5.34,25.81,37578.0,0.57,2.01,0,General,17,4.1
+1517,Usuario Ocasional,4,19,18.57,4.37,20.03,45636.0,0.71,1.95,1,General,21,4.3
+1518,Usuario Ocasional,3,15,15.23,3.1,11.92,23131.0,0.86,2.78,1,General,33,3.6
+1519,Usuario Ocasional,3,9,14.14,5.96,25.15,41565.0,0.86,2.3,0,General,43,4.3
+1520,Usuario Ocasional,4,13,9.79,7.65,29.72,44076.0,0.57,1.29,2,General,5,2.6
+1521,Usuario Ocasional,4,13,13.96,7.81,31.26,31936.0,0.71,1.44,0,General,34,3.4
+1522,Usuario Ocasional,3,10,15.33,5.54,19.94,24775.0,0.71,1.23,1,General,55,3.7
+1523,Usuario Ocasional,2,9,10.75,5.86,23.29,40942.0,0.57,0.79,0,General,19,2.9
+1524,Usuario Ocasional,2,6,10.07,5.61,25.86,20121.0,0.57,2.1,0,Adulto Mayor,1,4.2
+1525,Usuario Ocasional,2,8,9.85,7.23,31.95,47128.0,0.71,0.94,0,General,10,4.1
+1526,Usuario Ocasional,3,9,9.76,5.05,19.62,46063.0,0.71,2.14,0,General,7,2.4
+1527,Usuario Ocasional,2,10,16.93,4.57,14.98,42271.0,0.57,0.63,0,General,37,5.0
+1528,Usuario Ocasional,2,8,9.56,5.25,24.35,20414.0,0.86,2.15,0,General,5,2.4
+1529,Usuario Ocasional,4,17,14.77,6.98,24.75,43878.0,0.57,2.27,0,General,31,3.1
+1530,Usuario Ocasional,3,11,10.06,6.47,20.79,21440.0,0.86,2.62,0,Adulto Mayor,26,3.1
+1531,Usuario Ocasional,2,11,10.54,5.17,16.8,48199.0,0.71,2.48,0,General,4,3.9
+1532,Usuario Ocasional,2,10,10.47,5.41,25.15,45205.0,0.57,2.67,0,Adulto Mayor,19,3.3
+1533,Usuario Ocasional,3,9,10.56,4.63,20.37,39388.0,0.43,1.32,0,Adulto Mayor,11,4.2
+1534,Usuario Ocasional,4,19,14.56,6.14,19.93,35422.0,0.71,1.59,0,General,33,5.0
+1535,Usuario Ocasional,4,14,18.83,6.08,24.33,20508.0,0.71,1.53,3,General,26,5.0
+1536,Usuario Ocasional,2,10,11.03,4.3,13.11,24237.0,0.57,0.77,3,General,18,3.1
+1537,Usuario Ocasional,2,7,14.45,6.9,33.39,42666.0,0.43,0.74,1,General,18,2.1
+1538,Usuario Ocasional,4,18,18.71,6.71,31.05,25926.0,0.71,2.92,0,General,42,2.6
+1539,Usuario Ocasional,3,15,10.0,5.44,18.1,34836.0,0.71,2.94,0,Adulto Mayor,8,3.3
+1540,Usuario Ocasional,4,15,9.48,6.25,25.67,22339.0,0.43,0.7,2,General,25,2.9
+1541,Usuario Ocasional,4,16,14.78,7.7,33.01,22749.0,0.57,2.55,1,General,10,3.5
+1542,Usuario Ocasional,2,10,15.6,5.94,20.21,49089.0,0.43,2.26,0,General,35,2.6
+1543,Usuario Ocasional,3,15,9.58,5.1,19.22,45563.0,0.57,0.73,0,Adulto Mayor,40,4.3
+1544,Usuario Ocasional,2,11,14.37,3.23,13.46,26686.0,0.71,2.62,2,Adulto Mayor,46,4.3
+1545,Usuario Ocasional,4,17,14.49,7.96,33.91,44004.0,0.57,2.19,0,General,18,4.4
+1546,Usuario Ocasional,4,19,15.38,4.97,16.09,42904.0,0.71,2.36,0,General,55,2.7
+1547,Usuario Ocasional,2,8,13.76,4.82,23.96,45048.0,0.86,2.43,0,General,23,2.0
+1548,Usuario Ocasional,2,7,10.11,6.58,28.35,42820.0,0.57,2.03,1,General,54,3.0
+1549,Usuario Ocasional,4,18,15.9,7.69,27.84,44566.0,0.43,2.49,0,General,50,3.4
+1550,Usuario Ocasional,2,10,10.29,3.1,13.22,33097.0,0.57,0.53,0,General,21,4.1
+1551,Usuario Ocasional,3,12,13.94,4.18,20.75,36269.0,0.71,1.34,1,General,45,2.8
+1552,Usuario Ocasional,3,12,18.17,6.35,23.19,32282.0,0.57,2.45,0,General,24,4.7
+1553,Usuario Ocasional,2,6,18.29,6.05,25.16,49902.0,0.86,1.46,0,Adulto Mayor,25,4.1
+1554,Usuario Ocasional,3,12,15.37,5.84,22.14,46121.0,0.71,1.5,0,Adulto Mayor,32,4.4
+1555,Usuario Ocasional,3,15,14.38,4.14,14.7,21149.0,0.57,1.39,0,General,48,3.8
+1556,Usuario Ocasional,4,17,13.94,5.76,19.71,20799.0,0.71,1.77,3,General,19,2.7
+1557,Usuario Ocasional,4,14,9.64,5.28,26.26,35438.0,0.86,0.88,1,General,17,3.2
+1558,Usuario Ocasional,3,15,14.05,6.83,24.19,40012.0,0.43,2.56,0,General,50,3.1
+1559,Usuario Ocasional,4,17,14.21,7.77,35.35,23468.0,0.71,1.49,0,General,11,5.0
+1560,Usuario Ocasional,2,10,13.71,5.79,21.6,25881.0,0.43,2.77,0,Adulto Mayor,15,4.6
+1561,Usuario Ocasional,3,12,17.89,5.94,24.68,36303.0,0.43,2.47,0,General,23,2.9
+1562,Usuario Ocasional,3,11,14.93,4.11,18.38,20827.0,0.43,2.67,0,General,44,2.5
+1563,Usuario Ocasional,3,15,14.47,4.23,16.04,29873.0,0.71,0.85,1,General,9,3.3
+1564,Usuario Ocasional,4,19,14.9,3.06,12.49,33058.0,0.86,1.28,1,General,58,3.5
+1565,Usuario Ocasional,3,12,13.13,5.12,22.24,33012.0,0.57,2.46,0,General,7,2.6
+1566,Usuario Ocasional,4,15,9.54,3.48,11.08,43320.0,0.86,1.85,0,General,12,5.0
+1567,Usuario Ocasional,4,17,16.77,6.27,24.71,24304.0,0.43,0.9,1,General,17,2.0
+1568,Usuario Ocasional,2,5,9.77,6.7,30.55,31923.0,0.86,0.61,0,General,53,4.0
+1569,Usuario Ocasional,2,7,18.16,7.1,33.88,27784.0,0.86,2.28,0,General,18,4.3
+1570,Usuario Ocasional,2,5,15.02,5.79,18.43,28535.0,0.57,1.26,0,General,23,2.7
+1571,Usuario Ocasional,4,18,14.39,7.23,30.7,39022.0,0.71,2.24,3,General,17,5.0
+1572,Usuario Ocasional,3,14,13.64,6.63,29.3,43267.0,0.57,2.4,0,General,56,3.7
+1573,Usuario Ocasional,4,18,13.58,6.3,30.55,49077.0,0.86,1.66,1,General,42,3.7
+1574,Usuario Ocasional,4,18,9.35,4.13,14.49,24048.0,0.57,0.67,0,General,12,2.8
+1575,Usuario Ocasional,4,17,9.78,4.8,19.75,46016.0,0.43,1.95,0,General,15,3.9
+1576,Usuario Ocasional,2,8,14.42,4.51,19.27,31022.0,0.43,1.27,0,General,47,2.1
+1577,Usuario Ocasional,2,5,10.29,4.25,13.47,44611.0,0.71,1.02,1,General,44,3.2
+1578,Usuario Ocasional,3,13,18.08,4.35,21.09,28693.0,0.86,2.32,1,Adulto Mayor,50,2.9
+1579,Usuario Ocasional,3,11,14.68,4.72,23.06,20919.0,0.86,2.66,0,General,50,3.7
+1580,Usuario Ocasional,3,12,13.95,7.41,32.02,23649.0,0.43,1.06,0,General,33,4.0
+1581,Usuario Ocasional,4,17,13.82,6.87,20.72,23894.0,0.71,1.41,0,General,49,3.9
+1582,Usuario Ocasional,4,13,9.81,4.36,14.36,32309.0,0.43,2.47,0,General,59,3.1
+1583,Usuario Ocasional,2,11,10.41,5.7,20.78,34357.0,0.43,2.82,0,General,40,3.9
+1584,Usuario Ocasional,3,15,15.37,5.84,20.04,23684.0,0.86,0.67,0,General,48,3.3
+1585,Usuario Ocasional,4,15,14.5,5.0,22.64,34984.0,0.57,2.4,3,General,41,4.8
+1586,Usuario Ocasional,3,14,14.59,5.57,24.84,20570.0,0.57,1.16,0,General,27,3.3
+1587,Usuario Ocasional,2,10,14.17,7.38,30.13,27327.0,0.57,0.53,1,Adulto Mayor,23,3.2
+1588,Usuario Ocasional,4,17,10.03,6.24,27.6,39316.0,0.86,1.49,1,General,37,2.9
+1589,Usuario Ocasional,4,16,14.71,3.97,19.6,36484.0,0.71,2.75,0,General,52,3.2
+1590,Usuario Ocasional,3,12,18.11,4.11,15.64,49269.0,0.43,1.62,0,General,29,4.3
+1591,Usuario Ocasional,4,16,9.49,7.7,27.95,44021.0,0.71,2.06,0,General,15,3.1
+1592,Usuario Ocasional,4,14,18.42,7.16,25.95,40448.0,0.71,1.54,0,General,10,4.1
+1593,Usuario Ocasional,4,19,9.87,5.37,19.78,23209.0,0.71,1.06,0,General,41,5.0
+1594,Usuario Ocasional,3,11,13.77,3.52,11.57,20057.0,0.43,2.55,0,Adulto Mayor,11,3.4
+1595,Usuario Ocasional,4,16,17.69,4.14,13.42,27420.0,0.57,1.56,0,Adulto Mayor,51,3.8
+1596,Usuario Ocasional,4,17,17.95,3.21,10.52,22371.0,0.57,2.39,0,General,52,4.1
+1597,Usuario Ocasional,3,12,14.08,3.29,16.1,48553.0,0.43,2.7,0,General,56,4.8
+1598,Usuario Ocasional,3,15,10.24,5.51,19.81,46515.0,0.43,0.89,0,General,10,2.5
+1599,Usuario Ocasional,3,10,14.74,4.2,14.25,36576.0,0.57,2.75,0,General,49,3.8
+1600,Usuario Ocasional,4,19,10.16,4.12,17.62,49175.0,0.86,0.81,1,General,31,2.7
+1601,Usuario Ocasional,2,9,18.92,4.91,14.85,29930.0,0.86,2.17,1,General,49,3.9
+1602,Usuario Ocasional,4,13,14.73,3.7,12.29,47867.0,0.71,2.05,0,General,21,3.7
+1603,Usuario Ocasional,3,9,15.15,3.53,14.54,44263.0,0.57,2.49,0,General,26,3.7
+1604,Usuario Ocasional,2,6,15.98,6.64,30.19,39469.0,0.43,1.29,0,General,34,2.1
+1605,Usuario Ocasional,2,5,15.14,4.18,12.67,20626.0,0.57,0.8,0,General,53,4.6
+1606,Usuario Ocasional,2,6,14.97,7.09,25.89,39471.0,0.57,0.69,0,General,16,3.3
+1607,Usuario Ocasional,2,6,17.62,6.64,31.02,43528.0,0.57,2.37,1,General,13,4.2
+1608,Usuario Ocasional,2,5,14.35,5.28,22.8,49182.0,0.57,1.34,2,General,28,3.7
+1609,Usuario Ocasional,4,18,10.2,7.2,25.0,29549.0,0.43,1.74,0,General,12,3.2
+1610,Usuario Ocasional,3,13,17.77,6.26,30.92,44811.0,0.43,0.76,2,General,41,3.3
+1611,Usuario Ocasional,4,15,15.61,7.09,24.75,43127.0,0.57,0.57,0,Adulto Mayor,47,2.7
+1612,Usuario Ocasional,2,5,9.84,5.27,22.53,46324.0,0.71,1.28,0,General,54,3.9
+1613,Usuario Ocasional,3,15,14.86,7.64,27.31,28365.0,0.71,2.1,2,General,20,4.8
+1614,Usuario Ocasional,4,14,18.67,5.38,24.59,47905.0,0.86,2.4,1,Adulto Mayor,2,3.6
+1615,Usuario Ocasional,2,5,10.3,6.79,25.81,29945.0,0.71,2.1,1,General,42,3.3
+1616,Usuario Ocasional,2,8,14.57,3.01,14.86,26962.0,0.57,2.1,1,General,47,2.4
+1617,Usuario Ocasional,3,9,15.95,7.84,38.91,33495.0,0.71,2.44,0,General,42,2.1
+1618,Usuario Ocasional,2,10,14.86,4.84,22.36,44029.0,0.57,1.48,0,General,56,2.8
+1619,Usuario Ocasional,4,17,18.36,7.57,26.56,32055.0,0.86,2.38,1,General,33,3.4
+1620,Usuario Ocasional,4,13,15.2,6.49,23.87,21946.0,0.57,1.24,0,General,41,1.8
+1621,Usuario Ocasional,4,18,14.31,6.13,27.16,32937.0,0.71,1.66,0,General,30,3.5
+1622,Usuario Ocasional,2,11,9.93,7.67,29.28,25330.0,0.71,1.53,0,General,33,4.3
+1623,Usuario Ocasional,4,15,9.93,7.9,32.27,27274.0,0.43,1.63,0,General,32,3.9
+1624,Usuario Ocasional,2,10,17.76,5.37,19.17,46823.0,0.57,1.53,0,General,55,3.8
+1625,Usuario Ocasional,2,5,10.4,6.54,21.19,37376.0,0.43,2.13,3,General,53,3.4
+1626,Usuario Ocasional,3,12,18.54,5.79,26.93,25517.0,0.57,0.63,0,General,15,5.0
+1627,Usuario Ocasional,2,9,9.96,6.88,30.81,46752.0,0.57,1.68,0,General,37,5.0
+1628,Usuario Ocasional,2,9,9.17,3.3,14.74,38518.0,0.43,2.83,0,General,11,3.2
+1629,Usuario Ocasional,3,14,9.47,4.51,16.3,20123.0,0.71,1.41,1,General,46,3.5
+1630,Usuario Ocasional,2,6,14.79,7.11,28.55,28331.0,0.71,0.66,3,General,11,4.6
+1631,Usuario Ocasional,2,9,9.91,4.55,14.18,27081.0,0.57,1.1,1,General,51,3.4
+1632,Usuario Ocasional,4,14,14.27,5.09,21.12,42057.0,0.71,2.59,0,General,51,5.0
+1633,Usuario Ocasional,4,17,15.06,3.82,14.76,32261.0,0.86,2.9,3,General,4,2.5
+1634,Usuario Ocasional,3,9,13.45,4.55,15.67,31709.0,0.86,2.34,0,Adulto Mayor,20,3.7
+1635,Usuario Ocasional,4,19,9.51,3.92,17.78,37967.0,0.57,2.4,0,Adulto Mayor,26,3.3
+1636,Usuario Ocasional,4,15,10.35,4.55,19.88,44660.0,0.43,0.7,1,General,35,2.2
+1637,Usuario Ocasional,2,5,17.75,5.96,19.55,34063.0,0.57,2.18,0,General,41,4.3
+1638,Usuario Ocasional,4,19,15.26,4.85,20.05,43811.0,0.71,1.16,0,General,35,3.9
+1639,Usuario Ocasional,2,11,18.25,4.7,20.94,40505.0,0.71,1.46,0,General,50,4.8
+1640,Usuario Ocasional,2,9,16.38,7.21,24.6,49676.0,0.43,2.73,2,Adulto Mayor,36,2.8
+1641,Usuario Ocasional,2,11,18.04,5.59,23.22,42357.0,0.43,0.8,0,General,9,2.6
+1642,Usuario Ocasional,3,15,9.25,6.56,29.29,20629.0,0.43,1.59,3,Adulto Mayor,21,3.7
+1643,Usuario Ocasional,2,11,13.98,5.87,22.4,28468.0,0.57,1.37,0,Adulto Mayor,54,3.4
+1644,Usuario Ocasional,4,18,15.62,7.8,30.13,30962.0,0.57,0.97,1,General,37,2.9
+1645,Usuario Ocasional,4,19,13.98,4.12,12.71,40272.0,0.86,2.14,0,General,6,4.4
+1646,Usuario Ocasional,3,11,14.64,6.28,21.26,30686.0,0.86,1.02,0,General,19,2.8
+1647,Usuario Ocasional,2,7,9.03,4.16,17.75,40566.0,0.57,1.93,1,General,47,2.6
+1648,Usuario Ocasional,2,8,15.69,3.06,13.38,29572.0,0.86,1.01,0,General,6,3.8
+1649,Usuario Ocasional,4,16,17.88,3.25,14.0,22325.0,0.86,2.65,0,General,50,2.6
+1650,Usuario Ocasional,4,18,10.45,8.0,36.83,32865.0,0.57,0.65,0,General,53,4.8
+1651,Usuario Ocasional,4,13,14.81,6.69,30.12,39532.0,0.43,2.32,0,General,17,3.6
+1652,Usuario Ocasional,4,17,13.65,6.92,29.77,37445.0,0.57,2.06,0,General,51,4.7
+1653,Usuario Ocasional,4,13,10.13,4.56,20.23,26000.0,0.86,2.41,1,General,14,3.2
+1654,Usuario Ocasional,3,13,15.73,4.6,18.95,28376.0,0.86,1.12,1,General,8,2.7
+1655,Usuario Ocasional,3,12,10.07,4.52,19.32,38745.0,0.86,0.55,1,General,23,3.9
+1656,Usuario Ocasional,4,15,14.83,5.85,24.5,43256.0,0.71,1.63,0,General,53,3.0
+1657,Usuario Ocasional,2,5,13.84,5.63,26.49,38175.0,0.43,1.33,0,General,10,4.1
+1658,Usuario Ocasional,4,13,14.02,3.43,16.45,43689.0,0.86,1.47,2,General,50,3.2
+1659,Usuario Ocasional,4,15,18.63,5.23,16.54,31334.0,0.43,2.24,1,General,8,2.4
+1660,Usuario Ocasional,4,14,14.5,6.24,27.49,35108.0,0.86,2.34,1,General,56,3.2
+1661,Usuario Ocasional,4,16,9.85,3.34,16.18,33540.0,0.57,2.51,0,General,52,3.0
+1662,Usuario Ocasional,4,18,13.89,4.72,18.94,21845.0,0.71,2.9,0,General,47,4.2
+1663,Usuario Ocasional,3,9,13.78,4.16,15.72,35837.0,0.86,1.95,0,General,12,2.8
+1664,Usuario Ocasional,4,14,10.35,6.26,24.84,21004.0,0.86,1.64,1,General,29,3.7
+1665,Usuario Ocasional,3,10,17.41,5.17,23.25,33764.0,0.43,0.67,1,General,57,3.4
+1666,Usuario Ocasional,4,14,9.01,5.08,23.35,24863.0,0.86,1.29,1,Adulto Mayor,38,4.1
+1667,Usuario Ocasional,2,9,18.4,4.36,20.63,28500.0,0.43,2.67,0,General,23,2.1
+1668,Usuario Ocasional,3,11,14.03,6.75,27.95,37850.0,0.43,2.26,0,General,26,4.1
+1669,Usuario Ocasional,3,12,18.3,6.24,26.37,40039.0,0.43,2.38,0,General,8,3.0
+1670,Usuario Ocasional,3,10,17.74,7.74,26.01,40250.0,0.86,0.89,0,General,48,5.0
+1671,Usuario Ocasional,2,7,14.45,7.22,32.2,44952.0,0.57,0.67,0,General,4,5.0
+1672,Usuario Ocasional,3,13,10.09,5.89,20.39,20461.0,0.71,1.67,2,General,17,3.8
+1673,Usuario Ocasional,3,13,14.28,6.32,20.26,28145.0,0.43,0.87,1,General,39,4.2
+1674,Usuario Ocasional,4,13,13.76,7.01,29.6,49427.0,0.86,2.48,0,General,3,3.8
+1675,Usuario Ocasional,4,15,18.09,7.02,31.34,43606.0,0.71,0.98,0,General,44,3.4
+1676,Usuario Ocasional,2,11,17.11,3.48,13.69,37703.0,0.86,2.76,0,General,26,3.7
+1677,Usuario Ocasional,2,10,13.98,7.15,31.98,32355.0,0.86,1.49,0,General,37,3.1
+1678,Usuario Ocasional,3,10,15.2,4.94,21.72,37507.0,0.43,2.22,0,General,51,1.8
+1679,Usuario Ocasional,3,15,17.93,6.62,30.63,35153.0,0.43,1.08,0,General,6,4.2
+1680,Usuario Ocasional,4,17,15.23,4.29,21.2,37922.0,0.43,0.69,1,Adulto Mayor,29,3.2
+1681,Usuario Ocasional,4,13,14.41,7.85,35.24,34741.0,0.43,1.96,0,General,2,2.6
+1682,Usuario Ocasional,2,5,15.3,7.2,35.15,44190.0,0.71,2.87,0,Adulto Mayor,28,3.5
+1683,Usuario Ocasional,2,10,18.58,5.33,23.01,20724.0,0.71,0.91,2,General,43,3.4
+1684,Usuario Ocasional,3,14,10.86,4.34,14.34,43052.0,0.86,1.56,1,General,12,2.9
+1685,Usuario Ocasional,4,14,17.84,4.78,23.72,49497.0,0.57,1.49,2,General,21,3.8
+1686,Usuario Ocasional,2,9,9.64,4.96,23.79,27244.0,0.71,1.89,0,General,8,3.5
+1687,Usuario Ocasional,2,11,18.23,5.68,18.38,39553.0,0.71,1.43,0,Adulto Mayor,59,3.9
+1688,Usuario Ocasional,3,14,14.3,4.47,17.62,27067.0,0.71,2.64,1,General,49,3.2
+1689,Usuario Ocasional,2,10,9.31,7.69,23.22,32379.0,0.71,1.26,0,General,58,3.4
+1690,Usuario Ocasional,2,7,9.75,5.97,22.24,45321.0,0.57,2.98,0,General,22,2.9
+1691,Usuario Ocasional,2,10,14.31,4.35,20.07,40503.0,0.57,1.47,0,General,44,2.8
+1692,Usuario Ocasional,3,10,18.14,7.68,24.77,23925.0,0.71,2.91,2,General,15,4.6
+1693,Usuario Ocasional,2,11,14.82,6.04,26.15,22301.0,0.57,0.86,2,General,3,1.7
+1694,Usuario Ocasional,3,14,13.91,5.93,27.75,36322.0,0.86,1.9,0,General,1,4.7
+1695,Usuario Ocasional,3,9,13.87,5.35,19.17,34327.0,0.71,2.21,1,General,26,3.5
+1696,Usuario Ocasional,3,14,18.02,5.25,18.29,39133.0,0.43,2.45,1,General,5,3.1
+1697,Usuario Ocasional,3,12,17.16,4.91,16.45,41687.0,0.57,2.67,0,General,41,4.1
+1698,Usuario Ocasional,4,17,10.44,7.83,28.14,27443.0,0.43,0.52,0,Adulto Mayor,56,1.6
+1699,Usuario Ocasional,3,10,17.81,7.32,33.23,37096.0,0.43,0.6,0,General,3,3.8
+1700,Usuario Ocasional,2,8,14.6,6.66,26.24,41259.0,0.43,2.96,1,General,10,2.9
+1701,Trabajador Flexible,5,22,15.64,9.8,34.48,74190.0,0.43,1.67,2,Adulto Mayor,32,4.0
+1702,Trabajador Flexible,6,27,16.77,11.78,57.0,61600.0,0.43,1.61,1,General,30,5.0
+1703,Trabajador Flexible,5,21,16.62,10.6,48.06,82897.0,0.86,1.76,0,General,32,3.8
+1704,Trabajador Flexible,5,22,9.13,12.67,47.12,93114.0,0.86,2.19,0,General,36,4.7
+1705,Trabajador Flexible,5,18,8.79,12.78,39.67,73962.0,0.57,2.5,0,Adulto Mayor,26,2.9
+1706,Trabajador Flexible,6,23,14.42,6.97,23.73,74163.0,0.43,0.61,0,General,44,4.1
+1707,Trabajador Flexible,6,21,17.07,8.03,25.62,96329.0,0.86,2.25,0,General,2,2.9
+1708,Trabajador Flexible,6,21,17.49,8.61,40.94,62517.0,0.71,1.64,0,General,29,4.4
+1709,Trabajador Flexible,6,26,14.97,7.97,37.83,94587.0,0.86,0.75,0,General,25,3.4
+1710,Trabajador Flexible,6,27,9.25,10.7,41.63,70876.0,0.57,1.83,0,General,51,4.0
+1711,Trabajador Flexible,5,21,14.68,9.44,35.5,86701.0,0.57,1.6,3,General,59,2.7
+1712,Trabajador Flexible,7,27,16.94,6.07,28.64,82406.0,0.57,0.66,1,General,17,3.4
+1713,Trabajador Flexible,6,26,12.5,11.09,42.02,93905.0,0.57,2.79,0,Adulto Mayor,15,3.1
+1714,Trabajador Flexible,5,19,9.21,7.38,24.8,82113.0,0.71,1.96,1,Adulto Mayor,10,2.5
+1715,Trabajador Flexible,7,26,9.28,6.97,33.56,83734.0,0.71,1.0,0,General,59,5.0
+1716,Trabajador Flexible,5,20,9.55,8.02,29.42,91378.0,0.57,1.89,0,General,39,3.0
+1717,Trabajador Flexible,6,26,15.05,9.69,29.41,62884.0,0.57,2.09,1,General,21,3.9
+1718,Trabajador Flexible,5,23,14.92,9.59,30.85,62837.0,0.86,1.2,0,General,25,3.8
+1719,Trabajador Flexible,6,22,11.65,12.68,43.18,92327.0,0.86,2.37,0,General,52,3.0
+1720,Trabajador Flexible,5,17,15.29,9.4,39.86,81493.0,0.43,2.97,1,General,55,3.8
+1721,Trabajador Flexible,5,22,9.03,11.64,56.94,87460.0,0.86,2.79,0,General,26,3.3
+1722,Trabajador Flexible,6,21,16.74,11.27,33.92,72277.0,0.86,2.84,2,General,50,3.6
+1723,Trabajador Flexible,6,24,17.34,9.93,43.03,64515.0,0.57,0.61,0,General,36,3.5
+1724,Trabajador Flexible,6,26,15.99,11.91,58.32,81542.0,0.43,1.16,1,General,53,5.0
+1725,Trabajador Flexible,5,17,9.41,11.1,38.39,98265.0,0.43,1.15,0,General,26,3.9
+1726,Trabajador Flexible,6,23,12.88,11.91,46.8,91402.0,0.86,2.32,0,General,57,3.3
+1727,Trabajador Flexible,7,25,15.33,8.02,40.01,69173.0,0.43,2.61,1,Adulto Mayor,1,3.5
+1728,Trabajador Flexible,7,25,15.32,10.05,31.16,74868.0,0.57,2.12,0,General,13,2.8
+1729,Trabajador Flexible,6,23,15.48,10.16,50.29,79105.0,0.57,2.49,0,Adulto Mayor,45,3.0
+1730,Trabajador Flexible,7,25,18.14,10.37,33.86,75612.0,0.57,0.74,2,General,29,3.5
+1731,Trabajador Flexible,6,22,16.96,10.82,38.03,97118.0,0.86,1.23,0,General,22,3.6
+1732,Trabajador Flexible,7,25,8.38,6.98,29.65,72435.0,0.57,1.68,0,General,51,3.7
+1733,Trabajador Flexible,5,22,11.03,9.3,33.1,60240.0,0.86,1.02,0,Adulto Mayor,12,4.0
+1734,Trabajador Flexible,5,23,9.29,10.74,48.36,87198.0,0.86,0.55,0,General,51,3.4
+1735,Trabajador Flexible,5,21,15.87,11.74,38.42,88233.0,0.57,2.48,0,General,54,3.2
+1736,Trabajador Flexible,6,23,8.84,9.32,38.49,88225.0,0.43,0.65,0,General,56,2.3
+1737,Trabajador Flexible,5,20,14.93,12.6,48.67,86797.0,0.71,2.02,0,General,24,4.2
+1738,Trabajador Flexible,6,27,15.65,12.56,39.58,80662.0,0.86,2.39,0,General,9,2.5
+1739,Trabajador Flexible,5,23,15.32,11.14,55.39,71809.0,0.57,2.47,1,General,4,4.1
+1740,Trabajador Flexible,7,28,15.87,6.31,23.87,95249.0,0.43,1.51,0,General,20,4.0
+1741,Trabajador Flexible,6,24,12.51,10.09,32.24,82895.0,0.71,2.9,2,General,28,4.1
+1742,Trabajador Flexible,6,22,8.74,8.19,27.28,65548.0,0.57,2.01,0,General,30,3.5
+1743,Trabajador Flexible,6,25,17.61,8.82,26.9,79059.0,0.43,1.2,0,General,32,2.3
+1744,Trabajador Flexible,5,18,11.59,12.18,59.15,70240.0,0.57,1.75,1,General,29,3.2
+1745,Trabajador Flexible,7,27,15.38,10.99,54.8,96381.0,0.57,0.78,1,General,49,3.6
+1746,Trabajador Flexible,7,29,11.42,10.73,38.75,95561.0,0.86,1.6,0,Adulto Mayor,25,3.1
+1747,Trabajador Flexible,7,30,17.45,6.86,26.6,77797.0,0.43,1.55,0,Adulto Mayor,17,3.9
+1748,Trabajador Flexible,7,27,17.59,8.95,44.05,70968.0,0.43,2.36,0,Adulto Mayor,48,4.6
+1749,Trabajador Flexible,7,30,12.55,10.91,37.13,67417.0,0.43,1.48,1,General,42,2.2
+1750,Trabajador Flexible,7,30,14.43,12.2,43.09,75831.0,0.71,0.57,0,General,13,4.5
+1751,Trabajador Flexible,5,21,16.12,8.55,30.17,60240.0,0.71,2.69,0,General,29,4.6
+1752,Trabajador Flexible,6,24,14.47,9.55,35.39,85888.0,0.71,1.11,2,General,6,2.5
+1753,Trabajador Flexible,5,20,12.3,12.81,54.87,74382.0,0.57,2.96,2,General,50,3.5
+1754,Trabajador Flexible,5,20,11.25,6.12,23.07,81907.0,0.57,2.29,0,General,23,3.8
+1755,Trabajador Flexible,6,25,8.94,6.88,29.03,84283.0,0.71,1.96,1,General,14,3.5
+1756,Trabajador Flexible,6,27,8.88,6.76,21.98,78529.0,0.57,0.74,1,Adulto Mayor,16,2.0
+1757,Trabajador Flexible,5,17,11.54,9.57,37.22,76955.0,0.86,0.57,0,Adulto Mayor,40,4.0
+1758,Trabajador Flexible,5,23,9.46,12.58,41.85,94117.0,0.57,2.93,1,General,33,3.5
+1759,Trabajador Flexible,6,24,14.75,6.72,31.14,71875.0,0.57,1.15,1,General,37,2.7
+1760,Trabajador Flexible,6,27,15.27,7.74,27.84,94099.0,0.71,2.33,0,General,3,3.0
+1761,Trabajador Flexible,7,28,8.68,7.09,22.56,81276.0,0.43,1.41,3,General,21,4.6
+1762,Trabajador Flexible,7,27,8.72,7.05,34.14,69317.0,0.71,2.8,0,Adulto Mayor,59,3.6
+1763,Trabajador Flexible,5,22,17.34,7.93,37.41,60089.0,0.57,1.18,0,Adulto Mayor,5,4.1
+1764,Trabajador Flexible,7,26,16.27,9.88,34.72,72321.0,0.86,2.46,0,General,34,4.4
+1765,Trabajador Flexible,7,28,9.07,12.55,42.07,91681.0,0.71,2.7,0,General,3,4.3
+1766,Trabajador Flexible,7,28,14.86,11.04,48.4,68218.0,0.86,2.4,0,General,21,4.4
+1767,Trabajador Flexible,5,19,17.49,10.06,47.5,64076.0,0.43,2.9,0,General,17,4.5
+1768,Trabajador Flexible,7,27,14.8,11.93,47.84,84791.0,0.71,1.36,0,General,40,4.1
+1769,Trabajador Flexible,5,20,12.35,10.87,47.37,78990.0,0.71,1.49,0,General,35,3.0
+1770,Trabajador Flexible,5,20,11.92,11.53,41.7,90624.0,0.71,1.01,0,General,56,3.5
+1771,Trabajador Flexible,6,26,9.4,12.29,41.88,75279.0,0.86,0.7,2,General,39,3.3
+1772,Trabajador Flexible,5,20,8.91,11.74,54.34,65551.0,0.86,2.13,0,General,26,2.9
+1773,Trabajador Flexible,7,25,15.07,9.93,29.93,99240.0,0.43,0.94,0,General,15,4.3
+1774,Trabajador Flexible,7,30,14.95,6.58,29.34,75875.0,0.57,1.55,0,General,44,4.9
+1775,Trabajador Flexible,7,28,11.88,12.08,37.19,65827.0,0.43,2.62,0,General,15,4.2
+1776,Trabajador Flexible,5,23,9.0,7.49,31.97,66250.0,0.57,2.73,2,General,1,4.7
+1777,Trabajador Flexible,7,30,14.88,8.97,36.71,99666.0,0.57,2.02,1,General,19,2.9
+1778,Trabajador Flexible,7,30,16.31,12.88,60.51,89375.0,0.86,1.64,1,General,12,1.9
+1779,Trabajador Flexible,5,23,17.1,11.98,53.74,93410.0,0.43,1.37,0,General,50,1.8
+1780,Trabajador Flexible,5,20,11.95,11.72,41.77,71964.0,0.71,2.84,1,General,55,4.0
+1781,Trabajador Flexible,6,22,8.49,12.92,40.48,93743.0,0.57,2.9,1,General,56,2.8
+1782,Trabajador Flexible,7,30,14.58,11.36,42.97,88428.0,0.71,1.52,0,General,56,3.5
+1783,Trabajador Flexible,5,17,12.44,9.59,31.77,85113.0,0.71,1.2,0,General,36,3.5
+1784,Trabajador Flexible,7,26,11.83,6.36,28.73,75609.0,0.43,2.06,0,Adulto Mayor,30,3.8
+1785,Trabajador Flexible,6,26,8.51,10.43,42.47,81962.0,0.86,1.93,0,General,10,4.7
+1786,Trabajador Flexible,5,19,9.02,6.97,21.53,60365.0,0.57,0.87,0,General,2,3.5
+1787,Trabajador Flexible,7,25,12.13,12.52,47.97,75750.0,0.71,0.55,0,General,22,3.4
+1788,Trabajador Flexible,7,28,17.02,9.89,32.99,77089.0,0.71,2.86,0,General,6,2.6
+1789,Trabajador Flexible,7,31,10.89,9.81,32.04,60214.0,0.43,2.91,2,Adulto Mayor,27,3.5
+1790,Trabajador Flexible,5,23,17.22,11.69,56.25,71061.0,0.57,0.69,0,Adulto Mayor,49,2.7
+1791,Trabajador Flexible,7,28,14.92,6.44,21.47,76427.0,0.86,1.1,1,Adulto Mayor,7,3.2
+1792,Trabajador Flexible,5,21,14.15,9.47,31.64,85962.0,0.71,2.74,0,General,3,4.7
+1793,Trabajador Flexible,6,24,13.98,7.86,38.11,71640.0,0.43,0.72,0,General,56,3.2
+1794,Trabajador Flexible,6,26,12.35,7.34,30.3,89716.0,0.71,0.64,0,General,12,4.3
+1795,Trabajador Flexible,5,18,15.53,11.05,41.53,76942.0,0.71,2.75,0,General,51,4.3
+1796,Trabajador Flexible,6,22,8.64,8.44,34.87,63074.0,0.71,1.31,0,General,50,3.9
+1797,Trabajador Flexible,6,23,16.99,10.92,49.61,75703.0,0.86,2.74,1,General,25,1.8
+1798,Trabajador Flexible,7,26,14.77,10.27,31.59,90847.0,0.71,1.7,0,General,49,4.1
+1799,Trabajador Flexible,7,27,11.41,8.49,42.04,68962.0,0.57,2.67,0,General,4,4.0
+1800,Trabajador Flexible,6,21,14.77,11.17,48.38,85842.0,0.57,2.3,1,General,32,3.8
+1801,Trabajador Flexible,5,18,12.38,10.12,37.23,66592.0,0.43,1.02,0,General,9,4.2
+1802,Trabajador Flexible,5,23,14.97,6.14,21.19,88386.0,0.43,2.28,0,General,10,4.9
+1803,Trabajador Flexible,5,22,12.02,12.47,46.01,76085.0,0.57,1.6,0,General,27,2.2
+1804,Trabajador Flexible,5,20,15.23,7.51,32.95,81542.0,0.43,2.43,0,General,1,3.9
+1805,Trabajador Flexible,6,22,8.85,6.06,27.81,78717.0,0.86,0.95,0,General,11,3.3
+1806,Trabajador Flexible,6,24,17.69,8.73,37.24,97895.0,0.71,2.87,0,General,27,5.0
+1807,Trabajador Flexible,5,19,8.25,10.11,38.34,95327.0,0.86,1.62,0,General,2,2.3
+1808,Trabajador Flexible,7,29,15.13,8.29,28.29,71219.0,0.71,1.98,0,Adulto Mayor,41,4.8
+1809,Trabajador Flexible,5,23,9.22,10.14,41.89,85702.0,0.71,1.59,2,General,29,1.9
+1810,Trabajador Flexible,5,19,8.95,6.74,21.51,91741.0,0.86,1.13,1,General,41,3.2
+1811,Trabajador Flexible,5,23,16.78,12.54,43.31,89878.0,0.71,2.09,1,General,11,4.0
+1812,Trabajador Flexible,7,27,11.74,9.67,40.53,74500.0,0.71,0.72,0,Adulto Mayor,37,4.0
+1813,Trabajador Flexible,5,18,16.36,7.56,25.07,99965.0,0.71,2.1,0,General,41,2.9
+1814,Trabajador Flexible,6,21,15.32,9.48,42.33,98844.0,0.57,1.99,0,General,40,3.7
+1815,Trabajador Flexible,6,26,8.58,12.3,51.43,95231.0,0.43,1.82,0,General,40,1.3
+1816,Trabajador Flexible,5,21,9.46,10.54,51.99,88048.0,0.57,2.17,0,General,2,4.9
+1817,Trabajador Flexible,6,22,11.87,6.19,26.69,84115.0,0.86,2.27,1,General,10,3.9
+1818,Trabajador Flexible,6,27,13.95,12.46,44.62,73284.0,0.43,2.25,2,General,41,5.0
+1819,Trabajador Flexible,6,25,8.39,6.29,22.04,99362.0,0.43,2.67,0,General,43,4.1
+1820,Trabajador Flexible,5,19,9.47,9.19,42.44,91319.0,0.86,0.82,0,General,47,3.7
+1821,Trabajador Flexible,6,24,15.9,8.61,35.61,78325.0,0.86,1.95,1,General,28,5.0
+1822,Trabajador Flexible,5,23,15.59,9.04,33.72,88635.0,0.57,2.84,3,General,20,4.1
+1823,Trabajador Flexible,6,27,12.02,9.96,31.44,80028.0,0.57,2.02,1,General,53,3.1
+1824,Trabajador Flexible,6,26,15.74,7.16,23.05,66138.0,0.71,1.3,0,General,54,3.5
+1825,Trabajador Flexible,7,25,11.88,10.22,50.31,95408.0,0.86,2.87,0,General,57,5.0
+1826,Trabajador Flexible,7,27,11.9,8.9,32.1,95078.0,0.43,2.14,1,General,44,4.3
+1827,Trabajador Flexible,6,21,12.07,7.02,27.77,76771.0,0.43,2.15,0,General,23,3.4
+1828,Trabajador Flexible,6,24,8.65,11.63,48.35,61490.0,0.43,0.93,0,Adulto Mayor,54,1.7
+1829,Trabajador Flexible,6,26,11.2,6.89,29.73,69044.0,0.57,2.7,1,General,19,3.2
+1830,Trabajador Flexible,7,31,15.8,8.54,39.98,84711.0,0.43,2.65,0,General,47,4.6
+1831,Trabajador Flexible,6,27,18.0,9.96,48.24,61589.0,0.71,2.12,1,General,59,3.2
+1832,Trabajador Flexible,6,24,15.84,9.49,43.28,78035.0,0.43,0.73,1,General,30,3.3
+1833,Trabajador Flexible,5,22,17.63,11.33,42.48,82716.0,0.57,1.36,0,General,7,4.0
+1834,Trabajador Flexible,7,27,11.36,10.67,52.03,86081.0,0.43,1.85,0,General,23,4.5
+1835,Trabajador Flexible,7,29,14.49,8.21,35.48,66297.0,0.57,0.56,1,General,20,3.6
+1836,Trabajador Flexible,5,18,9.79,11.92,44.93,84692.0,0.71,1.7,0,General,43,3.3
+1837,Trabajador Flexible,6,27,11.08,10.87,42.22,93995.0,0.57,1.2,1,General,36,3.2
+1838,Trabajador Flexible,6,23,17.63,8.75,29.08,77351.0,0.71,2.8,0,General,4,4.0
+1839,Trabajador Flexible,5,21,16.86,6.52,25.82,71939.0,0.86,2.17,0,Adulto Mayor,6,3.9
+1840,Trabajador Flexible,7,31,12.25,10.88,34.32,83409.0,0.86,2.57,0,General,38,3.9
+1841,Trabajador Flexible,6,25,12.63,6.91,23.99,84760.0,0.57,1.1,1,General,34,4.7
+1842,Trabajador Flexible,6,26,17.48,9.14,43.25,65237.0,0.57,1.62,0,General,16,3.3
+1843,Trabajador Flexible,6,26,16.94,12.24,50.81,93683.0,0.43,1.31,0,General,15,2.5
+1844,Trabajador Flexible,7,25,15.04,6.94,26.16,67286.0,0.57,1.43,0,General,48,2.0
+1845,Trabajador Flexible,6,24,16.28,11.28,43.92,87296.0,0.86,2.45,0,General,57,3.9
+1846,Trabajador Flexible,6,23,16.05,11.11,50.36,92619.0,0.86,1.91,0,General,54,3.4
+1847,Trabajador Flexible,7,26,16.72,11.34,38.74,83663.0,0.57,2.34,0,General,54,2.6
+1848,Trabajador Flexible,7,30,15.3,9.6,47.41,82555.0,0.43,2.15,0,Adulto Mayor,31,3.4
+1849,Trabajador Flexible,7,27,8.29,8.24,35.0,83882.0,0.86,2.78,0,General,9,3.9
+1850,Trabajador Flexible,6,25,15.11,10.78,36.33,72331.0,0.57,2.26,0,General,29,3.6
+1851,Trabajador Flexible,5,22,14.5,6.19,30.6,92538.0,0.86,0.98,0,General,33,2.5
+1852,Trabajador Flexible,5,18,12.31,12.41,60.98,78143.0,0.43,2.76,0,General,28,4.3
+1853,Trabajador Flexible,7,25,8.46,8.85,34.73,88530.0,0.57,1.38,1,General,10,1.6
+1854,Trabajador Flexible,6,23,16.04,7.55,28.47,84994.0,0.71,2.92,0,General,6,3.4
+1855,Trabajador Flexible,7,29,8.79,7.8,38.15,92954.0,0.43,2.37,0,General,34,3.7
+1856,Trabajador Flexible,7,30,16.93,6.42,22.8,69145.0,0.43,1.9,2,General,47,4.5
+1857,Trabajador Flexible,7,25,15.46,11.13,55.41,76368.0,0.57,2.42,0,General,3,4.1
+1858,Trabajador Flexible,7,30,12.09,11.5,47.9,93343.0,0.43,2.82,1,General,34,3.9
+1859,Trabajador Flexible,6,27,7.99,9.77,41.7,98293.0,0.43,1.89,0,Adulto Mayor,25,1.9
+1860,Trabajador Flexible,7,30,9.1,12.18,60.21,65905.0,0.86,2.18,1,General,6,4.6
+1861,Trabajador Flexible,6,25,15.12,10.77,52.76,71376.0,0.71,1.95,0,General,49,3.8
+1862,Trabajador Flexible,6,23,12.22,9.16,43.94,71963.0,0.57,1.95,0,General,35,3.3
+1863,Trabajador Flexible,6,23,8.69,6.43,28.31,71011.0,0.71,1.8,0,General,38,2.7
+1864,Trabajador Flexible,5,21,17.96,6.48,30.3,79177.0,0.43,2.98,0,General,10,4.7
+1865,Trabajador Flexible,7,26,17.05,12.0,56.77,61027.0,0.43,0.71,0,General,23,2.0
+1866,Trabajador Flexible,7,29,15.22,11.88,47.39,61339.0,0.57,3.0,0,General,39,4.1
+1867,Trabajador Flexible,5,18,9.52,6.86,32.04,75491.0,0.57,1.37,0,General,9,4.0
+1868,Trabajador Flexible,7,31,15.17,11.45,41.5,61034.0,0.57,1.89,1,General,11,2.5
+1869,Trabajador Flexible,7,25,16.74,11.68,47.03,61571.0,0.86,0.7,3,General,20,4.6
+1870,Trabajador Flexible,7,29,8.99,8.25,40.13,80018.0,0.43,1.01,1,General,53,3.7
+1871,Trabajador Flexible,6,21,16.43,9.31,31.86,85979.0,0.86,0.86,0,General,35,4.7
+1872,Trabajador Flexible,5,20,15.03,12.41,60.71,69284.0,0.57,1.71,1,General,53,2.9
+1873,Trabajador Flexible,6,24,16.54,7.32,25.7,81327.0,0.71,2.88,1,General,57,4.5
+1874,Trabajador Flexible,5,19,9.46,8.12,26.5,92781.0,0.57,2.05,0,General,44,3.7
+1875,Trabajador Flexible,6,26,16.91,11.9,44.7,93266.0,0.57,0.64,1,General,3,2.9
+1876,Trabajador Flexible,5,18,9.11,12.21,52.15,86568.0,0.71,1.82,0,General,12,2.4
+1877,Trabajador Flexible,5,21,9.41,6.3,26.58,80937.0,0.71,1.8,0,General,37,2.0
+1878,Trabajador Flexible,5,18,15.15,9.87,31.36,86445.0,0.57,1.24,0,General,42,1.9
+1879,Trabajador Flexible,7,29,12.22,10.51,49.84,88371.0,0.43,0.91,0,General,5,3.9
+1880,Trabajador Flexible,5,23,17.24,7.18,32.88,80169.0,0.71,1.3,0,General,42,4.3
+1881,Trabajador Flexible,5,23,15.24,10.24,33.86,76577.0,0.57,2.8,0,General,10,2.7
+1882,Trabajador Flexible,5,17,12.44,7.52,22.74,76584.0,0.57,1.95,1,General,37,3.0
+1883,Trabajador Flexible,6,27,16.7,11.74,44.87,73916.0,0.57,1.35,0,General,7,3.2
+1884,Trabajador Flexible,5,17,15.72,8.62,28.16,77878.0,0.71,1.1,1,General,57,4.7
+1885,Trabajador Flexible,7,30,12.3,6.94,34.07,83721.0,0.57,0.57,0,Adulto Mayor,31,2.5
+1886,Trabajador Flexible,7,27,16.39,9.24,40.99,88786.0,0.86,2.8,1,General,13,2.3
+1887,Trabajador Flexible,6,21,7.98,6.22,24.05,90943.0,0.86,1.47,0,Adulto Mayor,2,4.2
+1888,Trabajador Flexible,5,20,11.75,8.81,42.98,70018.0,0.86,2.94,0,General,40,4.1
+1889,Trabajador Flexible,5,22,12.57,11.73,52.58,96703.0,0.86,1.85,2,General,44,2.6
+1890,Trabajador Flexible,6,23,16.02,9.37,42.03,79294.0,0.71,2.68,1,General,13,3.7
+1891,Trabajador Flexible,7,25,16.75,6.25,22.29,86089.0,0.43,0.79,0,General,29,2.6
+1892,Trabajador Flexible,7,28,16.55,10.08,48.62,66289.0,0.71,1.44,0,General,17,3.5
+1893,Trabajador Flexible,5,20,8.86,11.83,47.62,66288.0,0.86,2.27,0,Adulto Mayor,28,3.5
+1894,Trabajador Flexible,5,17,12.06,8.01,35.33,74997.0,0.71,0.63,0,General,54,4.1
+1895,Trabajador Flexible,7,27,15.27,10.52,50.84,62336.0,0.71,1.34,0,General,50,4.2
+1896,Trabajador Flexible,5,21,8.5,8.27,36.78,92753.0,0.43,1.28,0,General,32,2.8
+1897,Trabajador Flexible,5,18,16.68,12.81,59.4,66853.0,0.43,2.75,0,General,22,5.0
+1898,Trabajador Flexible,6,21,12.44,8.7,38.0,67623.0,0.71,1.52,0,General,55,3.9
+1899,Trabajador Flexible,6,23,15.33,8.34,30.17,71267.0,0.71,2.25,0,General,10,1.8
+1900,Trabajador Flexible,5,22,14.73,10.77,41.89,94962.0,0.71,1.74,0,General,19,3.4
+1901,Usuario Nocturno,6,21,6.62,7.03,32.11,53079.0,0.43,0.95,2,General,14,3.0
+1902,Usuario Nocturno,6,26,24.79,13.94,48.33,77012.0,0.43,1.98,2,General,35,4.3
+1903,Usuario Nocturno,6,27,19.78,13.94,49.33,80498.0,0.86,0.57,2,General,2,2.5
+1904,Usuario Nocturno,6,22,5.1,13.62,55.09,81241.0,0.43,2.53,0,General,5,1.6
+1905,Usuario Nocturno,4,15,20.27,12.95,47.42,56641.0,0.43,1.62,0,General,38,4.6
+1906,Usuario Nocturno,5,17,7.1,10.7,44.95,75129.0,0.57,0.56,0,General,46,3.7
+1907,Usuario Nocturno,6,22,19.88,11.94,39.36,77633.0,0.71,1.98,2,General,43,4.0
+1908,Usuario Nocturno,6,22,7.6,8.73,29.7,88323.0,0.57,0.78,0,General,2,3.2
+1909,Usuario Nocturno,6,26,6.91,14.0,56.39,56685.0,0.57,1.52,1,General,13,4.4
+1910,Usuario Nocturno,4,19,7.69,12.69,45.73,61269.0,0.71,2.95,0,Adulto Mayor,3,2.4
+1911,Usuario Nocturno,5,18,20.77,9.8,37.63,75305.0,0.43,0.78,2,General,15,3.8
+1912,Usuario Nocturno,4,17,4.91,10.3,34.74,70851.0,0.43,2.78,0,General,41,3.8
+1913,Usuario Nocturno,4,15,7.79,9.76,30.05,86348.0,0.43,1.74,0,General,30,4.1
+1914,Usuario Nocturno,5,18,7.32,9.09,37.83,60861.0,0.57,0.54,0,General,33,3.0
+1915,Usuario Nocturno,4,16,20.87,13.67,55.45,81495.0,0.57,2.73,0,General,23,2.7
+1916,Usuario Nocturno,6,21,23.28,11.7,42.34,66170.0,0.57,1.64,0,General,26,3.4
+1917,Usuario Nocturno,5,20,20.31,8.98,27.56,54397.0,0.57,0.93,0,General,33,3.1
+1918,Usuario Nocturno,5,21,6.51,9.56,41.48,77895.0,0.43,1.22,2,General,26,3.1
+1919,Usuario Nocturno,6,27,20.44,7.15,31.19,79808.0,0.57,1.71,0,General,7,3.0
+1920,Usuario Nocturno,4,17,22.78,13.61,41.46,78485.0,0.43,2.19,0,General,14,5.0
+1921,Usuario Nocturno,4,19,20.66,7.56,34.59,69610.0,0.43,0.98,1,General,52,3.3
+1922,Usuario Nocturno,5,21,23.9,10.62,44.58,63065.0,0.71,2.88,1,Adulto Mayor,31,2.9
+1923,Usuario Nocturno,5,18,22.31,11.57,39.59,81411.0,0.43,0.84,0,Adulto Mayor,51,4.2
+1924,Usuario Nocturno,4,14,7.09,7.14,35.59,69688.0,0.71,1.52,0,Adulto Mayor,34,4.3
+1925,Usuario Nocturno,4,14,20.17,10.95,41.57,60731.0,0.71,1.57,1,General,38,3.6
+1926,Usuario Nocturno,5,23,6.92,8.25,36.81,85346.0,0.43,2.74,1,General,59,3.1
+1927,Usuario Nocturno,6,21,22.36,12.49,40.69,86613.0,0.86,2.33,0,General,2,3.3
+1928,Usuario Nocturno,6,27,5.16,10.65,46.36,64782.0,0.57,2.58,0,General,57,3.6
+1929,Usuario Nocturno,4,17,19.91,8.0,39.17,89438.0,0.43,2.6,0,General,23,3.2
+1930,Usuario Nocturno,5,21,4.86,9.86,44.96,74474.0,0.71,2.98,0,General,10,3.2
+1931,Usuario Nocturno,4,15,7.9,12.97,49.0,70654.0,0.71,2.54,0,Adulto Mayor,57,4.9
+1932,Usuario Nocturno,4,17,7.43,12.62,62.64,85566.0,0.57,0.85,1,General,15,3.8
+1933,Usuario Nocturno,4,13,22.56,12.87,45.42,51293.0,0.57,0.79,0,General,3,4.0
+1934,Usuario Nocturno,5,17,22.89,13.49,43.1,83017.0,0.71,1.63,0,General,37,3.7
+1935,Usuario Nocturno,4,18,22.73,8.17,29.83,52813.0,0.86,2.58,0,General,15,1.9
+1936,Usuario Nocturno,4,19,20.29,8.39,31.9,74968.0,0.71,1.38,0,Adulto Mayor,2,3.9
+1937,Usuario Nocturno,5,18,6.64,12.76,46.51,73872.0,0.57,1.88,0,General,7,3.7
+1938,Usuario Nocturno,6,21,20.63,12.82,46.97,59344.0,0.43,1.53,0,General,58,2.6
+1939,Usuario Nocturno,6,25,7.52,12.16,54.29,84530.0,0.43,1.08,1,General,39,4.8
+1940,Usuario Nocturno,5,17,4.32,7.89,32.95,70255.0,0.86,2.5,0,Adulto Mayor,48,3.5
+1941,Usuario Nocturno,4,18,22.7,11.27,52.08,59363.0,0.86,1.12,0,General,39,2.8
+1942,Usuario Nocturno,6,24,5.22,8.61,25.94,73955.0,0.57,1.4,0,General,35,3.6
+1943,Usuario Nocturno,6,22,20.24,7.92,28.07,68194.0,0.57,2.9,0,General,50,3.0
+1944,Usuario Nocturno,5,20,19.63,7.03,33.49,61840.0,0.86,0.86,0,General,13,2.9
+1945,Usuario Nocturno,5,23,6.11,13.41,41.35,59383.0,0.71,2.93,0,General,10,2.9
+1946,Usuario Nocturno,4,13,20.32,12.78,47.64,63916.0,0.43,0.68,0,Adulto Mayor,22,2.2
+1947,Usuario Nocturno,6,25,19.76,13.23,54.84,88616.0,0.71,1.32,0,General,29,2.2
+1948,Usuario Nocturno,6,24,7.88,9.64,31.98,73460.0,0.71,0.58,0,General,54,3.4
+1949,Usuario Nocturno,5,18,5.56,7.04,24.46,58551.0,0.86,2.49,1,General,4,3.2
+1950,Usuario Nocturno,4,19,23.25,7.91,28.95,62657.0,0.71,1.88,0,General,28,3.3
+1951,Usuario Nocturno,4,18,6.88,11.73,53.41,60787.0,0.57,0.8,0,General,38,4.7
+1952,Usuario Nocturno,6,26,3.78,13.65,51.09,56679.0,0.71,1.59,0,General,50,3.4
+1953,Usuario Nocturno,4,13,7.14,8.17,27.06,51951.0,0.86,0.77,0,General,37,4.0
+1954,Usuario Nocturno,6,22,6.32,11.79,45.25,53677.0,0.86,1.93,2,General,34,3.5
+1955,Usuario Nocturno,5,19,6.85,11.16,48.43,64682.0,0.71,1.29,0,General,3,3.6
+1956,Usuario Nocturno,5,21,19.66,10.07,35.7,68453.0,0.71,1.53,0,General,25,2.7
+1957,Usuario Nocturno,5,19,6.57,9.82,46.38,83371.0,0.43,2.15,0,General,57,3.7
+1958,Usuario Nocturno,4,17,22.69,11.46,51.78,58378.0,0.57,1.1,1,General,15,4.0
+1959,Usuario Nocturno,6,26,6.88,7.82,34.87,64768.0,0.86,2.72,0,General,36,3.4
+1960,Usuario Nocturno,5,21,22.9,11.23,43.42,65311.0,0.43,2.59,0,General,40,3.7
+1961,Usuario Nocturno,5,21,20.68,9.99,46.77,71230.0,0.43,1.43,0,General,4,2.9
+1962,Usuario Nocturno,5,23,23.95,9.57,36.86,69283.0,0.86,2.32,0,Adulto Mayor,48,5.0
+1963,Usuario Nocturno,6,25,24.84,7.25,35.64,56969.0,0.57,2.11,0,General,48,3.6
+1964,Usuario Nocturno,5,23,4.75,8.49,27.6,65103.0,0.57,2.98,1,Adulto Mayor,44,2.8
+1965,Usuario Nocturno,4,13,5.11,8.25,38.5,81086.0,0.71,2.32,0,General,34,2.4
+1966,Usuario Nocturno,5,17,19.14,12.65,49.93,69381.0,0.43,1.15,0,General,46,3.0
+1967,Usuario Nocturno,6,24,4.78,11.12,33.73,72311.0,0.71,1.15,0,General,18,3.7
+1968,Usuario Nocturno,6,22,23.61,12.26,49.73,70612.0,0.43,0.73,0,General,30,2.0
+1969,Usuario Nocturno,4,13,7.43,13.3,50.97,84989.0,0.71,0.62,0,General,57,3.4
+1970,Usuario Nocturno,4,19,7.45,12.55,43.54,64820.0,0.43,1.75,0,General,11,4.3
+1971,Usuario Nocturno,5,20,20.38,9.5,41.7,75947.0,0.86,2.95,0,General,19,3.6
+1972,Usuario Nocturno,4,17,20.35,13.34,50.56,72567.0,0.57,2.29,0,Adulto Mayor,13,4.2
+1973,Usuario Nocturno,4,15,4.57,11.48,41.7,68026.0,0.86,1.2,0,Adulto Mayor,33,4.3
+1974,Usuario Nocturno,4,17,7.16,12.37,40.24,84801.0,0.71,1.8,0,General,15,2.3
+1975,Usuario Nocturno,6,27,23.26,10.3,49.76,65672.0,0.43,1.93,0,General,32,4.3
+1976,Usuario Nocturno,4,14,19.61,9.78,36.5,61339.0,0.71,2.43,0,General,6,5.0
+1977,Usuario Nocturno,5,21,5.14,11.19,36.47,78896.0,0.71,1.97,0,General,41,4.2
+1978,Usuario Nocturno,4,19,4.8,7.48,33.2,55910.0,0.57,2.1,1,General,48,2.6
+1979,Usuario Nocturno,6,24,18.9,9.12,36.77,75812.0,0.71,2.18,0,General,7,4.4
+1980,Usuario Nocturno,4,16,20.2,7.41,24.81,63367.0,0.43,2.5,1,General,18,3.9
+1981,Usuario Nocturno,6,23,22.87,11.3,34.08,78773.0,0.43,1.56,0,Adulto Mayor,20,2.6
+1982,Usuario Nocturno,5,23,22.71,11.0,45.31,62282.0,0.71,1.08,0,General,56,5.0
+1983,Usuario Nocturno,4,13,22.86,13.0,39.66,53340.0,0.86,1.9,1,General,8,4.6
+1984,Usuario Nocturno,6,25,23.56,7.2,22.73,52788.0,0.57,1.67,0,General,26,3.9
+1985,Usuario Nocturno,5,21,6.85,8.64,36.09,88478.0,0.43,2.02,0,General,5,3.5
+1986,Usuario Nocturno,5,22,19.75,13.8,41.79,79228.0,0.43,1.9,2,General,1,3.6
+1987,Usuario Nocturno,4,19,6.94,13.17,43.47,85432.0,0.86,1.48,1,General,12,2.9
+1988,Usuario Nocturno,5,23,22.7,11.79,55.69,66627.0,0.71,1.62,0,General,11,1.7
+1989,Usuario Nocturno,6,25,20.55,8.89,29.75,61843.0,0.86,2.02,0,Adulto Mayor,23,2.0
+1990,Usuario Nocturno,4,14,19.89,11.51,39.39,84403.0,0.57,2.02,3,Adulto Mayor,5,4.9
+1991,Usuario Nocturno,4,16,5.27,8.12,29.69,68586.0,0.71,2.83,0,General,6,3.3
+1992,Usuario Nocturno,5,20,7.41,12.73,56.65,77572.0,0.86,2.4,0,General,53,3.1
+1993,Usuario Nocturno,6,25,22.77,7.22,32.42,60349.0,0.57,2.28,0,General,24,2.9
+1994,Usuario Nocturno,5,22,23.27,11.18,46.23,56509.0,0.57,2.63,2,General,40,3.2
+1995,Usuario Nocturno,6,27,6.95,12.02,59.62,56140.0,0.57,2.69,0,General,15,4.5
+1996,Usuario Nocturno,4,14,22.97,12.85,43.2,55826.0,0.86,2.4,0,General,7,3.0
+1997,Usuario Nocturno,5,18,19.93,8.72,30.1,51360.0,0.43,1.4,0,General,18,4.3
+1998,Usuario Nocturno,5,22,20.72,11.73,47.15,83150.0,0.57,1.41,0,Adulto Mayor,16,3.6
+1999,Usuario Nocturno,6,23,7.51,8.29,30.7,55035.0,0.86,1.22,1,General,49,4.0
+2000,Usuario Nocturno,5,20,19.78,10.18,36.59,89827.0,0.57,1.53,0,General,10,2.3
